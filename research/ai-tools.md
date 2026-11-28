@@ -1,6 +1,13 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-11-28
+最終更新: 2026-11-29
+
+---
+
+## [2026-11-29] 調査結果（デイリー・日曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)・WebFetch）：先頭はNovember 23「GPT-6.2, now in the chat tab」のまま。11/24以降の日付のエントリはページ内に見当たらず＝差分なし
+- Gemini・国産AIライティングツール：本人の使い方に影響する差分は見当たらず
 
 ---
 

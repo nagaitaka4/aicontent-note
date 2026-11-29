@@ -1,6 +1,14 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-11-29
+最終更新: 2026-11-30
+
+---
+
+## [2026-11-30] 調査結果（デイリー・月曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)・WebFetch＋curlで全文検索）：先頭はNovember 23「GPT-6.2, now in the chat tab」のまま。「November 24〜30, 2026」は全文で0件＝過去日付の差し込みもなし＝差分なし
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：日本語版の最新は2026.11.17のまま。**未記録だった英語の米国版の11/19**＝「Get tasks done across your Mac apps and the web with Computer use」（verbatim `Gemini can handle multi-step clicking, typing, and form-filling across the desktop apps and websites.`・米国の18歳以上・個人アカウントのGoogle AI Plus／Pro／Ultra・Mac用Geminiアプリ・英語のみ・[US版](https://gemini.google/us/release-notes/?hl=en)）＝日本では使えない・本人は未使用＝記録のみ
+- 国産AIライティングツール：本人の使い方に影響する差分は見当たらず
 
 ---
 

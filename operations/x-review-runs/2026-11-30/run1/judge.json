@@ -1,0 +1,250 @@
+[
+  {
+    "kind": "candidate",
+    "id": "c1",
+    "text": "AIで作ったブログのアイキャッチは、なぜぱっと見てAIっぽいのか。\n\n私のアイキャッチで出たのは、どれも同じ雰囲気・全部を強調する・詰め込みすぎ、の3つでした。\n\n今は見本の画像を見せて、うまくいった頼み方の型を毎回使ってます。\n\nそのまま使える型は記事に👇\nhttps://aicontent-note.com/ai-image-remove-ai-look/",
+    "quote": "",
+    "hash": "5fea1986139aa5ef",
+    "label": "A",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIで作った画像はぱっと見でAIっぽいと分かる",
+      "AIで作った画像はぱっと見でAIっぽいと分かる",
+      "AIで作ったアイキャッチはぱっと見でAIっぽいと分かる"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "1行目の問いは気になるが、答えの3つが抽象的で、具体的な失敗の絵が浮かばない。どんな画像がどうダメだったか1つ見せてくれたら止まる。",
+      "1行目の問いは刺さるが、3つの原因が並ぶだけで具体的な失敗の一枚が見えない。どれか1つ、自分が恥ずかしかった例があれば人柄が出る。",
+      "1行目の問いは自分にも刺さって止まった。3つの原因は分かりやすいけど、今のやり方が「見本と型」だけなので、記事を開かないと具体的な中身がつかめない。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "c3",
+    "text": "AIに作らせるアイキャッチ、毎回同じ雰囲気にならないように、頼み方の型に4行だけ入れてます。\n\n書体は記事ごとに選ぶ、背景を一色にしない、文字は題とサブタイトルまで、余白には何も置かない、の4つです。\n\nそのまま使える型は記事に置きました👇\nhttps://aicontent-note.com/ai-image-remove-ai-look/",
+    "quote": "",
+    "hash": "ac576d4387e4ee19",
+    "label": "B",
+    "avg": {
+      "stop": 2.67,
+      "fun": 2.33,
+      "follow": 2.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIのアイキャッチは毎回同じ雰囲気になりがち",
+      "AIのアイキャッチは毎回同じ雰囲気になりがち",
+      "AIに作らせたアイキャッチは毎回同じ雰囲気になりがち"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 0,
+    "profile_votes": 0,
+    "avg_rank": 4.67,
+    "comments": [
+      "ノウハウの箇条書きで情報としては使えるが、人柄や迷いが見えずサッと流れる。なぜその4行に至ったかの失敗が一言あれば読む。",
+      "4行のルールはすぐ使えて実用的だが、ノウハウの羅列で書き手の顔は見えない。なぜその4つに落ち着いたかの失敗が一言あれば良い。",
+      "4行がそのまま書いてあって実用的で、保存したくなる。ただ情報だけなので、書き手がなぜその4つにしたのかが見えず、印象に残りにくい。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "c2",
+    "text": "AIで作るアイキャッチ、文字の大きさや色を細かく指定しても、AIっぽさは抜けませんでした。\n\n指定どおりに出るのに、背景が無地で、テンプレートを埋めただけのような画面になるんです。\n\n今は良いと思ったバナーを見本に添付してます。頼み方の型は記事に👇\nhttps://aicontent-note.com/ai-image-remove-ai-look/",
+    "quote": "",
+    "hash": "cab06fd70ebae5b9",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.67,
+      "follow": 3.33
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIの画像は細かく指定すれば良くなるという考え",
+      "文字の大きさや色を細かく指定すればAIっぽさは消える",
+      "文字の大きさや色を細かく指定すれば、AIっぽさは消せるはず"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "細かく指定すればAIっぽさは抜ける",
+      "細かく指定すればAIっぽさが抜ける",
+      "細かく指定すればAIっぽさは抜けるという考え"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.0,
+    "comments": [
+      "「指定しても抜けなかった」という失敗は共感できる。最後の対処が「見本を添付」だけだとあっさりで、前後の違いが分かる一言が欲しい。",
+      "細かく指定してもダメだった、という失敗から入るので共感しやすい。見本を添付した前後の差が一言あれば最後まで引き込まれる。",
+      "自分も細かく指定すればいいと思っていたので、『それでもダメだった』という失敗に引き込まれた。見本を添付したら何が変わったのか、ひと言あるともっといい。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "D",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Claude MaxのデフォルトがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "Opus 5はSonnet 5より明らかに良い",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.33,
+    "comments": [
+      "Claudeを知らないので固有名詞だらけで1行目から置いていかれた。",
+      "Fableが何か分からず置いていかれた。",
+      "モデル名が並んでいて、自分には何が違うのか分からなかった。ブログ運用でどう違ったかが書いてあれば読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでもチャットが無制限になった",
+      "ChatGPTのチャットが無料でも無制限になった",
+      "ChatGPTのチャットが無料でも無制限になった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "無料で無制限は自分にも関係あるので止まった。",
+      "迷った末の決め手まで書いてあり自分ごとになる。",
+      "有料をやめるか迷ったという話には共感した。でも『画像生成・速度・モデル・・・』のところが雑で、何を比べて決めたのかが分からない。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "F",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了する",
+      "ChatGPTのマイGPTが終了する",
+      "ChatGPTのマイGPTが終了する"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.67,
+    "comments": [
+      "「書いたばかりでした＞＜」で人柄が見えて面白い。",
+      "前半は公式発表の要約。",
+      "『8/21に書いたばかり』は前の投稿を知らないと分からず、内輪の話に見えた。ニュースのまとめが中心で、自分の仕事にどう影響するかが見えない。"
+    ]
+  }
+]

@@ -1,6 +1,22 @@
 # SEOトレンド・キーワード調査
 
-最終更新: 2026-11-27
+最終更新: 2026-11-30
+
+---
+
+## [2026-11-30] 調査結果（フル版・月曜）
+
+**③の注目：December 2026 core update はまだ開始前（11/24の事前告知のみ）。Search Centralの更新は11/27の説明の整理2件だけ。**
+
+- **December 2026 core update：未開始**（[incidents.json](https://status.search.google.com/incidents.json)・本日curl）：更新は11/24の予告1件のみ（verbatim `This update is scheduled to be released in December 2026.`）。「Released」の更新なし。November 2026 core update は `The rollout was complete as of November 24, 2026.` のまま
+  - **自サイトへの意味**：11/27の記録どおり、判定の窓は「12/1〜12月の開始日」。明日（12/1）から11月の影響をGSCで見られる
+- **🆕 Search Central の更新2件（2026-11-27）**（[Latest updates](https://developers.google.com/search/updates)・`Last updated 2026-11-27 UTC.`）：①「Ported still-relevant guidance from 2005 blog posts」＝2005年のブログ記事の今も有効な内容をサイトマップの説明ページへ移した（入れ子のサイトマップインデックスは使えない・HTMLのサイトマップはSearch Consoleから送れない 等）②「Expanded guidance on handling 404 errors」＝404を無視してよい場合・404のURLとクロールの量・消したURLのサイトマップの直し方・よくある失敗（404ページをrobots.txtで止める・トップへ転送する）。評価の仕組みの変更ではない＝記録のみ
+- Search Central Blog：11月は既録の3本のまま（新着なし）
+- AI Overviews・AIモード（日本・11/27〜30）：公式・出典のはっきりした新情報なし
+
+### 記事側への影響
+- 訂正が必要な記事：なし
+- 既存記事の更新材料：WordPressの転送・404に触れる記事を改稿するとき、「404ページをトップへ転送しない」を公式の一次情報で書ける（no.84の`/llms.txt`が名前の似た記事へ転送される話の隣）
 
 ---
 

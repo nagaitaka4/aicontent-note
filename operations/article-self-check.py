@@ -485,6 +485,9 @@ def main(path):
     print("\n--- H1直下リード文チェック（3文以内・150字以内・1文目40字以内） ---")
     intro_m = re.search(r"^# .*?$(.*?)(?=^## )", body, re.M | re.S)
     intro_raw = intro_m.group(1) if intro_m else ""
+    # 2026-12-01：リード直後の【インフォ】等のブロック（用語の説明・no.54が先例）はリードに数えない。
+    # H2直下リードと同じく、【ブロック】が出た時点でリードは終わりとみなす（no.95で4文・212字と誤検知）
+    intro_raw = re.split(r"\n【", intro_raw)[0]
     intro_lines = []
     for line in intro_raw.split("\n"):
         line = line.strip()

@@ -1,0 +1,24 @@
+{
+  "type": "reply",
+  "parent": "StudioYebisu（@studio_yebisu）の投稿（2026-12-01 2:37・7,444再生）\n\nこれいいな〜\nCLAUDE.mdやAGENTS.mdに禁止ルールを書いても、AIって普通にスルーしてくるじゃないですか。\n\nあれを「お願い」で終わらせず、AIがコマンドを叩く直前にプログラム側で確実に止めてくれるOSS「Ratchet」が出てきました。完全ローカルでAPIキー不要、しかもチェックは1回あたり約1.8msと爆速らしい。\n\n違反を止めたときは「代わりにこのコマンドを使って」と修正案をAIへ返してやり直させてくれるし、ルール同士の矛盾やリンク切れもまとめて見つけてくれるみたい。強制の強さを緩めたり、1回だけ許可したりもできる設計とのこと。\n\nClaude CodeやCodex CLI、Cursor、Antigravity、Gemini CLIなど主要ツール9種に対応。ただ配布バイナリはLinuxとmacOS向けなので、Windows勢はCargoビルドになりそうです。\n\n私もちょっと度々無視されるから入れましたわ。\n\n---引用元（@thecsguy・11月30日）---\nskills aren’t enforced. they are polite suggestions.\nso I built Ratchet: typecheck your skills and enforce rules with 1.8ms hooks. works across all major harnesses.\n5MB rust binary. no account or api keys needed.\nopen source today!",
+  "items": [
+    {
+      "id": "r1",
+      "text": "Ratchetはまだですが、書いても守られない決まりをプログラムで止める方向、私も行き着きました。字数みたいに測れるものはチェック用のプログラムに移してます。",
+      "hash": "edb4dd7a7055d3dd",
+      "label": "A"
+    },
+    {
+      "id": "r2",
+      "text": "禁止って書いたのに普通に通ってくるの、何度も見ました。Ratchetはまだですが、字数みたいに測れる決まりは、チェック用のプログラムで止めてます。",
+      "hash": "51dae99518a8ef6e",
+      "label": "B"
+    },
+    {
+      "id": "r3",
+      "text": "決まりを書き足すほど守られなくなって、私も困ってました。Ratchetはまだですが、測れるものから順にプログラムでチェックするようにしてます。",
+      "hash": "5ffd5035747010c3",
+      "label": "C"
+    }
+  ]
+}

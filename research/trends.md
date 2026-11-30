@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-11-30
+最終更新: 2026-12-01
 
+
+---
+
+## [2026-12-01] 調査結果（デイリー・火曜）
+
+- npm：最新は2.1.332（2026-11-24 22:06 UTC・既録）＝差分なし。CHANGELOG.mdの先頭も`## 2.1.332`のまま
+- **Claude Appsリリースノート：新規1件**＝November 30, 2026「Projects (beta) for Team and Enterprise plans」（verbatim `The new version of projects is now in beta on Team and Enterprise plans.`）。対象のTeam組織では12/9から既定で有効（ownerが"Keep disabled"を選べば無効のまま）。**本人は個人プラン＝手元の画面で開けない＝X候補にしない・記録のみ**
+- **claude.com/blog：新規3本**＝11/30「Claude projects are now in beta on Team and Enterprise plans」（verbatim `Start one conversation, and Claude runs the work in parallel threads.`）／11/30「Verified U.S. public sector cyber defenders … Claude Mythos in AWS GovCloud」（米国の公共部門向け・対象外）／11/25「Migrating our Messages API to Rust」（技術記事・本人の使い方に影響なし）。いずれも記録のみ
+- anthropic.com/news：一覧の最新はNov 20（IPOの完了・既録）＝差分なし
+- @ClaudeDevs：**未巡回**（11/27〜Xの自動閲覧を停止中・仮ラベル）
+- 巡回チェック：CHANGELOG ✅（curl）／npm ✅／Claude Apps ✅（WebFetch）／claude.com/blog ✅（WebFetch）／Newsroom ✅（WebFetch）／@ClaudeDevs ✗（停止中）
 
 ---
 

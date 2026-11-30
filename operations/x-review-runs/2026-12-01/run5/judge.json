@@ -1,0 +1,211 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのチャットが無料でも無制限になったという発表",
+      "ChatGPTの無料プランでチャットが無制限になった",
+      "ChatGPTのチャットが無料でも無制限になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "前半は発表の紹介で、迷った理由も「画像生成・速度・モデル・・・」と並べるだけなので気持ちが伝わりにくい。結局Plusを続けたのかどうかを一言はっきり書くと読みやすい。",
+      "まさに自分が迷っている有料プランの話で1行目は止まった。最後の「勝ちました」で結局続けたのか分かりにくく、何に月いくら払う判断をしたのかがはっきりすると良い。",
+      "1行目はニュースとして目に留まるが、Plusを続けた結論が自分ごとに落ちきらない。何に使っていてなぜ安定が必要なのかが一言あると人柄が見える。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "B",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた",
+      "8/21に書いた投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPT機能が終了するという発表",
+      "8/21に本人が「無料でもマイGPTは使える」と書いた過去の投稿"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 3.0,
+    "comments": [
+      "「8/21に書いたばかり」の失敗談は人柄が出ていて良いが、前の投稿を知らないので少し置いていかれる。スキルやカスタムアクションが何か分からず中盤で読む気が落ちた。",
+      "前半は発表の要約で、「スキル」「カスタムアクション」が何か分からず読む気が落ちた。8/21に書いたばかりという失敗はくすっとしたので、それを冒頭に置けばもっと人柄が出る。",
+      "終了の知らせは気になるが、スキル・カスタムアクションの説明がなく途中で置いていかれる。＞＜の自虐は少し人柄が出ていて良いが、自分の仕事にどう影響するかが欲しい。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "d8",
+    "text": "AIにブログを書いてもらうとき、「読みやすく」と頼むだけでは伝わらなかったので、直してほしい所を決まりにして渡してます。\n\n・表が文字だけ→「表の大事な語句は太字かマーカーに」\n・リンクが「調査」の一語に貼られる→「出典の名前に貼る」\n\nどちらも一度記事に出てから足しました。",
+    "quote": "",
+    "hash": "1ac0466fcf843577",
+    "label": "C",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「読みやすく」と頼んでも伝わらないこと",
+      "AIに「読みやすく」と頼んでも伝わらない",
+      "AIに「読みやすく」と頼んでもうまく伝わらないこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.33,
+    "comments": [
+      "具体例があって実務に使えそう。リンクの例は自分にはあまり関係なく、もう少し身近な失敗例だと刺さる。",
+      "自分も記事づくりで同じことをしているのですぐ真似できそうと思った。実際に出てしまった記事の失敗例が一言あると、もっと笑えて信頼できる。",
+      "社内でAIにブログを書かせる場合の具体的なコツで、そのまま真似できるのが良い。失敗した記事の実例が1つあるとさらに刺さる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "d7",
+    "text": "AIにブログを書いてもらうとき、「読みやすく」と頼むだけでは伝わらなかったので、直してほしい所を決まりにして渡してます。\n\n・書き出しが「〜わけではありません」→「打ち消しで始めない」\n・表が文字だけ→「表の大事な語句は太字かマーカーに」\n\nどちらも一度記事に出てから足しました。",
+    "quote": "",
+    "hash": "9369f03338ea5cb7",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.33,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「読みやすく」と頼んでも伝わらないこと",
+      "AIに「読みやすく」と頼んでも伝わらない",
+      "AIに「読みやすく」と頼んでもうまく伝わらないこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.0,
+    "comments": [
+      "「〜わけではありません」で始まるのはAIの文章でよく見るので、あるあるで分かりやすい。仕事のメールにも使えそうで真似したくなった。",
+      "「〜わけではありません」で始まるのはAIっぽい文章あるあるで、Cより共感しやすかった。決まりがほかにいくつあるのか分かると続きを読みたくなる。",
+      "「〜わけではありません」で始まるAIっぽさはあるあるで、思わず頷いた。Cより具体的な失敗が見えて面白い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "E",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.67,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5になったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった",
+      "Claude MaxのデフォルトがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "Claudeを知らないので固有名詞だらけで1行目から分からなかった。違いを感じなかった具体的な場面があれば読めそう。",
+      "Claude Maxやモデル名が分からず、有料プランを迷っている段階の自分には遠い話で1行目で流してしまった。どんな作業で試したのか具体例があれば判断材料になる。",
+      "モデル名が並んでいて、使っていない人には違いが分からず1行目で流してしまう。どんな作業で比べたのかがあれば読める。"
+    ]
+  }
+]

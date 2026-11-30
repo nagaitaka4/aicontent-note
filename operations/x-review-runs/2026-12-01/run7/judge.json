@@ -1,0 +1,212 @@
+[
+  {
+    "kind": "candidate",
+    "id": "d10",
+    "text": "AIに記事を書かせるとき、「読みやすく」では伝わらなかったので、直す所を決まりにしてます。\n\n・表が文字だけ→「大事な語句は太字かマーカーに」\n・リンクが「調査」の一語に→「出典の名前に貼る」\n・英語のページにリンク→「日本語版に貼る」\n\nどれも一度記事に出てから足しました。",
+    "quote": "",
+    "hash": "9399ab96872b5a47",
+    "label": "A",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「読みやすく」と頼んでも伝わらない",
+      "AIに「読みやすく」と頼んでも伝わらない",
+      "AIに「読みやすく」と頼んでも伝わらない"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 1.33,
+    "comments": [
+      "具体的な決まりが並んでいて実用的だけど、3つ目あたりで細かすぎて流し読みになった。失敗した記事の具体的な一場面があると親近感が出る。",
+      "具体的な決まりがすぐ使えて役に立つ。ただ1行目が少し長く、決まりを足したきっかけの失敗談が一つあれば人柄が見えてもっと良い。",
+      "自社ブログをAIで回すなら真似できる具体例で、1行目の「伝わらなかった」に共感して止まった。3つ目の英語ページの話は少し細かいので、もう1つ実際に困った例があるともっと保存したくなる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "d8",
+    "text": "AIにブログを書いてもらうとき、「読みやすく」と頼むだけでは伝わらなかったので、直してほしい所を決まりにして渡してます。\n\n・表が文字だけ→「表の大事な語句は太字かマーカーに」\n・リンクが「調査」の一語に貼られる→「出典の名前に貼る」\n\nどちらも一度記事に出てから足しました。",
+    "quote": "",
+    "hash": "1ac0466fcf843577",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「読みやすく」と頼んでも伝わらない",
+      "AIに「読みやすく」と頼んでも伝わらない",
+      "AIに「読みやすく」と頼んでも伝わらない"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "Aとほぼ同じで、項目が2つの分だけ物足りない。「ブログ」と書いてあるので自分ごとにはしやすい。",
+      "Aとほぼ同じで例が2つに減った分、物足りない。1行目が長くて流し見だと読み飛ばしそう。",
+      "Aとほぼ同じ内容で、例が2つだと少し物足りない。1行目がやや長く、流し見だと「直してほしい所を決まりにして渡してます」まで読む前に流れそう。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になった",
+      "ChatGPTの無料プランでチャットが無制限になった",
+      "ChatGPTの無料プランのチャットが無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "1行目は気になって止まった。ただ結局Plusを続けたのか解約したのかが一瞬読み取れず、「勝ちました」の結論をはっきり書いてほしい。",
+      "有料プランで迷っている自分には1行目が刺さる。迷った末にPlusを続けた理由が「安定して使いたい」だけだとやや弱く、何に困ったかの具体があると良い。",
+      "Plusをやめるか迷った話は身近だが、結局どうしたのか（続けたのか）が「安定して使いたいが勝ちました」だけだと一瞬分からなかった。いくら払っていて何に使っているかがあれば判断材料になる。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "D",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いたばかり",
+      "8/21に書いた投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "8/21に「無料でもマイGPTは使える」と書いた自分の過去投稿",
+      "ChatGPTのマイGPTが終了する発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.33,
+    "comments": [
+      "終了の話は驚いて止まったが、スキルやカスタムアクションの説明が専門的で落ちた。「＞＜」で人柄は少し見えた。",
+      "前半は発表の要約で用語が分からず少し読む気が落ちたが、「書いたばかりでした＞＜」で人柄が見えて一気に親しみが湧いた。移行で自分が何をするかまで書いてあれば次も読みたい。",
+      "終了の情報は気になるが、途中は公式発表の要約で、マイGPTを使っていない自分には関係が薄い。「8/21に書いた」は前の投稿を知らないと分からず、使っていた人として何を移すか決めた話があれば読みたい。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "E",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5になった",
+      "Claude MaxのデフォルトがOpus 5になった",
+      "Claude Maxの標準モデルがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "固有名詞ばかりで1行目から何の話か分からなかった。Claudeを知らない人向けの一言説明があれば読める。",
+      "固有名詞が多くて、Claudeを使っていない自分には何の話か分からず1行目で離れそう。どんな作業で試したのかがあれば素人でも比べられる。",
+      "モデル名が並んで、ブログ更新に悩む立場からは自分ごとにならず1行目で流れた。どんな作業で違いを試したのか（記事作成など）が書いてあれば止まったかもしれない。"
+    ]
+  }
+]

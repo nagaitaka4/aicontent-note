@@ -6,7 +6,7 @@ title: AIが文字数を守らないのはなぜ？指示を書き足すより�
 date: 2026-12-01
 url: https://aicontent-note.com/ai-character-count/
 slug: ai-character-count
-status: draft
+status: published
 description: AIが文字数を守らないのは、文章を字ではなくトークンという単位で扱うことが理由の一つと考えられます。字数を守りたいときは、道具で数えた字数をAIに渡して直してもらいます。数える・直す・決めるの分け方と使える頼み方の型、上限の決め方をまとめました。
 eyecatch: eyecatch_0096.png
 eyecatch_alt: 淡いラベンダーの地に「AIが文字数を守らないのはなぜ？」の題と「指示を書き足すより、数える仕組みに」の前置きを置き、大きな鉛筆を持つ女性と、定規でマス目の高さを測る男性、はみ出したマスを指さす男性を描いたイラスト

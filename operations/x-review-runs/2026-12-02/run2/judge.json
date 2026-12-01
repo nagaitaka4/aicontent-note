@@ -1,0 +1,223 @@
+[
+  {
+    "kind": "candidate",
+    "id": "e2",
+    "text": "正直、ブログはほぼAIに任せてますが、公開前に自分の目で見るのはやめられません。\n\n理由は3つです。\n①記事の確認の仕組みが、まとめは「違反0件」なのに途中で違反を出していた\n②ブログへの入力を任せたら、下書きで直した所が2回消えていた\n③直し漏れ0件と出たのに、画面では表が壊れていた",
+    "quote": "",
+    "hash": "edc1a1e9a7bf39f2",
+    "label": "A",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.67,
+      "follow": 3.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "まとめは「違反0件」",
+      "直し漏れ0件",
+      "記事の確認の仕組み",
+      "違反0件"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ブログをAIに任せている人が、AIの出したチェック結果を信じきれない話",
+      "",
+      "ブログをAIに任せれば人のチェックはいらなくなる、という空気"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.67,
+    "comments": [
+      "1行目は共感できるが、①の「確認の仕組み」「違反」が何のことか分からず、そこで読む気が落ちた。結局どうやって確認しているのか一言あると良い。",
+      "失敗が具体的でAI任せの実態が見えて面白い。最後に『だからこう見ている』という自分の確認の仕方が一言あれば、真似したくなってフォローしたくなる。",
+      "1行目は自分の迷いに近くて止まる。①の「確認の仕組み」「違反」が何を指すのか一瞬わからず、そこで少し読む気が落ちた。③の「画面では」も、どの画面かがぼんやりしている。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：まとめは「違反0件」・直し漏れ0件・記事の確認の仕組み・違反0件"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.0,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの標準モデルがOpus 5に変わったというお知らせ",
+      "Claude MaxのデフォルトがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "固有名詞ばかりでClaudeを知らない自分には何の話か分からなかった。違いを感じなかった具体的な作業が1つあれば読める。",
+      "有料プランを迷っている身には『違いを実感できない』は気になるが、Fableが何か分からず置いていかれる。どんな作業で比べたのか一例あれば参考になる。",
+      "モデル名が並んでいて、AIを細かく使い分けている人向けの話に見えた。Web担当の自分にとって何が変わるのかが書いてあれば読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランが無制限になったという発表",
+      "ChatGPTの無料チャットが無制限になったこと",
+      "ChatGPTの無料プランが無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 2.67,
+    "comments": [
+      "1行目は自分にも関係があって止まった。Plusを続けた理由が少しあいまいなので、普段何に使っていて何が困るのかがあるともっと納得できる。",
+      "有料を続けるか迷う話は自分ごとで止まる。最後の『安定して使いたい』の中身（何が困ると思ったか）が具体的だともっと刺さる。",
+      "有料を続けるか迷った話は身近だった。結論が「安定して使いたい」だけで、何を比べて決めたのかが薄い。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "e1",
+    "text": "正直、ブログはほぼAI任せですが、公開前に自分の目で見るのはやめられません。\n\n理由は3つです。\n①記事の確認の仕組みが、まとめは「違反0件」なのに途中で違反を出していた\n②ブログへの入力を任せたら、下書きで直した所が2回消えていた\n③直し漏れ0件のはずが、ブログに入れると表が壊れていた",
+    "quote": "",
+    "hash": "0a19b1d2d0dbc9a2",
+    "label": "D",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.67,
+      "follow": 3.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "まとめは「違反0件」",
+      "直し漏れ0件",
+      "記事の確認の仕組み",
+      "違反0件"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ブログをAIに任せている人が、AIの出したチェック結果を信じきれない話",
+      "",
+      "ブログをAIに任せれば人のチェックはいらなくなる、という空気"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 1.67,
+    "comments": [
+      "③の「ブログに入れると表が壊れていた」はAより分かりやすい。ただ①の「違反」は何の違反か分からないままだった。",
+      "Aとほぼ同じで、③の『ブログに入れると表が壊れた』の方が状況が想像しやすい。どう確認しているかの一言があれば更に良い。",
+      "③が「ブログに入れると表が壊れていた」で場面が浮かびやすく、Aより伝わる。①の「違反」が何の違反かは、やはりわからなかった。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：まとめは「違反0件」・直し漏れ0件・記事の確認の仕組み・違反0件"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "「書いたばかりでした＞＜」で人柄が見えて少し笑った。前半はお知らせの要約っぽいので、自分が何に困るかをもう少し書いてほしい。",
+      "前半は公式発表の要約で情報寄り。『書いたばかりでした＞＜』の人柄は良いので、自分がどう移すか・困ることを一言足すと読みたくなる。",
+      "発表の要約が中心で、最後の「書いたばかりでした＞＜」に人柄が少し出ている。自分の業務にどう影響したかがあれば、もっと読みたくなる。"
+    ]
+  }
+]

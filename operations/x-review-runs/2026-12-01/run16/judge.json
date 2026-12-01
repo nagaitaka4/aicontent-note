@@ -1,0 +1,218 @@
+[
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "A",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPT機能が終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPT終了の発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "前半は終了の告知の要約でニュースっぽいが、「書いたばかりでした＞＜」で人柄が出て少し親しみが湧いた。代わりにどうするかが一言あると次も読みたくなる。",
+      "前半は公式発表の要約で流し読みになりかけたが、「書いたばかりでした＞＜」で人柄が出た。移すと実際どうなったかの一言があれば役に立つ。",
+      "前半は終了の告知の要約でニュースに見える。自分の過去記事が外れた「＞＜」で少し人柄が出るが、移行してどうするかまであれば実務の参考になる。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.67,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの標準モデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5になったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.67,
+    "comments": [
+      "1行目からClaudeの製品名が並び、知らない自分には何の話か分からず読み飛ばした。どんな作業で比べたかが具体的にあれば分かりやすい。",
+      "Fableが何か分からず比較の意味が取れなかった。有料プランを迷っている身としては、どんな作業で試したかが書いてあれば判断材料になる。",
+      "モデル名が並びWeb担当の私には遠い。「違いが分からない」は正直だが、どんな使い方で比べたかが無いので得るものが少ない。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "h3",
+    "text": "AIが書いた記事は「読みやすく」では足りず、決まりにしてます。\n\n・タイトルの言葉や専門用語を説明しない→「説明する」\n・「なぜ？」の記事に私の話で答える→「一般論で」\n\nAIに「この話を知らない人として読んで」と頼んだら、私とAIの間でしか通じない呼び方を指摘されました。",
+    "quote": "",
+    "hash": "c30f6978262902fe",
+    "label": "C",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "決まりにしてます（何の決まりか）",
+      "決まり（何の決まりか）"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 1,
+    "premise_topics": [
+      "AIが書いた記事は読みにくい・伝わりにくいという話",
+      "AIが書いた記事は読みやすくしようと言われる",
+      "AIの記事は「読みやすく」と頼むだけでは足りないという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 3.0,
+    "comments": [
+      "AIに「知らない人として読んで」と頼むのは真似できそうで良い。ただ「私とAIの間でしか通じない呼び方」が何だったのか分からず、オチがぼやけた。",
+      "箇条書きの「→」の読み方に一瞬迷った。最後の指摘された呼び方が具体的でないので、オチが弱い。",
+      "社内でAIに記事を書かせる参考になりそう。矢印の箇条書きが一瞬読み取りにくく、指摘された呼び方の具体例が無いので最後がぼやける。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：決まりにしてます（何の決まりか）・決まり（何の決まりか）"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "h4",
+    "text": "AIが書いた記事は「読みやすく」では足りず、決まりにしてます。\n\n・タイトルの言葉や専門用語を説明しない→「説明する」\n・「なぜ？」の記事に私の話で答える→「一般論で」\n\nAIに「この話を知らない人として読んで」と頼んだら、私とAIの間だけの呼び方「記事の検査」を指摘されました。",
+    "quote": "",
+    "hash": "c7962d33ed89be3b",
+    "label": "D",
+    "avg": {
+      "stop": 3.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "記事の検査"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 1,
+    "premise_topics": [
+      "AIが書いた記事は読みにくい・伝わりにくいという話",
+      "AIが書いた記事は読みやすくしようと言われる",
+      "AIの記事は「読みやすく」と頼むだけでは足りないという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.33,
+    "comments": [
+      "「記事の検査」という具体的な呼び方が出て、内輪の言葉が実際に混ざっていたのが分かり面白い。箇条書きの「→」の意味が一瞬取りづらかった。",
+      "「記事の検査」と実例があるのでCより状況が浮かび、ちょっと笑えた。箇条書きの「→」の意味がもう少し分かりやすいと良い。",
+      "「記事の検査」という具体例があるので、身内言葉が読者に通じないという気づきが実感できる。箇条書きの矢印の意味が分かりにくいのだけ惜しい。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：記事の検査"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTが無料でも無制限で使えるようになったこと",
+      "ChatGPTの無料プランのチャットが無制限になったこと",
+      "ChatGPTの無料プランのチャットが無制限になった話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.67,
+    "comments": [
+      "有料を続けるか迷う気持ちは共感できる。「画像生成・速度・モデル・・・」が箇条の途中で終わっていて、何と比べて迷ったのかがもう少し具体的だと良い。",
+      "有料を続けるか迷った話は自分と同じ悩みで刺さった。「・・・」で終わった比較の中身がもう一言あるとより参考になる。",
+      "有料を続けるか迷う過程は共感できる。ただ1行目はニュースの紹介で、迷った理由の「画像生成・速度・モデル」が羅列だけなので判断の決め手が伝わりにくい。"
+    ]
+  }
+]

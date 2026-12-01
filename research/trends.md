@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-01
+最終更新: 2026-12-02
 
+
+---
+
+## [2026-12-02] 調査結果（デイリー・水曜）
+
+- **npm：新しい版が2つ**＝2.1.333（2026-11-30 19:04 UTC）・2.1.334（2026-12-01 18:55 UTC）。CHANGELOG.mdの先頭は`## 2.1.333`（2.1.334の節はまだ無い）。2.1.333の主な中身：`/code-review`がリポジトリ直下のREVIEW.mdに従うように（verbatim `Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch`）／ワークフローの1つのエージェントだけ止められる／`git status`が遅いと最初の返事が最大10分待たされた不具合の修正ほか。残りはmod（プラグイン）向けの追加が大半＝**本人の使い方に直接の変化なし・記録のみ**
+- **Claude Appsリリースノート：新規2件（December 1, 2026）**＝①「Time spent in your monthly recap」（verbatim `now shows an estimate of your time with Claude, for days starting from November 22, 2026.`・[ヘルプ](https://support.claude.com/en/articles/15672559-see-your-monthly-recap)）②「Claude for Apple Watch」（verbatim `You can now have voice conversations with Claude from your Apple Watch.`）。①は個人プランでも見られる可能性＝`ideas.md`に記録（本人の画面で数字を見られたら投稿の材料）。②は本人の使い方に関係なし
+- claude.com/blog：11/30の2本（既録）より新しい記事なし＝差分なし
+- anthropic.com/news：「Latest news」に`December 1, 2026`の日付だけ見える（題・リンクは取得できず）。一覧の最新はNov 20（既録）。⚠️ X上（Yahoo!リアルタイム検索で見えた範囲）では①@AnthropicAI「格子暗号に関する理論論文を公開」②「次のモデルの事前学習を少なくとも6週間遅らせる」（@goto_finance）③@ClaudeDevs「Claude SecurityのプラグインをGitHub Actionとして実行できる」が話題。**どれも今朝の巡回面では一次情報を確認できていない**＝記録のみ・X候補にしない
+- @ClaudeDevs：本人のアカウントでは未巡回（停止中）。Yahoo!リアルタイム検索の結果に上の③が引用で表示された
+- 巡回チェック：CHANGELOG ✅（curl）／npm ✅／Claude Apps ✅（WebFetch）／claude.com/blog ✅（WebFetch）／Newsroom △（12/1の項目の題が取れず）／@ClaudeDevs △（Yahoo!経由の引用のみ）
 
 ---
 

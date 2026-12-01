@@ -1,6 +1,14 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-01
+最終更新: 2026-12-02
+
+---
+
+## [2026-12-02] 調査結果（デイリー・水曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)・WebFetch・先頭約4万字）：**新規1件**＝November 30, 2026「Find live events in ChatGPT」（verbatim `ChatGPT can help you discover live events, including concerts, sports, comedy and theater shows.`）。本人の使い方（ブログ運用）に関係なし＝記録のみ
+- Google Antigravity：利用規約が変わり、他社のAIエージェント（Claude Code等）からの呼び出しが許可されたとX上で話題（@_mohansolo・Yahoo!リアルタイム検索で確認）。一次情報（antigravity.google/terms/）は未読・本人は未使用＝記録のみ
+- Gemini・国産AIライティングツール：本人の使い方に影響する差分は見当たらず
 
 ---
 

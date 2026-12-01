@@ -95,6 +95,8 @@ research/配下の更新時にX向きと判断したAI動向ネタ。
 
 > **📅 2026-10-22 06〜07時台（`x-morning-brief`・木曜）：追記1件（`research-20261022-01`＝Claude Duet）→ 下書き（自作の朝ブリーフ×Duet）は盲検不合格（「Claude Duet」「ブリーフ」が3人とも通じない）＝キュー投入なし。**`research-20261021-01`（ChatGPTのチャットのロック・本人の画面で未確認）は期限（〜10/23）内だが下書きなし
 
+> **📅 2026-12-02 06〜07時台（`x-morning-brief`・水曜）：追記1件（`research-20261202-01`＝毎月のふりかえりにClaudeを使った時間の推計）＝本人の画面で未確認のため下書きなし。ほかはClaude Code 2.1.333（mod向け中心）・Apple Watch・ChatGPTのイベント検索＝採用基準外で記録のみ**
+
 > **📅 2026-11-27 06〜07時台（`x-morning-brief`・金曜）：追記0件（Claude Code・Anthropic・ChatGPTとも差分なし）。期限内の生存行は`research-20261125-01`・`-02`（期限11/28・どちらも本人の画面で未確認）**
 
 > **📅 2026-11-25 06〜07時台（`x-morning-brief`・水曜）：追記2件（`research-20261125-01`＝Claudeで作ったアーティファクトをMac・Windowsのアプリとして入れられる〔ベータ・全プラン〕・`research-20261125-02`＝毎月のふりかえり〔Reflect〕がベータを終え、Claude Codeのセッションも材料に）＝どちらも本人の画面で未確認のためキュー投入なし。**Skills over MCP（MCPサーバーがスキルを配れる）は使う側が変わらない＝research/への記録のみ
@@ -107,6 +109,7 @@ research/配下の更新時にX向きと判断したAI動向ネタ。
 
 | ID | 使う側の何が変わるか | 出典 | 鮮度期限 | 軸 |
 |---|---|---|---|---|
+| research-20261202-01 | **Claudeの毎月のふりかえり（設定の「Reflect」）に、Claudeを使った時間の推計が出るようになった（11/22以降の日が対象）。**1か月でどれだけClaudeと作業したかが数字で見える。⚠️ 本人の画面で出るか・どの数字かは未確認＝本人が画面で見て数字を言えば、そのまま投稿の材料（「ブログをほぼ任せている私の1か月は◯時間」） | [Claude Appsリリースノート](https://support.claude.com/en/articles/12138966-release-notes) December 1, 2026「Time spent in your monthly recap」verbatim `now shows an estimate of your time with Claude, for days starting from November 22, 2026.` | 12/4 | ② |
 | research-20261124-01 | **ChatGPTのチャットがGPT-6.2に順次切り替わり始めた（11/23付・Plus・Pro・Business・Enterprise）。**細かい指示に従う率が62.5%→78.1%（公式の社内テスト）＝記事の見直しを頼むときの指示の通り方が変わるかもしれない。本人はPlusで見直しに使っている | [ChatGPTリリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) verbatim `GPT‑6.2 starts rolling out globally to ChatGPT Plus, Pro, Business and Enterprise tiers today in the Chat tab.` | 11/26 | ② |
 | research-20261124-02 | **Claude Codeのデスクトップアプリで、横のパネル（ファイル・変更・ターミナル）がセッションの隣のタブで開くようになった（Macから順次）。**並べて見る・別ウィンドウに出すこともできる。本人はMacのデスクトップアプリで作業している | [@ClaudeDevs](https://x.com/ClaudeDevs/status/2124978802006851961) verbatim `Files, Changes, Terminal and your other tools now open as tabs beside your session.` / `Rolling out on Mac.` | 11/27 | ② |
 | research-20261125-01 | **Claudeに作ってもらったアーティファクト（小さな画面やツール）を、MacやWindowsのアプリとして入れられるようになった（ベータ・Claude Desktopの全プラン）。**自分のウィンドウとアイコンで開き、許せば通知やメニューバーにも出せる。作るのも動かすのも使用量の上限に数えられる。本人はMacのデスクトップアプリで作業している | [Claude Appsリリースノート](https://support.claude.com/en/articles/12138966-release-notes) November 24 verbatim `You can now install an artifact that Claude makes for you as an app on your Mac or Windows computer.`／[@ClaudeDevs](https://x.com/ClaudeDevs/status/2125315493771059685) verbatim `It's in beta on all plans in Claude Desktop (on Enterprise, an owner needs to switch it on first).` / `Building the app and any calls it makes to Claude count toward your usage limits.` | 11/28 | ② |

@@ -236,3 +236,4 @@ MDファイルの `eyecatch_alt` の内容をそのままコピーして貼り�
 | 92 | - | - | ai-yesman-sycophancy.md | 2026-11-24 |
 | 93 | - | - | ai-scheduled-tasks-overnight.md | 2026-11-25 |
 | 94 | - | - | blog-rewrite-ai.md | 2026-11-27 |
+| 95 | - | - | vibe-coding-risks.md | 2026-12-01 |

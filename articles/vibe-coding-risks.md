@@ -3,10 +3,10 @@ no: 95
 series:
 series_no:
 title: バイブコーディングの危険性は？コードを読まずに任せて起きたこと
-date: 2026-11-29
+date: 2026-12-01
 url: https://aicontent-note.com/vibe-coding-risks/
 slug: vibe-coding-risks
-status: draft
+status: published
 description: バイブコーディングには、情報漏れなどのセキュリティの危険と、AIが作ったプログラムが動くのに間違った結果を出す危険があります。記事づくりをAIに任せる私の手元で起きた3つの間違いと、AIの「OK」だけを信じずに結果を確かめる方法、使える指示の型をまとめました。
 eyecatch: eyecatch_0095.png
 eyecatch_alt: 淡いミントの灰色の地に「バイブコーディングの危険性は？」の題と「動くのに、結果が違う」の説明を置き、コード編集の窓を支える女性と、虫めがねで「OK」のカードの注意の印をのぞく男性を描いたイラスト

@@ -740,23 +740,29 @@ def main(path):
     chunks = []
     # 2026-12-02（no.97）：【バッド】の直後と【グッド】の直後に並べた「直す前と後」の文の組は、
     # 最小限の直しを見せるので似ていて当然。この組だけは類似度の対象から外す（ほかの組み合わせは見る）。
+    # ブロックの中の文（複数行・1行に複数の文でも）をすべて組にする。
     bad_good_pairs = set()
-    last_bad = None
+    bad_sents = []
     block_kind = None
+    def block_sents(l):
+        return [x.strip() for x in re.split(r"(?<=。)", l) if x.strip()]
     for line in body.split("\n"):
         line = line.strip()
         m_block = re.match(r"^【(バッド|グッド)】", line)
         if m_block:
+            if m_block.group(1) == "バッド":
+                bad_sents = []
             block_kind = m_block.group(1)
             continue
         if not line:
             block_kind = None
             continue
         if block_kind == "バッド":
-            last_bad = line
-        elif block_kind == "グッド" and last_bad:
-            bad_good_pairs.add((last_bad, line))
-            last_bad = None
+            bad_sents.extend(block_sents(line))
+        elif block_kind == "グッド":
+            for g in block_sents(line):
+                for b in bad_sents:
+                    bad_good_pairs.add((b, g))
         if not line or line.startswith(("#", "---", "＼", "[", "【")):
             continue
         # 2026-09-04：画像行（![alt](url "caption")）は読者が読む文ではない。

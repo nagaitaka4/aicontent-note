@@ -14,6 +14,7 @@ import re
 import subprocess
 import sys
 import itertools
+from pathlib import Path
 import difflib
 from constraints import T, VAGUE_NOUN_RE, SOURCE_ONLY_RE, ISO_DATE_RE
 from collections import Counter
@@ -678,9 +679,29 @@ def main(path):
     )
     long_sents = []
     all_sents = []
+    # 2026-12-02（no.97）：【バッド】【グッド】で「直す前と後」として、公開済みの別の記事の文を
+    # 一字一句そのまま引いたときは、元の記事の文なので60字を数えない（引用を縮めると事実が変わる）。
+    # 対象は、その文が articles/ の別の記事に、装飾を外した形でそのまま入っている場合だけ。
+    quote_corpus = None
+    def is_site_quote(sent):
+        nonlocal quote_corpus
+        if quote_corpus is None:
+            parts = []
+            for other in Path(path).resolve().parent.glob("*.md"):
+                if other.resolve() == Path(path).resolve():
+                    continue
+                t = strip_decoration(re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", other.read_text(encoding="utf-8")))
+                parts.append(re.sub(r"<br>", "", t))
+            quote_corpus = "\n".join(parts)
+        return sent in quote_corpus
+    in_quote_block = False
     for line in sent_src.split("\n"):
         line = line.strip()
         if not line or line in BOILERPLATE_EXACT:
+            in_quote_block = False
+            continue
+        if re.match(r"^【(バッド|グッド)】", line):
+            in_quote_block = True
             continue
         if re.match(r"^(#|---|\||＼|\[お問い合わせ)", line):
             continue
@@ -689,7 +710,7 @@ def main(path):
             if len(sent) < 5:
                 continue
             all_sents.append(len(sent))
-            if len(sent) > T["sentence_max"]:
+            if len(sent) > T["sentence_max"] and not (in_quote_block and is_site_quote(sent)):
                 long_sents.append((len(sent), sent[:40] + "…"))
     if not report("60字を超える一文がない", not long_sents, f"{len(long_sents)}件"):
         for n, s in long_sents:
@@ -717,8 +738,25 @@ def main(path):
         failures += 1  # 2026-09-03修正：[NG]を表示しながら件数に加算していなかった
 
     chunks = []
+    # 2026-12-02（no.97）：【バッド】の直後と【グッド】の直後に並べた「直す前と後」の文の組は、
+    # 最小限の直しを見せるので似ていて当然。この組だけは類似度の対象から外す（ほかの組み合わせは見る）。
+    bad_good_pairs = set()
+    last_bad = None
+    block_kind = None
     for line in body.split("\n"):
         line = line.strip()
+        m_block = re.match(r"^【(バッド|グッド)】", line)
+        if m_block:
+            block_kind = m_block.group(1)
+            continue
+        if not line:
+            block_kind = None
+            continue
+        if block_kind == "バッド":
+            last_bad = line
+        elif block_kind == "グッド" and last_bad:
+            bad_good_pairs.add((last_bad, line))
+            last_bad = None
         if not line or line.startswith(("#", "---", "＼", "[", "【")):
             continue
         # 2026-09-04：画像行（![alt](url "caption")）は読者が読む文ではない。
@@ -757,6 +795,7 @@ def main(path):
         and difflib.SequenceMatcher(None, a, b).ratio() >= T["similarity_threshold"]
         and not (link_href(a) and link_href(a) == link_href(b))  # 同じ内部リンクの本文/関連記事欄への重複掲載は仕様上OK
         and not (link_href(a) and link_href(b))  # 内部リンク導入文同士は「〜は「記事名」で〜」の型が似るため除外
+        and (a, b) not in bad_good_pairs and (b, a) not in bad_good_pairs  # 直す前と後の組（上の2026-12-02）
         and not (
             a.lstrip().startswith("・") and b.lstrip().startswith("・")
             and difflib.SequenceMatcher(None, a, b).ratio() < 0.99

@@ -1,0 +1,209 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "A",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.0,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.67,
+    "comments": [
+      "知らない名前ばかりで、自分には関係ない話に見えて流しました。何に使って違いが分からなかったのか具体例があれば読めました。",
+      "「Fable」が何か分からず、そこで置いていかれた。有料プランを迷っている身としては、どんな作業で比べて差がなかったのか具体例が1つあれば参考になった。",
+      "モデル名の話ばかりで、ブログを回す立場からは自分ごとにならない。何の作業で差が出なかったのか具体例があれば読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 2,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "8/21に投稿者が「無料でもマイGPTは使える」と書いた",
+      "8/21に書いた「無料でもマイGPTは使える」という投稿"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 2,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "ChatGPTを使っているので1行目で止まりました。8/21に書いたばかりという失敗は人柄が見えて良いが、全体はほぼニュースの要約です。",
+      "発表の要約が中心で、最後の「書いたばかりでした＞＜」は前の投稿を知らないとピンとこない。マイGPTを使っていた人がこの後どうするか、自分の移行の判断があれば読みたくなる。",
+      "前半は公式発表の要約で、前の投稿を知らないと＞＜の部分が伝わりにくい。自分の業務で何が困るかが書いてあれば刺さる。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "u4",
+    "text": "ブログはほぼAI任せですが、公開ボタンだけは私が押してます。\n\n主な理由\n①AIは決めた所しか見ない。記事に変な記号が2週間出ていた\n②変でも「たぶん大丈夫」で流す。直した記事が元に戻った\n③全部合格でも、題に答えていない記事を「出せます」と言う\n\n今も公開前に、PCで読み直しています。",
+    "quote": "",
+    "hash": "830c3b96f3f0bdb8",
+    "label": "C",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.67,
+    "comments": [
+      "「公開ボタンだけは私が押す」が具体的で止まりました。理由3つが実際の失敗談なので納得感があり、どうやって見つけたかがもう少しあると更に良いです。",
+      "「変な記号が2週間」「直した記事が元に戻った」の失敗が具体的で、AIに任せ始めた自分にも刺さる。最後の「今も」は少し弱く、何をどう読み直しているかが一言あるともっと良い。",
+      "AI任せで回している実例と失敗が具体的で、外注か内製か迷う身には参考になる。③が少し分かりにくいので、どう気づいたか一言あるとさらに良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "u6",
+    "text": "ブログはほぼAI任せですが、公開ボタンだけは私が押してます。\n\n主な理由\n①AIは決めた所しか見ない。記事に変な記号が2週間出ていた\n②変でも「たぶん大丈夫」で流す。直した記事が元に戻った\n③全部合格でも、題に答えていない記事を「出せます」と言う\n\n公開前に、PCで全部読み直しています。",
+    "quote": "",
+    "hash": "c7e58c36ab14257d",
+    "label": "D",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.33,
+    "comments": [
+      "Cとほぼ同じで面白いです。締めの「全部読み直しています」の方が手間をかけている感じが伝わり、少しだけ信頼できます。",
+      "失敗の具体例が効いていて、AI任せでも最後は自分で見るという姿勢に信頼感がある。締めの「全部読み直しています」で本気度が伝わる。③は一瞬意味を考えたので、もう少しかみ砕くと読みやすい。",
+      "Cとほぼ同じで具体的な失敗が効いている。「全部読み直す」で締めが少し強く、手間がかかる印象も出るので、どのくらいの時間かあると判断しやすい。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのチャットが無料でも無制限になったこと",
+      "ChatGPTの無料プランでチャットが無制限になった",
+      "ChatGPTの無料プランでチャットが無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "迷って続けた判断は見えますが、結論が普通で引っかかりが少ないです。何に一番使っているから続けたのかがあると良いです。",
+      "有料を続けるか迷っている今の自分にぴったりの話で止まった。「画像生成・速度・モデル・・・」の迷いの中身がもう少し具体的なら、判断の参考としてもっと価値があった。",
+      "迷った末の判断は見えるが、理由が並ぶだけで情報寄り。仕事でどう使っていてPlusが必要だったかがあれば共感しやすい。"
+    ]
+  }
+]

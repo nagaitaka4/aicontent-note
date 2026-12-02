@@ -1,0 +1,218 @@
+[
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "A",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "前半は終了のお知らせの要約で、ニュースっぽく感じた。「書いたばかりでした＞＜」は人柄が見えて良いので、自分がどう困るかをもう少し書いてほしい。",
+      "前半は発表の要約で、ニュース紹介に見えます。「書いたばかり＞＜」の一言で人柄は出ますが、自分はこれからどうするかがあれば次も読みたくなります。",
+      "前半は公式発表の要約で、マイGPTを使っていない私には遠い話。自分の過去投稿が外れた『＞＜』は人柄が出ていて良いが、それなら代わりにどうするかまで欲しい。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "B",
+    "avg": {
+      "stop": 3.0,
+      "fun": 2.0,
+      "follow": 2.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になったという話",
+      "ChatGPTの無料プランのチャットが無制限になったという変更",
+      "ChatGPTの無料プランのチャットが無制限になったという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "「画像生成・速度・モデル・・・」で結局何が決め手か分かりにくく、読む気が落ちた。Plusを続けた結論と、具体的に何が困りそうだったかを一言あれば良い。",
+      "Plusを続けた決断は有料プランで迷う自分に刺さりますが、理由が「安定して使いたい」だけで薄いです。何に困って続けたのか具体的な場面があると良くなります。",
+      "『迷いました』の中身が単語の羅列で、何を比べて決めたのかが見えない。仕事でどう使っていてPlusが必要だったのかが分かれば参考になる。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "g2",
+    "text": "正直、ブログはほぼAI任せですが、公開前の目視はやめられません。\n\n主な理由\n①差し替えを頼んだ記事を開くと、前の版に戻っていた\n②下書きで私が直した所を、AIが送り直しで2回消していた\n③公開中の記事に、原稿の記号がそのまま2週間出ていた\n\n今は公開前に、PCで全部読み直してます。",
+    "quote": "",
+    "hash": "84316c91a2598462",
+    "label": "C",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "原稿の記号"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      "ブログをAIに任せると楽になるという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 2.0,
+    "comments": [
+      "失敗が具体的で、AIに任せても最後は自分で見るという実感が伝わる。どうやって読み直しているか（チェックの仕方）が少しあればもっと参考になる。",
+      "失敗の3つが具体的で、AI任せの怖さがリアルに伝わります。「原稿の記号」が何のことか少し分かりにくく、確認で何を見ているかのコツが一つあるとさらに良いです。",
+      "AIに任せようか迷っている私には具体的な失敗3つがそのまま刺さる。『原稿の記号』が何か一言あればもっと想像しやすい。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：原稿の記号"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "g5",
+    "text": "正直、ブログはほぼAI任せですが、公開前の目視はやめられません。\n\n主な理由\n①差し替えを頼んだ記事を開くと、前の版に戻っていた\n②下書きで私が直した所を、AIが送り直しで2回消していた\n③公開中の記事に、原稿の記号がそのまま2週間出ていた\n\n今は公開ボタンの前に、PCで全部読み直してます。",
+    "quote": "",
+    "hash": "b34de0d60b73df52",
+    "label": "D",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "原稿の記号"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      "ブログをAIに任せると楽になるという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.0,
+    "comments": [
+      "Cとほぼ同じで、「公開ボタンの前に」の方が場面が浮かんで少し良い。読み直しで実際に何を見つけたかの一例があれば更に良い。",
+      "Cとほぼ同じで、「公開ボタンの前に」の方が場面が浮かびやすく少しだけ良いです。読み直しで実際に見つけたことが一つあると締まります。",
+      "Cとほぼ同じで、『公開ボタンの前に』の方が最後の一手は自分で押すという線引きが見えて少し良い。失敗の後にどう防いでいるかがもう一歩あるとさらに良い。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：原稿の記号"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "E",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5になったという変更",
+      "Claude MaxのデフォルトモデルがOpus 5になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "Claudeを知らないので固有名詞だらけで1行目から分からなかった。どんな作業で試して違いが無かったのかが書いてあれば読める。",
+      "Fableが何か分からず、そこで読む気が落ちました。自分の使い方を具体的に書くと、違いを感じない理由が伝わって面白くなります。",
+      "モデル名が並ぶだけで、ブログ運用の私には違いが何に効くのか分からない。どんな作業で試して差が無かったのかを書いてほしい。"
+    ]
+  }
+]

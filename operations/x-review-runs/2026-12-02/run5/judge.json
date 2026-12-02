@@ -1,0 +1,210 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "A",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったという発表",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.67,
+    "comments": [
+      "モデル名が並んでいて何の話か分からず、1行目で離れました。違いを感じなかった具体的な作業例があれば読めたと思います。",
+      "モデル名が並んで、有料プランを迷っている私には違いの意味が分からず置いていかれた。どんな作業でどう差が出なかったかの具体例が1つあれば読める。",
+      "1行目が発表の要約で、Web担当の自分には関係が薄い。Fableが何か分からず比較の意味が伝わらない。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "B",
+    "avg": {
+      "stop": 3.67,
+      "fun": 2.67,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのチャットが無料でも無制限になったこと",
+      "ChatGPTのチャットが無料でも無制限になったという変更",
+      "ChatGPTが無料でも無制限になった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "1行目は気になって止まりました。最後の「安定して使いたい」が結局Plusを続けたのか分かりにくいので、結論をはっきり書いてほしいです。",
+      "有料を続けるか迷う話は自分ごとで刺さったが、「画像生成・速度・モデル・・・」が箇条の途中で終わっていて、何が決め手だったかがぼやけた。比べた点を一言ずつ書けば判断材料になる。",
+      "迷った末にPlus継続という決断は見えるが、理由が「・・・」で曖昧になり読み流した。何に使っていて何が決め手だったかが具体的なら良い。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "h2",
+    "text": "正直、ブログはほぼAI任せですが、公開前の目視はやめられません。\n\n主な理由\n①AIが差し替えたはずの記事が、前の版に戻っていた\n②編集画面で私が直した所を、AIが送り直しで2回消していた\n③公開中の記事に、変換されない記号が2週間出ていた\n\n今も公開ボタンの前に、PCで全部読み直してます。",
+    "quote": "",
+    "hash": "a437f5c5a89c137b",
+    "label": "C",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ブログをAIに任せていること",
+      "",
+      "ブログをAI任せにすれば目視チェックは要らなくなる、という期待"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 2.0,
+    "comments": [
+      "具体的な失敗が3つあってリアルで面白いです。「変換されない記号」が何か少しピンとこないので、例が一つあると良いです。",
+      "具体的な失敗が3つあって、AI任せでも目視が要る理由がよく分かった。③の「変換されない記号」が何なのか少し引っかかったのと、どう防いでいるかが一言あれば真似できる。",
+      "具体的な失敗3つがリアルで、AI内製を考える自分にはまさに知りたい話。どう防いでいるか一言あればもっと良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 2,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "8/21に本人が「無料でもマイGPTは使える」と書いた過去の投稿",
+      "8/21に本人が「無料でもマイGPTは使える」と投稿していた"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.33,
+    "comments": [
+      "「8/21に書いたばかり」は前を知らないと少し分からないですが、失敗した感じは伝わります。終了発表の説明が中心で、ニュースの紹介に近く感じました。",
+      "前半は発表の要約で、使っていない私には関係が薄く感じた。「8/21に書いたばかり」は前の投稿を知らないと響かないので、自分の仕事にどう影響するかを書いてほしい。",
+      "公式発表の要約が中心で、前の投稿を知らないと「＞＜」の意味が薄い。用語も説明がなく流してしまう。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "h1",
+    "text": "正直、ブログはほぼAI任せですが、公開前の目視はやめられません。\n\n主な理由\n①AIが差し替えたはずの記事が、前の版に戻っていた\n②編集画面で私が直した所を、AIが送り直しで2回消していた\n③公開中の記事に、本来は消える記号が2週間出ていた\n\n今も公開ボタンの前に、PCで全部読み直してます。",
+    "quote": "",
+    "hash": "6fa940acd85b75d6",
+    "label": "E",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ブログをAIに任せていること",
+      "",
+      "ブログをAI任せにすれば目視チェックは要らなくなる、という期待"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.0,
+    "comments": [
+      "Cとほぼ同じで、具体的な失敗が見えて信用できます。「本来は消える記号」の方が少しイメージしやすいですが、何の記号かの例があればもっと良いです。",
+      "Cとほぼ同じで、失敗の具体例が効いていて自分も気をつけようと思えた。「本来は消える記号」の方が状況は想像しやすいが、防ぎ方が一言あるともっと保存したくなる。",
+      "Cとほぼ同じで刺さる。③の「本来は消える記号」の方が状況が想像しやすいが、対策が一言あるとさらに良い。"
+    ],
+    "pass": true,
+    "why": []
+  }
+]

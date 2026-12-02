@@ -1,0 +1,211 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になったという変更",
+      "ChatGPTの無料プランでもチャットが無制限になった",
+      "ChatGPTの無料プランでもチャットが無制限になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 2.67,
+    "comments": [
+      "1行目は気になるが、後半は迷った末の結論が少し分かりにくい。Plusを続けたのか、何に月いくら払う価値を感じたのかがはっきりすると良い。",
+      "有料を続けるか迷っている自分にはちょうど刺さる話題。ただ「何に使っているから続けたか」が具体的だともっと参考になる。",
+      "前半は発表の要約で流しそうになった。迷った末に何を選んだのか（Plusを続けたのか）が最後に一言はっきり書いてあると分かりやすい。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "g1",
+    "text": "アイキャッチをChatGPTで作るとき、「おしゃれに」だと通じにくいです。デザインの言葉で頼むのがコツです。\n・タイトルが目立たない→「ジャンプ率（文字の大小の差）をつけて」\n・絵が好みと違う→「影のないフラットな絵で」\n・画面が窮屈→「文字と絵は高さの6割ほど、余白に何も置かない」",
+    "quote": "",
+    "hash": "4c0ce9fd4c73696e",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「おしゃれに」と頼んでも思った絵にならないこと",
+      "",
+      "AIにアイキャッチを頼むとき「おしゃれに」と頼みがちだという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 0,
+    "profile_votes": 1,
+    "avg_rank": 3.33,
+    "comments": [
+      "すぐ使えるコツで保存はしたくなるが、情報だけで書き手の顔は見えない。実際に失敗した画像の話が一言あれば親しみが出る。",
+      "すぐ使えるコツで保存したくなる。ただ書き手の失敗談や試した回数が見えないので、人柄は伝わらない。",
+      "すぐ使える言い換えで保存したくなる。実際に失敗した1枚の話があると人柄も見えてもっと良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "C",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.67,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの標準モデルがOpus 5に変わったこと",
+      "Claude Maxの標準モデルがOpus 5に変わった",
+      "Claude Maxの標準モデルがOpus 5に変わったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "1行目から知らない名前ばかりで、Claudeを使っていない自分には関係ない話に見えて流した。違いを感じなかった具体的な作業が書いてあれば読めた。",
+      "モデル名が続いてAI初心者の自分には置いていかれる。どんな使い方で比べたのかが書いてあれば読める。",
+      "モデル名が多くて自分には関係ない話に見えた。どんな作業で比べたのか一例あれば読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "D",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.67,
+      "follow": 3.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた投稿",
+      "8/21の投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 1.67,
+    "comments": [
+      "終了の話は気になって止まったし、「書いたばかりでした＞＜」に人柄が出ていて良い。中盤は発表の要約っぽく、マイGPTを使っている人が今何をすればいいかが一言あると助かる。",
+      "前半は発表の要約だが、「書いたばかりでした＞＜」で人柄が見えて止まった。移し替えを実際にどうしたかまであると次も読みたくなる。",
+      "自分の過去投稿がすぐ外れた失敗は人間味があって良い。マイGPTを何に使っていて、終了後どうするかがあると役に立つ。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "g2",
+    "text": "アイキャッチをChatGPTで作るとき、「おしゃれに」だと通じにくいです。デザインの言葉で頼むのがコツです。\n・タイトルが目立たない→「大きく見せる語と小さく添える語を分けて」\n・絵が好みと違う→「影のないフラットな絵で」\n・画面が窮屈→「文字と絵は高さの6割ほど、余白に何も置かない」",
+    "quote": "",
+    "hash": "fd2d0f9c40a0f43c",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「おしゃれに」と頼んでも思った絵にならないこと",
+      "",
+      "AIにアイキャッチを頼むとき「おしゃれに」と頼みがちだという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 0,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "Bより1行目の言い方が分かりやすく、専門用語がないので読みやすい。ただ情報だけなので、書き手がどう困ったかが少しあると良い。",
+      "Bより1つ目の頼み方が素人にも分かりやすい。ただ情報だけで書き手の顔が見えない。",
+      "専門用語なしで言い換えてあり、Bより素人にも伝わる。実際の失敗例が1つあればもっと止まる。"
+    ],
+    "pass": true,
+    "why": []
+  }
+]

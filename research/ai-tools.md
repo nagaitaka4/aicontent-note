@@ -1,6 +1,13 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-02
+最終更新: 2026-12-03
+
+---
+
+## [2026-12-03] 調査結果（デイリー・木曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)・WebFetch・先頭約4万字＝9/25まで読めた）：**新規5件**＝Dec 2「Dots are rolling out to Plus in supported regions…」（verbatim `We're also gradually rolling out dots to ChatGPT Plus users in all supported regions.`・18歳以上）／Dec 2「An updated ChatGPT mobile experience」（タブバーに好きな機能を固定）／Dec 2「Sign in to websites with 1Password in ChatGPT Work and dots」（Plus・Pro・Business）／Dec 1「Find movies and showtimes」（米国のみ）／Dec 1「Buy gift cards directly in ChatGPT」（米国のみ）。**どれも本人の使い方（記事の見直し）に直接の変化なし**。dotsは本人がPlusなら画面に来る可能性があるが、機能の中身を一次情報で読めていない＝記録のみ・X候補にしない
+- Gemini・国産AIライティングツール：本人の使い方に影響する差分は見当たらず
 
 ---
 

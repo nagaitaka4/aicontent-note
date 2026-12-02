@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-02
+最終更新: 2026-12-03
 
+
+---
+
+## [2026-12-03] 調査結果（デイリー・木曜）
+
+- npm：最新は2.1.334（2026-12-01 18:55 UTC・既録）＝新しい版なし。**CHANGELOG.mdに`## 2.1.334`の節が出た**：`/model`の一覧が25件を超えると検索欄（verbatim `Added a search box to /model when the list has more than 25 models`）／`/config`に自動要約の大きさの行／`/code-review`がフォルダごとのREVIEW.mdにも従う／出力の上限で止まったあとに要らない自動要約や「Prompt is too long」が出る不具合の修正ほか。**本人の使い方に直接の変化なし・記録のみ**
+- Claude Appsリリースノート：December 1, 2026の2件（月次まとめの使った時間・Apple Watch）は既録＝差分なし
+- **claude.com/blog：新規3本（Dec 2, 2026）**＝「New ways to build with Claude on AWS」／「Claude Managed Agents for Amazon Bedrock is now available in public preview」（verbatim `Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock.`）／「Run Claude on premises via AWS AI Factories」（verbatim `Access Claude's family of models in your own data center`）。企業・開発者向け＝**本人の使い方に関係なし・記録のみ**
+- anthropic.com/news：「Latest news」に`December 2, 2026`（Announcements）の日付だけ見える（題は取得できず・上のAWSの発表の可能性）。題の付いた最新はNov 20（既録）
+- @ClaudeDevs：本人のアカウントでは未巡回（停止中）
+- 巡回チェック：CHANGELOG ✅（curl）／npm ✅／Claude Apps ✅（WebFetch）／claude.com/blog ✅（WebFetch）／Newsroom △（12/2の項目の題が取れず）／@ClaudeDevs ✗（停止中）
 
 ---
 

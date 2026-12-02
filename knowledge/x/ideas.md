@@ -95,6 +95,8 @@ research/配下の更新時にX向きと判断したAI動向ネタ。
 
 > **📅 2026-10-22 06〜07時台（`x-morning-brief`・木曜）：追記1件（`research-20261022-01`＝Claude Duet）→ 下書き（自作の朝ブリーフ×Duet）は盲検不合格（「Claude Duet」「ブリーフ」が3人とも通じない）＝キュー投入なし。**`research-20261021-01`（ChatGPTのチャットのロック・本人の画面で未確認）は期限（〜10/23）内だが下書きなし
 
+> **📅 2026-12-03 06〜07時台（`x-morning-brief`・木曜）：追記0件。Claude Code 2.1.334（`/model`の検索欄など・使い方に変化なし）・claude.com/blogのAWS向け3本（企業向け）・ChatGPTのdots／1Password／米国限定の映画・ギフトカード＝採用基準外で記録のみ。期限内の生存行は`research-20261202-01`（期限12/4・本人の画面で未確認）**
+
 > **📅 2026-12-02 06〜07時台（`x-morning-brief`・水曜）：追記1件（`research-20261202-01`＝毎月のふりかえりにClaudeを使った時間の推計）＝本人の画面で未確認のため下書きなし。ほかはClaude Code 2.1.333（mod向け中心）・Apple Watch・ChatGPTのイベント検索＝採用基準外で記録のみ**
 
 > **📅 2026-11-27 06〜07時台（`x-morning-brief`・金曜）：追記0件（Claude Code・Anthropic・ChatGPTとも差分なし）。期限内の生存行は`research-20261125-01`・`-02`（期限11/28・どちらも本人の画面で未確認）**

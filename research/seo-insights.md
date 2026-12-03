@@ -1,6 +1,22 @@
 # SEOトレンド・キーワード調査
 
-最終更新: 2026-11-30
+最終更新: 2026-12-04
+
+---
+
+## [2026-12-04] 調査結果（フル版・金曜）
+
+**③の注目：Search Consoleの生成AIレポート（AI Overviews・AIモード）に「クリック数」と「平均CTR」が足された（2026-12-01）。これまでは表示回数だけだった。December 2026 core update は未開始のまま。**
+
+- **🆕 生成AIレポートにクリックとCTR**（[Search Central Blog 2026-12-01](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights)・本日curl）：verbatim `When we first launched the generative AI performance reports for Search results (including AI Overviews and AI Mode) and Discover, the reports focused on impressions. Starting today, we are adding clicks and average CTR to both reports.` ほかに①Insightsレポートに「生成AIの検索語グループ」と表示シェア（verbatim `We are rolling out the generative AI features query groups card gradually to a global subset of properties first`＝**一部のプロパティから順に**）②X・YouTube・Instagram・TikTokの「プラットフォーム プロパティ」にも生成AIレポート③同じブランドのサイトとSNSを「プロパティ グループ」でまとめて見られる
+  - **自サイトへの意味**：AI検索からの実際のクリックを、ウェブの数字と分けて見られる。日本語UIでの項目名・このサイトで数字が出るかは**本人の画面で未確認**。⚠️ 検索語グループは段階展開＝「誰でも見られる」と書かない
+- **🆕 同日のブログ「How to be heard within the AI search conversation」**（[2026-12-01](https://developers.google.com/search/blog/2026/12/the-ai-search-conversation)）：verbatim `Our generative AI search features (such as AI Overviews and AI Mode) are built on our core Search ranking and quality systems, so the SEO guidance we've given over the years remains valid.`／`The average AI Mode search is triple the length of a traditional Search query!` 独自の専門性・経験のある内容を勧める（verbatim `Create content highlighting unique expertise or experiences`）
+- **Search Central の更新**（[Latest updates](https://developers.google.com/search/updates)・`Last updated 2026-12-03 UTC`）：12/3 エコシステムのカルーセルがAIモードにも／12/2「AI features and your website」のページを廃止し「AI optimization guide」へ統合・転送／12/1 上の新しいレポートの使い方を追記・「preferred sources」を「favorites」に名称統一・英国のAI機能からの流入を示す`googsrc=ai-uk`
+- **December 2026 core update：未開始**（[incidents.json](https://status.search.google.com/incidents.json)・本日curl）：11/24の予告のみ
+
+### 記事側への影響
+- **訂正が必要な記事：no.65「AI Overviewの確認方法。管理画面と検索画面の2つで見る」（`articles/ai-overview-check-method.md`）**＝H2「この数字が答えていないこと」に「**・クリックされたのか**」（67行）を挙げ、description（10行）も「表示回数まで確認できます」。12/1からクリックとCTRが出る＝**この項目は古くなった**。直すなら本人の画面で項目名とこのサイトに数字が出るかを確かめてから（`tasks/README.md`に改稿メモとして記録）。旧ページ「AI features and your website」へのリンクは転送されるが、リンク先の名前が変わる
+- 既存記事の更新材料：AI検索からのクリックを確かめる手順を、公式の一次情報で書ける
 
 ---
 

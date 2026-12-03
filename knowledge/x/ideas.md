@@ -95,7 +95,7 @@ research/配下の更新時にX向きと判断したAI動向ネタ。
 
 > **📅 2026-10-22 06〜07時台（`x-morning-brief`・木曜）：追記1件（`research-20261022-01`＝Claude Duet）→ 下書き（自作の朝ブリーフ×Duet）は盲検不合格（「Claude Duet」「ブリーフ」が3人とも通じない）＝キュー投入なし。**`research-20261021-01`（ChatGPTのチャットのロック・本人の画面で未確認）は期限（〜10/23）内だが下書きなし
 
-> **📅 2026-12-04 06〜07時台（`x-morning-brief`・金曜）：追記0件。Claude Code 2.1.335・2.1.336（リモートMCPをコネクターに追加・Enterprise Admin Console向け中心）・Claude Appsの組織向け3件・claude.com/blogのIDC調査（企業向け・Anthropic出資）・ChatGPT／Gemini差分なし＝採用基準外で記録のみ。期限内の生存行は`research-20261202-01`（期限12/4＝今日まで・本人の画面で未確認）**
+> **📅 2026-12-04 06〜07時台（`x-morning-brief`・金曜）：追記1件（`research-20261204-01`＝Search Consoleの生成AIレポートにクリック数とCTR・12/1発表・金曜のフル版で拾った）。Claude Code 2.1.335・2.1.336（リモートMCPをコネクターに追加・Enterprise Admin Console向け中心）・Claude Appsの組織向け3件・claude.com/blogのIDC調査（企業向け・Anthropic出資）・ChatGPT／Gemini差分なし＝採用基準外で記録のみ。期限内の生存行は`research-20261202-01`（期限12/4＝今日まで・本人の画面で未確認）**
 
 > **📅 2026-12-03 06〜07時台（`x-morning-brief`・木曜）：追記0件。Claude Code 2.1.334（`/model`の検索欄など・使い方に変化なし）・claude.com/blogのAWS向け3本（企業向け）・ChatGPTのdots／1Password／米国限定の映画・ギフトカード＝採用基準外で記録のみ。期限内の生存行は`research-20261202-01`（期限12/4・本人の画面で未確認）**
 
@@ -113,6 +113,7 @@ research/配下の更新時にX向きと判断したAI動向ネタ。
 
 | ID | 使う側の何が変わるか | 出典 | 鮮度期限 | 軸 |
 |---|---|---|---|---|
+| ~~research-20261204-01~~（→`AICLICK-01`） | **Search Consoleの生成AIレポート（AI Overview・AIモード）に、クリック数と平均CTRが出るようになった（2026-12-01）。これまでは表示回数だけ。**AI検索で表示されたあと、実際にサイトまで来たかが見える。⚠️ 本人の記事no.65（ai-overview-check-method）は「クリックされたのかは分からない」と書いている＝古くなった。⚠️ 検索語グループ・表示シェアは一部のプロパティから段階展開＝「誰でも」と書かない。⚠️ 自サイトのクリック数・表示回数の実数は投稿に出さない | [Search Central Blog 2026-12-01](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) verbatim `Starting today, we are adding clicks and average CTR to both reports.` | 12/4 | ② |
 | research-20261202-01 | **Claudeの毎月のふりかえり（設定の「Reflect」）に、Claudeを使った時間の推計が出るようになった（11/22以降の日が対象）。**1か月でどれだけClaudeと作業したかが数字で見える。⚠️ 本人の画面で出るか・どの数字かは未確認＝本人が画面で見て数字を言えば、そのまま投稿の材料（「ブログをほぼ任せている私の1か月は◯時間」） | [Claude Appsリリースノート](https://support.claude.com/en/articles/12138966-release-notes) December 1, 2026「Time spent in your monthly recap」verbatim `now shows an estimate of your time with Claude, for days starting from November 22, 2026.` | 12/4 | ② |
 | research-20261124-01 | **ChatGPTのチャットがGPT-6.2に順次切り替わり始めた（11/23付・Plus・Pro・Business・Enterprise）。**細かい指示に従う率が62.5%→78.1%（公式の社内テスト）＝記事の見直しを頼むときの指示の通り方が変わるかもしれない。本人はPlusで見直しに使っている | [ChatGPTリリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes) verbatim `GPT‑6.2 starts rolling out globally to ChatGPT Plus, Pro, Business and Enterprise tiers today in the Chat tab.` | 11/26 | ② |
 | research-20261124-02 | **Claude Codeのデスクトップアプリで、横のパネル（ファイル・変更・ターミナル）がセッションの隣のタブで開くようになった（Macから順次）。**並べて見る・別ウィンドウに出すこともできる。本人はMacのデスクトップアプリで作業している | [@ClaudeDevs](https://x.com/ClaudeDevs/status/2124978802006851961) verbatim `Files, Changes, Terminal and your other tools now open as tabs beside your session.` / `Rolling out on Mac.` | 11/27 | ② |

@@ -252,7 +252,7 @@ python3 operations/md-to-wp.py articles/<slug>.md
 5. `~/Documents/GitHub/tasks/README.md`更新。**TOP10で空いた枠は、待機列（TOP11〜20）の上から入れる**（2026-09-11変更）。待機列から選ばない場合は、選ばなかった理由を1行書く。補充（TOP10が10本を切ったときだけ・基準は下げない）は`rules/task-management.md`「補充の手順」
 6. WP同期（WPを正としてMDを合わせる。ズレ指摘時はユーザーに確認）
 7. X投稿キューへネタ抽出3本（`rules/x-post-flow.md` 3.5章）
-8. `python3 operations/index-check.py <slug>`を実行する（2026-12-03〜・**インデックス登録リクエストの案内と`tasks/README.md`への確認タスク追加はやめた**）。サイトマップ（Search Consoleに送信済み・lastmod付き）・noindex・canonical・TOPからのリンクを外から確かめ、**NG 0件ならリクエストは不要**。NGがあれば直す。リクエストは、NGを直した記事か、1週間たっても月次のGSC確認（「ページ」レポート）で登録されていない記事だけ、URL検査から1回送る
+8. `python3 operations/index-check.py <slug>`を実行する（2026-12-03〜・**インデックス登録リクエストの案内と`tasks/README.md`への確認タスク追加はやめた**）。サイトマップ（Search Consoleに送信済み・lastmod付き）・noindex・canonical・TOPからのリンクを外から確かめ、**NG 0件ならリクエストは不要**。NGがあれば直す。リクエストは、NGを直した記事か、1週間たっても月次のGSC確認（「ページ」レポート）で登録されていない記事だけ、URL検査から1回送る。**ただし当分は、ユーザーが公開のたびにURL検査から手動でリクエストする**（2026-12-03 ユーザー「早く登録されたいので」・no.98から）。CCは案内もタスク追加もせず、index-check.pyの結果だけ報告する
 
 ### 本文中に画像を入れる（2026-09-03新設・no.65が初）
 

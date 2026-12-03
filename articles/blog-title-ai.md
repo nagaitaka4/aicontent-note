@@ -3,10 +3,10 @@ no: 98
 series:
 series_no:
 title: ブログのタイトルはAIに決めさせていい？任せるための4つの決まり
-date:
+date: 2026-12-03
 url: https://aicontent-note.com/blog-title-ai/
 slug: blog-title-ai
-status: draft
+status: published
 description: ブログのタイトルはAIに決めさせていいのか。記事をすべてAIと作っている私は、最初の20本ほどは自分で直し、今はずれが見つかるたびにAIに伝えて決まりを足しています。今使っている4つの決まり、タイトルがずれた3つの例、文字数の目安、AIへの頼み方をまとめました。
 eyecatch: eyecatch_0098.png
 eyecatch_alt: 青い地に「ブログのタイトルはAIに決めさせていい？」の題と「任せるための4つの決まり」の副題を白い箱で重ね、チェックの並んだ画面をペンで指す女性を丸の中に描いたイラスト

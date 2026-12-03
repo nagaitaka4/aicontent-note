@@ -21,7 +21,7 @@
 - robots.txt：WordPressの仮想ファイル（`Disallow: /wp-admin/`・`Sitemap: https://aicontent-note.com/sitemap.xml`）。「検索エンジンでの表示」はオン（TOPにnoindex無し）
 - noindex：カテゴリー・タグ・日付・検索結果（SEO SIMPLE PACK）。投稿者は404（CloudSecure WP）
 - **カテゴリーはnoindexなのにサイトマップに載っている（7件）**：設定→XML サイトマップ→「一般」→Disable sitemaps の「タクソノミー」にチェックで外す（「タクソノミー」タブでカテゴリーのチェックを外すのは不可＝全部外すと全分類が載る仕様）
-- 公開した記事の確認：`python3 operations/index-check.py <slug>`（`--sitemap`でサイトマップ全体のnoindex混入）。NG 0件ならインデックス登録リクエストは不要
+- 公開した記事の確認：`python3 operations/index-check.py <slug>`（`--sitemap`でサイトマップ全体のnoindex混入）。NG 0件ならインデックス登録リクエストは不要（ただし当分はユーザーが公開のたびに手動でリクエストする・2026-12-03〜）
 
 ## カテゴリー一覧
 

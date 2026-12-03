@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-03
+最終更新: 2026-12-04
 
+
+---
+
+## [2026-12-04] 調査結果（デイリー・金曜）
+
+- **npm：新しい版が2つ**＝2.1.335（2026-12-02 21:54 UTC）・2.1.336（2026-12-03 18:09 UTC・latest。stableは2.1.332）。CHANGELOGの主な中身：2.1.335＝`claude mcp add --web`でリモートMCPをclaude.aiのコネクターとして追加（verbatim `Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans`）／`/model`などの引数のTab補完／返事の中のファイル名をクリックで横に表示／`/import`がUTF-8でないCLAUDE.mdを壊す不具合の修正ほか。2.1.336＝Enterprise Admin Console向けの設定（フック・ステータスライン・Bedrock）中心／`/help`の検索／自動要約をあきらめたときに1行出す（verbatim `Added a line that says when automatic compaction gives up`）／数千行の書き換えで固まる不具合の修正ほか。**本人の使い方に直接の変化なし・記録のみ**
+- Claude Appsリリースノート：**support.claude.comのURLがclaude.com/changelogへ転送されるようになった**（巡回先の変更）。新規3件（Dec 2, 2026）＝Team・Enterpriseのモバイルアプリ利用制限（verbatim `Owners on Team and Enterprise plans can restrict or block access to their organization from the Claude mobile apps.`）／秘密度ラベルでのファイル・メールのブロックが一般提供／Claude Scienceの単体アプリ終了（verbatim `Access via the standalone Claude Science app will close.`）。組織・研究向け＝**記録のみ**
+- claude.com/blog：新規1本（Dec 3, 2026）「Understanding the business value of Claude Code」（verbatim `We share findings from the IDC study, sponsored by Anthropic`）＝企業の導入効果の調査（Anthropic出資）。**本人の使い方に関係なし・記録のみ**（数字を引くならスポンサー付きと明記が要る）
+- anthropic.com/news：Dec 2「Joint statement on transition to post-quantum cryptography」（Security）＝12/2のX上の「格子暗号」の話題の一次情報とみられる。**記録のみ**
+- @ClaudeDevs：本人のアカウントでは未巡回（停止中）
+- 巡回チェック：CHANGELOG ✅（curl）／npm ✅／Claude Apps ✅（claude.com/changelog・WebFetch）／claude.com/blog ✅／Newsroom ✅（12/2の題が取れた）／@ClaudeDevs ✗（停止中）
 
 ---
 

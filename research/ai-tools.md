@@ -1,6 +1,14 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-03
+最終更新: 2026-12-04
+
+---
+
+## [2026-12-04] 調査結果（デイリー・金曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)・WebFetch・先頭約4万字）：Dec 3・4の新規なし。Dec 2のdots（Plus・18歳以上）は既録＝差分なし（過去日付の後足しは先頭4万字の範囲で見当たらず）
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：最新は2026.11.17（Gemini Task）＝差分なし
+- 国産AIライティングツール：本人の使い方に影響する差分は見当たらず
 
 ---
 

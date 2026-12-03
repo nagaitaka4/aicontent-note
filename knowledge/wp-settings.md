@@ -14,6 +14,15 @@
 - 共通サイドバー：検索 → 無料ツールのバナー（ウィジェット`block-7`・AIっぽさチェック）→ 最近の投稿 → 最近のコメント → アーカイブ → カテゴリー（2026-10-06）
 - **広告リンク（アフィリエイト）のある記事**（2026-12-02）：①SWELLの記事ごとの設定「PR表記」を「表示」にする（メタボックス`swell_meta_show_pr_notation`＝`show`。RESTの`meta`には無い）＝記事の冒頭に小さく「広告」と出る（`data-nosnippet`付き）。②広告リンクのボタン・リンクに`rel="sponsored"`を付ける（Googleの求め）。PR表記そのものは順位に影響しない。該当は`swell-seo-settings`（post 143・もしもアフィリエイトのSWELLボタン2つ）だけ＝2026-12-02に両方設定済み
 
+## 検索エンジン向けの設定（2026-12-03に外から測って確認）
+
+- サイトマップ：プラグイン「XML Sitemap & Google News」5.7.7（設定→XML サイトマップ・サーバー＝プラグイン）。`/sitemap.xml`（`/wp-sitemap.xml`も同じ中身）＝投稿・固定ページ・カテゴリーの3つ。**各URLに更新日（lastmod）付き**・記事を公開すると自動で載る
+- Search Console：**URLプレフィックス型**（`https://aicontent-note.com/`）。ドメイン型は無い。`/sitemap.xml`を**2026-05-11に送信済み**・最終読み込み2026-12-01・成功・検出107ページ
+- robots.txt：WordPressの仮想ファイル（`Disallow: /wp-admin/`・`Sitemap: https://aicontent-note.com/sitemap.xml`）。「検索エンジンでの表示」はオン（TOPにnoindex無し）
+- noindex：カテゴリー・タグ・日付・検索結果（SEO SIMPLE PACK）。投稿者は404（CloudSecure WP）
+- **カテゴリーはnoindexなのにサイトマップに載っている（7件）**：設定→XML サイトマップ→「一般」→Disable sitemaps の「タクソノミー」にチェックで外す（「タクソノミー」タブでカテゴリーのチェックを外すのは不可＝全部外すと全分類が載る仕様）
+- 公開した記事の確認：`python3 operations/index-check.py <slug>`（`--sitemap`でサイトマップ全体のnoindex混入）。NG 0件ならインデックス登録リクエストは不要
+
 ## カテゴリー一覧
 
 記事のfrontmatter`category:`には必ずこの一覧から選ぶ。新規カテゴリーを勝手に作らない。

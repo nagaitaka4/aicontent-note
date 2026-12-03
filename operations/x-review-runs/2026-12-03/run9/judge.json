@@ -1,0 +1,210 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランが無制限になったという話",
+      "ChatGPTの無料プランでもチャットが無制限になったという話",
+      "ChatGPTの無料プランが無制限になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "1行目は気になって止まる。迷った理由が並ぶだけで、なぜ安定が大事かの具体例があると人柄が出る。",
+      "有料プランに迷っている自分には刺さる1行目。ただ「結局は安定して使いたい」が何に対してかぼやけていて、続けたのかやめたのかが一瞬分かりにくい。",
+      "前半はニュースの要約で、迷った話も「安定して使いたい」で終わって、何を選んだのかがぼんやりしています。Plusを続けたのかやめたのかを言い切ってくれれば、判断の参考になります。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 2,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表と、本人が8/21に書いた投稿",
+      "ChatGPTのマイGPTが終了するという発表",
+      "マイGPTが終了するという発表と、本人が以前「無料でも使える」と書いた投稿"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 4.0,
+    "comments": [
+      "前半は発表の要約で、マイGPTを知らないと流れる。「書いたばかり」の失敗は面白いので、それを先頭に出すと止まる。",
+      "前半は発表の要約で、スキルやカスタムアクションが何か分からず読む気が落ちた。「書いたばかりでした＞＜」の失敗談は人柄が見えて良いので、それを前に出すと良い。",
+      "前の投稿を知らないので「＞＜」の失敗があまり伝わりません。使っていたGPTをどうするかまで書いてあれば、自分ごととして読めます。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "k5",
+    "text": "アイキャッチをChatGPTで作るとき、「おしゃれに」は通じにくいです。デザイン用語が効きます。\n・題が弱い→「ジャンプ率（文字の大小差）を上げて」\n・ちぐはぐ→「見本とトンマナ（雰囲気）を合わせて」\n・字が細い→「ウェイト（太さ）を上げて」\n・絵が好みと違う→「フラットデザインで」",
+    "quote": "",
+    "hash": "304ede145e9a3b39",
+    "label": "C",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「おしゃれに」と頼んでも思った画像にならないこと",
+      "AIに「おしゃれに」と頼んでも思ったデザインにならないという悩み",
+      "AIに「おしゃれに」と頼んでもうまくいかないこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 0,
+    "profile_votes": 3,
+    "avg_rank": 1.0,
+    "comments": [
+      "すぐ使える言い換えで保存したくなる。本人がどう失敗して気づいたかが一言あると人柄が見える。",
+      "すぐ使える言い換えで保存したくなる。本人がどれで一番困ったか・どれが一番効いたかの一言があると人柄も見える。",
+      "症状と頼み方が並んでいて、そのまま使えるので保存したくなります。実際に作ってみてこう変わった、という一言があれば人柄も見えてもっと良くなります。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "D",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude Maxの標準モデルがOpus 5になったという話",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "固有名詞ばかりでClaudeを知らないと何の話か分からない。違いを実感できなかった具体的な作業が書いてあれば読める。",
+      "Claudeを使っていない自分にはモデル名が分からず1行目で流した。どんな作業で違いを試したかが書いてあると入りやすい。",
+      "モデル名がたくさん出てきて、どれが何なのか分からず途中で読む気が落ちました。どんな作業で試したのかが書いてあれば、違いが分かりやすくなります。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "k3",
+    "text": "アイキャッチをChatGPTで作るとき、「おしゃれに」は通じにくいです。デザイン用語が効きます。\n・タイトルが弱い→「ジャンプ率（文字の大小差）を上げて」\n・雰囲気がズレる→「見本とトンマナを合わせて」\n・字が細い→「ウェイト（太さ）を上げて」\n・絵が好みと違う→「フラットデザインで」",
+    "quote": "",
+    "hash": "84aebeef9da16e8e",
+    "label": "E",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「おしゃれに」と頼んでも思った画像にならないこと",
+      "AIに「おしゃれに」と頼んでも思ったデザインにならないという悩み",
+      "AIに「おしゃれに」と頼んでもうまくいかないこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 0,
+    "profile_votes": 3,
+    "avg_rank": 2.0,
+    "comments": [
+      "Cとほぼ同じで分かりやすいが、トンマナに説明がなく少し引っかかる。実際のビフォーアフター画像があると強い。",
+      "Cとほぼ同じで実用的。トンマナに説明が無いので知らない人には少し引っかかる。本人の体験が一言あるともっと良い。",
+      "Cとほぼ同じで実用的です。「トンマナ」に説明が無いので、知らない人は少し引っかかるかもしれません。"
+    ],
+    "pass": true,
+    "why": []
+  }
+]

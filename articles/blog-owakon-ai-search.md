@@ -30,7 +30,7 @@ AIが広がっている今も、検索からブログを読みに来る人はい
 | 理由 | 中身 |
 |---|---|
 | **検索で見つけてもらえる** | 「〇〇 料金」のように仕事のことを調べた人が、記事からお店や会社を知る（数字は3つ目の見出し） |
-| **GoogleのAIの答えからも見つけてもらえる** | AIによる概要やAIモードは、答えと一緒に[元のページへのリンク](https://developers.google.com/search/docs/appearance/ai-features?hl=ja)を出す。==そのリンクに出られるのは、Google検索に出られるページだけ==。AIの答えに出る工夫（GEO）も、[Googleの説明](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)では普通のSEO（検索で上に出す工夫）と同じで、特別な対策は要らない |
+| **GoogleのAIの答えからも見つけてもらえる** | AIによる概要やAIモードは、答えと一緒に[元のページへのリンク](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)を出す。==そのリンクに出られるのは、Google検索に出られるページだけ==。AIの答えに出る工夫（GEO）も、[Googleの説明](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)では普通のSEO（検索で上に出す工夫）と変わらない |
 | **調べた人に、今も動いている会社だと伝わる** | 新しい記事があれば、安心して問い合わせてもらえる。何年も止まっていると、比べる候補から外れることがある |
 
 ---

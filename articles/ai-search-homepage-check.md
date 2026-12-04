@@ -28,12 +28,12 @@ AI検索対策（AIO・LLMO・GEOとも呼ばれます）には、2つの話が�
 
 | 相手 | 足すもの |
 |---|---|
-| **GoogleのAIによる概要・AIモード**（Google検索の中でAIが答える機能） | ==特別に足すものは無い。ふつうの検索に出るための条件と同じ== |
+| **GoogleのAIによる概要・AIモード**（Google検索の中でAIが答える機能） | ==ふつうのSEOと同じ== |
 | **ChatGPTやClaudeなどが、質問を受けてページを読みに来るとき** | サイトによる。無料のツールで測り、落ちた項目から事業に要る所だけ選ぶ |
 
 【本】<br>
-AI による概要や AI モードにコンテンツが表示されるための追加の要件はなく、別途特別な最適化を行う必要もありません。<br>
-（[Google検索セントラル](https://developers.google.com/search/docs/appearance/ai-features?hl=ja)）
+Google 検索の生成 AI 機能は、〜SEO のベスト プラクティスは引き続き有効です。<br>
+（[Google検索セントラル](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide?hl=ja)）
 
 ---
 

@@ -1,0 +1,212 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.0,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になった",
+      "ChatGPTの無料プランの利用制限が変わったという話",
+      "ChatGPTの無料プランでチャットが無制限になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "前半が仕様の紹介で、迷った理由も「画像生成・速度・モデル・・・」と並べただけなので浅く見えた。何に使っていて何が困るから続けたのかがあると良い。",
+      "有料を続けるか迷った話は自分ごとで刺さるが、「無制限」と「制限が明確じゃない」が矛盾して見えて引っかかった。何に使っていて何が決め手だったかが具体的だと良い。",
+      "1行目のニュースは気になるが、後半の「迷ったけど続けた」の理由が抽象的で読み流した。何に使っていて何が決め手だったか具体例があれば人柄が見える。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "B",
+    "avg": {
+      "stop": 3.67,
+      "fun": 2.67,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた",
+      "8/21に書いた投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 2,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "8/21に本人が「無料でもマイGPTは使える」と書いた投稿",
+      "以前この人が「無料でもマイGPTは使える」と投稿していたこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "1行目は気になったが、中身は公式発表の要約で「スキル」「カスタムアクション」が分からず読む気が落ちた。自分は何を作っていてどう困るのかがあれば読みたくなる。",
+      "前半は終了発表の要約で、最後の「書いたばかり」は前の投稿を知らないと通じない。自分のマイGPTをどうするかまで書いてあれば読みたい。",
+      "前の投稿を知らないので「書いたばかり」の部分が通じず、機能名も分からず置いていかれた。自分の仕事にどう影響するかが一言あれば読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "C",
+    "avg": {
+      "stop": 1.67,
+      "fun": 2.0,
+      "follow": 1.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 1,
+    "premise_topics": [
+      "Claude Maxの初期設定がOpus 5になった",
+      "Opus 5はSonnet 5より優れているという評判",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "Opus 5とSonnet 5の差を実感できる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "1行目から知らない言葉だらけでスクロールした。Claudeを知らない人には何がすごいのか、どんな使い方で違いを見たのかがないと伝わらない。",
+      "モデル名が並ぶだけで、まだ有料を迷っている自分には遠い話。どんな作業で比べたかが一つあれば参考になる。",
+      "モデル名が並んでいて、詳しい人向けの話だと感じて1行目で離れた。ブログ担当の自分にどう関係するかが見えない。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "i4",
+    "text": "AIで作るブログのアイキャッチ、かなり良くなってきて、\nChatGPTに頼むときの私のコツをまとめました。\n\n・細かく言葉で書くより、良いバナーを見本に付ける\n・書体は記事ごとに変える\n・背景は真っ白にも一色にもしない\n・余白には飾りも何も置かない\n\n何度も出た失敗だけ、頼み方に足してます。",
+    "quote": "",
+    "hash": "e908aa669690d9b2",
+    "label": "D",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.67,
+    "comments": [
+      "具体的なコツが並んでいてすぐ真似できそうで保存したくなった。最後の「何度も出た失敗」の中身が1つでも書いてあると、人柄が見えてもっと良い。",
+      "アイキャッチは自分も困っているのでそのまま使えるコツが嬉しい。「何度も出た失敗」が具体的に一つ見えると人柄が出てもっと良い。",
+      "社内でアイキャッチを作るのにそのまま使えそうで最後まで読んだ。「何度も出た失敗」が具体的に1つ書いてあれば、もっと実感がわいて保存したくなる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "i2",
+    "text": "AIで作るブログのアイキャッチ、かなり良くなってきて、\nChatGPTに頼むときの私のコツをまとめました。\n\n・細かく言葉で書くより、良いバナーを見本に付ける\n・書体は記事ごとに変える\n・背景は真っ白にも一色にもしない\n・余白には飾りも何も置かない\n\n同じ失敗が続いたら、頼み方に足してます。",
+    "quote": "",
+    "hash": "e3899c1db81f558c",
+    "label": "E",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.33,
+    "comments": [
+      "Dとほぼ同じで実用的。締めの「同じ失敗が続いたら」の方が自分のやり方として自然に読めたが、実際の失敗例が1つあればさらに良い。",
+      "Dとほぼ同じで実用的。締めの「同じ失敗が続いたら」の方が運用ルールとして自然に読めたが、実際の失敗例が一つあればさらに良い。",
+      "Dと同じく実用的で読みやすい。締めの一文はDより少しぼんやりしていて、どんな失敗が続いたのか一例があると良い。"
+    ],
+    "pass": true,
+    "why": []
+  }
+]

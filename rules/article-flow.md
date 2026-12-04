@@ -261,9 +261,9 @@ python3 operations/md-to-wp.py articles/<slug>.md
 
 **手順**
 
-1. スクリーンショットを撮る（**CCは撮れない**。拡張機能の`save_to_disk`も`screencapture`も使えない）
-   → **ユーザーに撮ってもらい、`~/Desktop`か`images/`に置いてもらう**
-2. **CCがトリミングする。**`ls -lt ~/Desktop`で最新を拾い、PILで切る
+1. スクリーンショットを撮る。**CCが撮れる**（2026-12-04 no.65改稿で確認・旧「CCは撮れない」は誤り）：Chrome拡張の`computer`の`zoom`（`region`＝写したい範囲・`scale: 1`）を使うと、画面の約1.5倍の解像度のPNGが`tool-results/`に残る（結果に`[Image: source: …png]`とパスが出る）。`screenshot`はJPEGで画面と同じ解像度なので使わない。撮る前にマウスを範囲の外へ`hover`で逃がす（カーソルが写る）
+   → ログインが要る画面をCCが開けないときだけ、ユーザーに撮ってもらい`~/Desktop`か`images/`に置いてもらう
+2. **CCがトリミングする。**PILで切る（`zoom`の結果のパスか、`ls -lt ~/Desktop`の最新）
    - ⚠️ **記事に出していない数値を写り込ませない**
    - 幅1200pxに揃え、`Image.LANCZOS`・ICCプロファイル除去
 3. ファイル名は `img_XXXX_NN.png`（`XXXX`は記事no.・`NN`は連番）

@@ -1,0 +1,213 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "A",
+    "avg": {
+      "stop": 2.67,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.33,
+    "comments": [
+      "1行目からClaudeの製品名が続き、Claudeを知らない私には何の話か分かりませんでした。Opus 5とSonnet 5が何の違いなのかを一言でも説明してくれれば読めます。",
+      "有料プランを迷っている身としては1行目で止まるが、Fableが何か分からず比較の意味が半分しか伝わらない。どんな作業で試して差が出なかったのか具体例が1つあれば信頼できる。",
+      "モデル名が続いて、ブログ担当の自分には関係ない話に見えた。どんな作業で違いが出なかったのか一例あれば読める。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "u1",
+    "text": "検索でAIが答えを出すとブログまで来てもらえないので、\nその数字はGoogleも出さないと思ってました。\n\nGoogleのSearch Consoleで見られるようになり、\n見てみたら、私のブログにも少しですがクリックが来ていました。\nAIの答えからも、ちゃんとクリックされてるようで一安心。",
+    "quote": "",
+    "hash": "8b5314938c1c3a44",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "Search Console"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "検索でAIが答えを出すとブログへのクリックが減るという話",
+      "AIの検索回答のせいでブログにクリックが来ないと言われている",
+      "検索でAIが答えを出すとブログにクリックが来なくなるという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "その数字はGoogleも出さない",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.67,
+    "comments": [
+      "思い込みが外れて一安心という素直な感情は好感が持てます。ただ「少し」がどれくらいかの数字や、どこで見られるかが分かるともっと役に立ちます。",
+      "1行目が理屈っぽく、何の数字の話かが2段落目まで分からない。Search Consoleのどこで見られるのか、実際どれくらい来ていたのかが少しでもあれば読み応えが出る。",
+      "思い込みが外れた流れがあって自分ごとに読めた。どの画面でどう見るのか一言あるとすぐ真似できる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "u2",
+    "text": "検索でAIが答えを出すとブログまで来てもらえないので、\nその数字はGoogleも出さないと私は思ってました。\n\nGoogleのSearch Consoleで見られるようになり、\n見てみたら、私のブログにも少しですがクリックが来ていました。\nAIの答えからも、ちゃんとクリックされてるようで一安心。",
+    "quote": "",
+    "hash": "f7f334ef194c694e",
+    "label": "C",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "Search Console"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "検索でAIが答えを出すとブログへのクリックが減るという話",
+      "AIの検索回答のせいでブログにクリックが来ないと言われている",
+      "検索でAIが答えを出すとブログにクリックが来なくなるという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "その数字はGoogleも出さない",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.67,
+    "comments": [
+      "Bとほぼ同じで「私は」が入った分、本人の思い込みだと分かりやすいです。具体的な数字があれば止まって読みます。",
+      "Bとほぼ同じで「私は」が入った分だけ本人の思い込みだと分かりやすい。結論が一安心で終わるので、次に何をするかがあれば続きを読みたくなる。",
+      "Bとほぼ同じで、「私は」で本人の思い込みだと少しはっきりした。見る場所の一言があればさらに良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "D",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.67,
+      "follow": 3.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了する",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.0,
+    "comments": [
+      "ChatGPTは使っているので1行目で止まりました。前半はニュースの要約ですが、自分が書いたばかりの内容がひっくり返った「＞＜」で人柄が見えて良かったです。",
+      "前半は公式発表の要約に見えるが、「書いたばかりでした＞＜」で人柄が出て一気に親しみが湧いた。移行で自分は何をするかが一言あればもっと役に立つ。",
+      "前半は発表の要約で流しかけたが、8/21に書いたばかりという失敗で少し人柄が見えた。移行で困ることが具体的だと良い。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでもチャットが無制限になったこと",
+      "ChatGPTのチャットが無料でも無制限になった",
+      "ChatGPTの無料プランのチャットが無制限になった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "無料で無制限は気になる話で止まりました。Plusを続けた判断は分かりますが、「画像生成・速度・モデル・・・」で迷った中身がもう少し具体的だと共感しやすいです。",
+      "有料を続けるか迷う話はまさに自分ごとで、結局続けたという決断が見えて良い。画像生成・速度・モデルの「・・・」で迷いの中身がぼやけるので、決め手を1つ具体的に書いてほしい。",
+      "Plusを続けるか迷った話は共感できるが、「画像生成・速度・モデル・・・」が雑で理由が伝わりにくい。決め手を一つ具体的に書くと良い。"
+    ]
+  }
+]

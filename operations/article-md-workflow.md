@@ -240,3 +240,4 @@ MDファイルの `eyecatch_alt` の内容をそのままコピーして貼り�
 | 96 | - | - | ai-character-count.md | 2026-12-01 |
 | 97 | - | - | ai-writing-draft-edit.md | 2026-12-02 |
 | 98 | - | - | blog-title-ai.md | 2026-12-03 |
+| 99 | - | - | ai-repeat-same-mistake.md | 2026-12-04 |

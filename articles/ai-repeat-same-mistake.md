@@ -3,10 +3,10 @@ no: 99
 series:
 series_no:
 title: AIが同じミスを繰り返すのはなぜ？指摘をためて決まりに変える
-date:
+date: 2026-12-04
 url: https://aicontent-note.com/ai-repeat-same-mistake/
 slug: ai-repeat-same-mistake
-status: draft
+status: published
 description: AIが同じミスを繰り返す理由の一つは、直した内容が次の会話で使われないことがある点です。指摘はその場で書き残し、たまったらチェックの道具・毎回の決まり・場面ごとの決まり・決まりにしないの4つに分けます。頼み方の型2つと私の失敗もまとめました。
 eyecatch: eyecatch_0099.png
 eyecatch_alt: 白に近い温かい灰色の地に「AIが同じミスを繰り返すのはなぜ？」の題と「指摘をためて決まりに変える」の大きな2行、「4つに分ける」の丸いバッジを置き、左に付箋の束と鉛筆、右に歯車とロボットの顔と4つの箱を描いたイラスト

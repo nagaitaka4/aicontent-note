@@ -1,0 +1,214 @@
+[
+  {
+    "kind": "candidate",
+    "id": "f2",
+    "text": "AIで書くブログ記事の質が上がってきたので、\n私が記事を任せているAI、Claude Codeのコツをまとめました。\n\n毎回守らせるルールのメモなので、後から直せて楽です。\n・一文は60字まで\n・破った所は自動で見つけて0件まで直させる\n\nそのまま貼れる形を返信に置いたので、よかったらどうぞ。",
+    "quote": "",
+    "hash": "3e4115725b1e6b41",
+    "label": "A",
+    "avg": {
+      "stop": 3.0,
+      "fun": 2.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "Claude Code"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIで書くブログ記事の質が上がってきた",
+      "",
+      "AIで書くブログ記事の質が上がってきたこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 1,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "ルールが2つだけで「これだけ？」と物足りなかった。直す前はどんな失敗があったかが一言あれば、ありがたみが伝わる。",
+      "1行目の「質が上がってきたので」は前置きが長くて、ありがちなまとめ投稿に見えました。ルールの例が2つだけで薄く、どれだけ記事が変わったかという実例が1つあれば、返信まで見に行きます。",
+      "ルールが2つだけだと少し物足りません。実際に直る前と後の例が1つあれば、うちでも使えそうだと感じられます。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.67,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Claude Maxのデフォルトモデルが変わった話",
+      "Claude Maxの標準モデルがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "Opus 5はSonnet 5より違いがはっきり分かる",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "知らない名前が4つ並んで1行目で離脱。使い方や作業の例が一つあれば、自分にも関係あるか判断できる。",
+      "モデル名が4つ並んで、有料プランを迷っている段階の私には違いがまったく分かりませんでした。「違いを実感できない」という本音はいいので、どんな作業で比べたのかが一言あれば読めます。",
+      "モデル名ばかりで、Web担当の私には何がどう違うのか分かりません。ブログを書くとき何が変わったかを書いてくれれば読めます。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "C",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了する発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.0,
+    "comments": [
+      "自分も使うChatGPTの話なので止まった。「書いたばかりでした＞＜」で人柄が見えて良い。「スキル」が何かと、今後どうするかが一言あると助かる。",
+      "前半は発表の要約なのでニュースに見えます。「8/21に書いたばかり」の失敗談は人柄が出ていて良く、使っていた側として何に困るのかをもう少し書けば刺さります。",
+      "前に書いたことが外れた、という一言に人柄が出ていて良いです。ただ前半は発表の要約なので、使っていた人は何をすればいいかまであると助かります。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "D",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料チャットが無制限になった",
+      "ChatGPTの無料プランでもチャットが無制限になった話",
+      "ChatGPTの無料プランでもチャットが無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 1.67,
+    "comments": [
+      "結局Plusを続けたのか解約したのか、最後の一文だけでは少し分かりにくい。「Plusは続けることにしました」とはっきり言い切ってほしい。",
+      "有料を続けるか迷った話は、まさに今の私の悩みで止まりました。「画像生成・速度・モデル・・・」の比べた中身を1行ずつ書いてくれたら、判断材料になってもっと読みたくなります。",
+      "有料を続けるかの迷いは自分ごとで読めました。最終的にPlusを続けたのかが少しぼやけているので、はっきり書いてほしいです。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "f1",
+    "text": "AIで書くブログ記事の質が上がってきたので、\n私のClaude Codeのコツをまとめました。\n\nAIに毎回守らせるルールのメモなので、後から直せて楽です。\n・一文は60字まで\n・表に太字を入れる\n・破った所は自動で見つけて0件まで直させる\n\nそのまま貼れる形を返信に置いたので、よかったらどうぞ。",
+    "quote": "",
+    "hash": "8728631880b8b8b3",
+    "label": "E",
+    "avg": {
+      "stop": 3.0,
+      "fun": 2.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Claude Code"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIで書くブログ記事の質が上がってきた",
+      "",
+      "AIで書くブログ記事の質が上がってきたこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 1,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "Aより1つ多いぶん少し具体的だが、まだ箇条書きのメモに見える。ルールを入れる前後で記事がどう変わったか、の例が欲しい。",
+      "Aとほぼ同じで、「私のClaude Code」が何なのか説明がなく少し置いていかれます。ルールが3つになったぶんAより具体的ですが、記事がどう変わったのかが見えないのは同じです。",
+      "ルールが3つあって、Aよりは実用的に見えます。ただ、守らせたら記事がどう良くなったかが無いので、刺さりきりません。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：Claude Code"
+    ]
+  }
+]

@@ -154,3 +154,6 @@ operations/review-packs/
 
 # アイキャッチの参考画像（他メディアの画像・公開リポジトリに載せない）
 eyecatch-samples/
+
+# アイキャッチの参考画像（ユーザーが間引く・公開リポジトリなのでコミットしない）
+eyecatch-refs/

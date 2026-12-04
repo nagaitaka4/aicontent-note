@@ -1,6 +1,14 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-04
+最終更新: 2026-12-05
+
+---
+
+## [2026-12-05] 調査結果（デイリー・土曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)・WebFetch）：Dec 3付の2件を新たに確認（前回の巡回では見えていなかった＝後足しの可能性）。「Tax Checkup in ChatGPT」（verbatim `Tax Checkup helps you gather and organize information to prepare for tax season.`・対象地域は未確認）／「Edit plugins directly in ChatGPT」（verbatim `You can now edit a plugin directly in ChatGPT without starting a conversation, if you have plugin edit permissions.`）。ほかDec 2のdots・モバイル刷新・1Password・Salesforce、Dec 1の映画・ギフトカード、Nov 30のライブイベントは既録。**本人の使い方に影響なし・記録のみ**
+- Gemini：blog.googleの一覧が取得できず・リリースノートは前回（2026.11.17）から確認できる差分なし
+- 国産AIライティングツール：差分は見当たらず
 
 ---
 

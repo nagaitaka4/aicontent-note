@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-04
+最終更新: 2026-12-05
 
+
+---
+
+## [2026-12-05] 調査結果（デイリー・土曜）
+
+- **npm：新しい版が1つ**＝2.1.337（2026-12-04 17:10 UTC）。CHANGELOGの主な中身：mod向けの部品追加／`/plugin install <git address>`（verbatim `Added /plugin install <git address> in the terminal`）／デスクトップ等で動いているスキルを「Run in background」に回せる（verbatim `Added "Run in background" for a running skill in Desktop, cloud and Remote Control sessions`）／自動要約のあとにgitのブランチと状態を失う不具合の修正ほか。**本人の使い方に直接の変化なし・記録のみ**
+- [claude.com/changelog](https://claude.com/changelog)：新規1件（Dec 4, 2026）「Inference hooks can now check uploaded files」（verbatim `File checks, now in beta for Inference hooks, let your organization's endpoint deny covered file uploads in claude.ai before Claude stores them.`）＝組織向け。記録のみ
+- [anthropic.com/news](https://www.anthropic.com/news)：Dec 4の日付ラベルはあるが題の取得できず（WebFetch）。題のある最新はDec 2（耐量子暗号の共同声明）＝本人の使い方に関係なし
+- [claude.com/blog](https://claude.com/blog)：Dec 3の2本（honeytokensの研究・IDC調査）は既録または企業向け＝記録のみ
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

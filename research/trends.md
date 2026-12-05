@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-05
+最終更新: 2026-12-06
 
+
+---
+
+## [2026-12-06] 調査結果（デイリー・日曜）
+
+- npm：新しい版なし（latest＝2.1.337・2026-12-04 17:10 UTC＝前回記録済み）
+- [claude.com/changelog](https://claude.com/changelog)：12/5・12/6の新規なし（12/4のInference hooksは記録済み）。support.claude.comのリリースノートは同ページへ転送
+- [anthropic.com/news](https://www.anthropic.com/news)：Dec 5「Joint statement from Anthropic and OpenAI on recent advances in cryptography」（verbatim `We're publishing a joint statement with OpenAI on recent advances in cryptography`）＝本人の使い方に関係なし・記録のみ
+- [claude.com/blog](https://claude.com/blog)：新規なし（最新はDec 3）
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

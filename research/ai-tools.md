@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-05
+最終更新: 2026-12-06
+
+---
+
+## [2026-12-06] 調査結果（デイリー・日曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：Dec 4付「Composer predictions for ChatGPT Pro」（verbatim `Composer predictions are now out of beta.`）＝Proのみ・本人の使い方に関係なし。Dec 1〜3の題は既録＋Dec 2「Dots are now available on Plus in supported regions…」「An updated ChatGPT mobile experience」ほか（記録のみ）
+- Gemini：リリースノートは2026.11.17が最新＝差分なし
+- 国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

@@ -1,0 +1,210 @@
+[
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "A",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "前半は発表の要約で、スキルやカスタムアクションが何なのか分からず読む気が落ちた。8/21に書いた話の『＞＜』は人柄が出ていて良いので、そこを1行目に持ってくれば止まりやすい。",
+      "前半は公式発表の要約で、8/21に書いた話で少し人柄は見えるものの、その記事が何なのか分からないので伝わりにくいです。終了で自分の作業がどう困るか、移すかどうか決めたかがあれば読みたくなります。",
+      "前半は公式発表の要約で読み流しかけたが、「書いたばかりでした＞＜」で人柄が見えて持ち直した。自分はこれからどうするか（スキルに移すのか等）の一言があればもっと良い。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの標準モデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      "Opus 5ははっきり違いが分かるほど良くなった"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "Claudeを知らないので製品名が並んだだけで意味が取れなかった。どんな作業で違いが出なかったのか、具体例が1つあれば分かりやすい。",
+      "モデル名が並んでいて、有料プランに入るか迷っている自分には何の話か分かりません。違いを感じなかったのがどんな作業だったかが一つでもあれば参考になります。",
+      "モデル名が並んでいて、ブログ担当の自分には違いの話が遠い。どんな作業で試して違いが無かったのか一例あると読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "C",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでもチャットが無制限になったこと",
+      "ChatGPTの無料プランでチャットが無制限になったこと",
+      "ChatGPTの無料プランでチャットが無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "無料で無制限は気になるので止まった。Plusを続けるか迷った話は共感できるが、『画像生成・速度・モデル・・・』のところが箇条の羅列で、何が決め手だったかもう少し聞きたい。",
+      "有料を続けるか迷った話は、ちょうど自分の悩みと重なるので刺さります。「画像生成・速度・モデル・・・」の部分は何を比べたのかが分からないので、決め手を具体的に書いてくれたらもっと良いです。",
+      "「無料で無制限」で止まったが、結局Plusを続けた理由がぼんやりしていて着地が弱い。何に月額を払う価値を感じたのか具体的にあると良い。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "n2",
+    "text": "ブログをAIに任せるなら、まず整えたいのは決まりの分け方です。\n最初は1つのファイルに書き足していました。\n\n今はこう分けてます。\n・全体の決まりと、何がどこにあるかの目次\n・記事づくりなど工程ごとの決まり\n・サイトの設定など、たまに見る情報\n・次にまずやることを書いた引き継ぎ",
+    "quote": "",
+    "hash": "fe590cbca7054953",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.67,
+      "follow": 3.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 2,
+    "profile_votes": 3,
+    "avg_rank": 1.67,
+    "comments": [
+      "1行目は少し教科書っぽいが、最初は1つのファイルに書き足していたという失敗から今の分け方まで具体的で、実際にやっている人だと分かる。分けて何が楽になったかが一言あればもっと良い。",
+      "分け方は実用的で保存したくなりますが、1つのファイルで何が困ったのか、失敗した場面がないので印象に残りません。分けたあとに何が良くなったかの一言がほしいです。",
+      "社内でAIにブログを回すなら参考になりそうで、4分類が具体的で保存したくなる。最初の1ファイルで何が困ったのか一言あると説得力が増す。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "n1",
+    "text": "ブログをAIに任せるなら、まず整えたいのは決まりの分け方です。\n最初は1つのファイルに書き足していました。\n\n今は、毎回使う決まりと、たまに見る情報を分けてます。\n・全体の決まりと、何がどこにあるかの目次\n・記事づくりなど工程ごとの決まり\n・次にまずやることを書いた引き継ぎ",
+    "quote": "",
+    "hash": "8fa1a86e650398fb",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 2.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 2,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "Dとほぼ同じで、『毎回使う決まりとたまに見る情報を分けてます』と言いながら、たまに見る情報の項目がリストに無く、ちぐはぐに感じた。リストと説明をそろえれば読みやすい。",
+      "「毎回使う決まりとたまに見る情報を分ける」と言っているのに、リストに「たまに見る情報」が入っていないので、読んでいて引っかかります。Dと同じく、困った経験がないので薄く感じます。",
+      "「毎回使う決まりとたまに見る情報を分ける」と言いながら、たまに見る情報の例が箇条書きに無く、話が噛み合わない。Dのほうが分かりやすい。"
+    ],
+    "pass": true,
+    "why": []
+  }
+]

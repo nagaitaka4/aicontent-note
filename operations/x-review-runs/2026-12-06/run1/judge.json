@@ -1,0 +1,217 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になったこと",
+      "ChatGPTの無料プランが無制限になったという変更",
+      "ChatGPTの無料プランのチャットが無制限になった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "1行目はニュースっぽいが、Plusを続けるか迷った本人の判断が入っていて共感できる。何に一番使っているから残したのか具体例があるともっと良い。",
+      "「無制限」と言いつつ「利用制限が明確じゃない」とあって少し混乱した。Plusを続けて何に使っているのかの一言があると、迷っている自分にも参考になる。",
+      "前半が仕様のまとめで、ニュースを読んでいるようで気持ちが離れた。迷ったときに何と比べたのか、何に使っているからPlusを残したのかが書いてあれば、自分の判断の参考になる。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude Maxの標準モデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトのモデルがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 1,
+    "denied_views": [
+      "Opus 5は他のモデルより違いが実感できるという感覚",
+      "",
+      "Opus 5ははっきり違いを感じられる"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "固有名詞だらけで、Claudeを知らないと1行目から何の話か分からず流してしまう。どんな作業で試したかが書いてあれば読める。",
+      "モデル名が続いて、上位プランの人向けの話に見えて離れた。どんな作業で比べたのかが一つあれば、違いが分からないという正直さが活きる。",
+      "モデル名が続き、Web担当の私には何の比較なのか分からず止まらない。ブログの下書きでどう違ったかなど、具体的な作業の例が1つあれば読める。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "f1",
+    "text": "ブログをClaude Codeで回すなら、まず整えたいのはメモの分け方です。\n私はこう分けてます。\n\n・全体の決まりと、どこに何があるかの目次\n・記事づくりなど、工程ごとの決まり\n・WordPressの設定など、見るだけの情報\n・今どこまで進んだかの引き継ぎ\n\n新しい会話でも、続きから始められてます。",
+    "quote": "",
+    "hash": "ddc0dc51bd860c90",
+    "label": "C",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 3.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Code"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 2,
+    "profile_votes": 3,
+    "avg_rank": 1.67,
+    "comments": [
+      "整理の仕方は実用的で保存したくなるが、情報中心で人柄は見えにくい。分ける前に困ったこと（続きが分からなくなった等）が一言あると引き込まれる。",
+      "すぐ真似できる分け方で保存したくなった。分ける前に何で困っていたか（毎回説明し直していた等）が一行あると、人柄も見えて刺さる。",
+      "ブログをAIで回すという1行目が自分ごとで止まり、4つの分け方も具体的で役に立つ。分ける前に何で困っていたか（毎回説明し直していた等）が1行あれば、もっと人柄が見える。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：Claude Code"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "f2",
+    "text": "ブログをClaude Codeで回すなら、まず整えたいのはメモの分け方です。\n私はこう分けてます。\n\n・全体の決まりと、どこに何があるかの目次\n・記事づくりなど、工程ごとの決まり\n・今どこまで進んだかの引き継ぎ\n\nどの作業でも同じ決まり（日本語で返す等）は、別のメモに置いてます。",
+    "quote": "",
+    "hash": "f97b3bec57463fe9",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Code"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 2,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "Cとほぼ同じで、最後の「別のメモ」がどう効くのか分からず締まらない。分けて何が良くなったかの結果が欲しい。",
+      "最後の「別のメモに置いてます」が何のためか分かりにくく、オチが弱い。Cのように分けた結果どうなったかで締めると良い。",
+      "Cとほぼ同じで、最後の「別のメモに置く」の意味や良さがはっきりせず読み終わりが弱い。分けた結果どう楽になったかが書いてあれば良い。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：Claude Code"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.67,
+    "comments": [
+      "「終了」で止まり、「書いたばかりでした＞＜」の失敗談で人柄が見えて親しみが湧く。中盤の細かい日付や移行の話は少し読み飛ばした。",
+      "前半は発表の要約で流しかけたが「書いたばかりでした＞＜」で人柄が見えて止まった。自分の作ったマイGPTをどうするつもりかまで書いてあると次も読みたくなる。",
+      "前半は発表の要約だが、「書いたばかりでした＞＜」で人柄と失敗が見えて一気に親しみが湧いた。マイGPTで何を作っていて、これからどうするかが書いてあれば次も読みたくなる。"
+    ]
+  }
+]

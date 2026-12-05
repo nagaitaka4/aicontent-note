@@ -4,7 +4,7 @@ series:
 series_no:
 title: AI Overviewの確認方法。管理画面と検索画面の2つで見る
 date: 2026-09-04
-updated: 2026-12-04
+updated: 2026-12-05
 url: https://aicontent-note.com/ai-overview-check-method/
 slug: ai-overview-check-method
 status: published

@@ -1,0 +1,252 @@
+[
+  {
+    "kind": "candidate",
+    "id": "d2",
+    "text": "AIに「21か所直しました」と言われて、見せてもらえたのが1件だけだったことがあります。\n\nそれで私は、AIに毎回守らせるルールのメモにこう書いてます。\n\n・直した所は全部、前と後を並べて見せる\n・全部出せないなら「主なもの3件」と範囲を書く",
+    "quote": "",
+    "hash": "563f00f601282dce",
+    "label": "A",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 1.0,
+    "comments": [
+      "1行目の「21か所直して1件だけ」は分かるし、思わず止まる。ただ後半がルールを並べるだけなので、そのあと実際に直ったかどうかの一言がほしい。",
+      "1行目の「21か所直して1件だけ」はあるあるで止まる。ただ後半はルールが2つ並んで終わるので、それで実際どう変わったかの一言があると人柄が見えて良くなる。",
+      "1行目の「21か所直して1件だけ」はあるあるで止まる。ルールのメモが2行だけで終わるので、守らせた後どう変わったかが1行あるともっと良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "d3",
+    "text": "AIの「直しました」、どこまで信じてますか？\n\n私はブログ記事を直してもらったとき、「21か所直しました」で見せてもらえたのが1件だけでした。今はAIに毎回守らせるルールのメモにこう書いてます。\n\n・直した所は全部、前と後を並べて見せる\n・全部出せないなら「主なもの3件」と範囲を書く",
+    "quote": "",
+    "hash": "be1b86e8d8e768f1",
+    "label": "B",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 2.0,
+    "comments": [
+      "問いかけで始まる1行目はよく見る形で、少し流しそうになった。いちばん面白い「21か所で1件だけ」が2段落目に埋もれているのがもったいない。",
+      "問いかけの1行目はよく見る形で少し流しそうになる。2文目の実話が強いので、そっちを1行目に出したほうが止まる。",
+      "問いかけで始まる1行目はよく見る形で流しやすい。中身はAと同じなので、失敗の話を先頭に置いた方が止まる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "d1",
+    "text": "AIの「直しました」には、どこまでの意味が入っているんでしょうか。\n\nブログ記事を直してもらうとき、私はAIにこう頼んでます。\n\n・直した所は全部、前と後を並べて見せる\n・全部出せないなら「主なもの3件」と範囲を書く\n\nAIに「直しました」と言われたとき、どこまで見せてもらってますか？",
+    "quote": "",
+    "hash": "c2c2188d683e1383",
+    "label": "C",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.0,
+      "follow": 2.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 0,
+    "profile_votes": 0,
+    "avg_rank": 4.33,
+    "comments": [
+      "なぜそう頼むようになったのかという失敗談がないので、ただのTipsにしか見えない。問いかけで始まって問いかけで終わるので、何が言いたいのかもぼやけている。",
+      "1行目が抽象的で何の話か掴みにくい。失敗の実話がないので、ただの頼み方メモに見える。",
+      "問いかけで始まり問いかけで終わり、本人の失敗が抜けていてルールの理由が分からない。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "D",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランが無制限になったという話",
+      "ChatGPTの無料プランが無制限になったという話",
+      "ChatGPTの無料プランが無制限になったという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "「Plusを続けるか迷った」は自分にも関係があって共感できた。",
+      "「無制限」と「利用制限が明確じゃない」が矛盾して見えた。",
+      "結論がはっきりしない。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いたばかり",
+      "8/21に書いた投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.33,
+    "comments": [
+      "中ほどは仕様の説明ばかり。",
+      "ほぼ公式発表の要約。",
+      "前半は発表の要約。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "F",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5になったという話",
+      "Claude Maxの標準モデルがOpus 5になったという話",
+      "Claude Maxの標準モデルがOpus 5に変わったという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 6.0,
+    "comments": [
+      "固有名詞ばかり。",
+      "モデル名が並んでいて分からない。",
+      "モデル名ばかり。"
+    ]
+  }
+]

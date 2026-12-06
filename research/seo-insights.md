@@ -1,6 +1,22 @@
 # SEOトレンド・キーワード調査
 
-最終更新: 2026-12-04
+最終更新: 2026-12-07
+
+---
+
+## [2026-12-07] 調査結果（フル版・月曜）
+
+**③の注目：December 2026 core update は12/7時点でも未開始（11/24の予告のみ）。Search Centralの新規は12/4のドキュメント更新2件だけで、このサイトへの影響は小さい。**
+
+- **Search Central Latest updates 12/4（2件）**（[Latest updates](https://developers.google.com/search/updates)）：
+  - 「Added button label options and a new button attribute to the favorites documentation」＝verbatim `You can now choose a button label that better describes whether readers are adding a publication or a creator to their favorites.`（お気に入りボタンの表示文言を選べる・今のボタンの書き換えは不要）
+  - 「Bringing the aggregator and supplier features to AI Mode and AI Overviews」＝verbatim `The aggregator and supplier features are now available in AI Mode and AI Overviews.`（比較サイト・提供元の表示がAIモード・AI Overviewsにも・個人ブログへの直接の影響は小さい）
+- **Search Central Blog**：12/4以降の新しい記事なし（最新は12/1の2本＝記録済み）
+- **December 2026 core update：未開始**（[incidents.json](https://status.search.google.com/incidents.json)・verbatim `This update is scheduled to be released in December 2026.`）。始まったら約2週間は順位の数字で記事を評価しない
+- **AI Overviews／AIモードの日本での変更**：12/4以降の発表なし（Google Japan Blogの最新は11/18）
+
+### 記事側への影響
+- なし（no.65の改稿は12/5にWPへ反映済み）
 
 ---
 

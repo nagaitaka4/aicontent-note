@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-06
+最終更新: 2026-12-07
+
+---
+
+## [2026-12-07] 調査結果（デイリー・月曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：Dec 5〜7の新規なし。Dec 1〜4にあとから足された項目も見当たらず（Dec 3「Tax Checkup in ChatGPT」「Edit plugins directly in ChatGPT」は題だけ追記・本人の使い方に関係なし）
+- Gemini：リリースノートは2026.11.17が最新＝差分なし
+- 国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

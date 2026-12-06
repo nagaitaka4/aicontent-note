@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-06
+最終更新: 2026-12-07
 
+
+---
+
+## [2026-12-07] 調査結果（デイリー・月曜）
+
+- npm：新しい版なし（latest＝2.1.337・2026-12-04 17:10 UTC＝記録済み）。CHANGELOGの先頭も2.1.337
+- [claude.com/changelog](https://claude.com/changelog)：新規なし（最新はDec 4のInference hooks＝記録済み）
+- [anthropic.com/news](https://www.anthropic.com/news)：新規の製品発表なし。Dec 4「Measuring model capabilities for pacing the frontier」（Jared Kaplan・事前学習の損失曲線の話）＝研究の解説・本人の使い方に関係なし・記録のみ。一覧の「December 6, 2026」の見出しは中身が空（取得時点）
+- [claude.com/blog](https://claude.com/blog)：新規なし（最新はDec 3）
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

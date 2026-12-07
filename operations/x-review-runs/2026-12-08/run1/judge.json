@@ -1,0 +1,260 @@
+[
+  {
+    "kind": "candidate",
+    "id": "c9",
+    "text": "AIがイエスマンにならないよう、こう頼んでます。\n\n・「この案いいと思う」を付けずに渡す\n・会話を知らない別のAIに読ませる\n\nそれでも理由がいくつもある問いを1つに言い切った記事に、「公開してよい」が出ました。\n今は、指摘はAI、公開するかは自分と分けてます。\n\nhttps://aicontent-note.com/ai-yesman-sycophancy/",
+    "quote": "",
+    "hash": "e274c9aaebcb9c79",
+    "label": "A",
+    "avg": {
+      "stop": 3.0,
+      "fun": 2.33,
+      "follow": 2.67
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "イエスマン（AIが同調しすぎる意味だと推測はできる）",
+      "理由がいくつもある問いを1つに言い切った記事"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIは相手の案に同調してイエスマンになりがちという話",
+      "AIはイエスマンになりがちという話",
+      "AIは頼んだ側に同調しがちという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.33,
+    "comments": [
+      "「理由がいくつもある問いを1つに言い切った記事」が抽象的で、具体的にどんな記事なのか分からず読む気が落ちた。失敗した記事の具体例が1つあれば良くなる。",
+      "「理由がいくつもある問いを1つに言い切った」が抽象的。具体的な問いが1つあればピンとくる。",
+      "「それでも〜言い切った記事に」の一文が長くて一度では入ってこなかった。例が一言あると刺さる。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：イエスマン（AIが同調しすぎる意味だと推測はできる）・理由がいくつもある問いを1つに言い切った記事"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "B",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "スキル（ChatGPTの機能名として）",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPT機能が終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPT機能が終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "発表の要約が中心。",
+      "公式発表の要約が中心。",
+      "前半はニュースの要約。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c10",
+    "text": "AIに「公開してよい」と言われた記事が、理由がいくつもある問いを1つの理由で言い切っていたことがあります。\n\n「この案いいと思う」を付けずに渡し、書いた会話を知らない別のAIにも読ませていたのにです。\n\n今は、指摘を出すのはAI、公開するかは自分と分けてます。\n\nhttps://aicontent-note.com/ai-yesman-sycophancy/",
+    "quote": "",
+    "hash": "6c3702a1a9683105",
+    "label": "C",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "理由がいくつもある問いを1つの理由で言い切っていた"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIの「公開してよい」をどこまで信じるかという話",
+      "AIの『公開してよい』は信用できるのかという話",
+      "AIの「公開してよい」という判断は信用できるか"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.33,
+    "comments": [
+      "「理由がいくつもある問いを1つの理由で言い切る」がピンと来ない。何の記事で何を言い切ったのか一言あれば分かる。",
+      "失敗から入るので読みやすく意外性もある。どんな記事・問いだったのか具体例が1つあれば刺さる。",
+      "1行目に失敗が来るので止まる。「公開判断は人」という線引きが参考になった。具体的にどんな記事だったか分かればもっと良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "D",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの初期設定がOpus 5に変わったという話",
+      "Claude MaxのデフォルトがOpus 5になったという話",
+      "Claude Maxの標準モデルがOpus 5に変わったという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 6.0,
+    "comments": [
+      "固有名詞ばかり。",
+      "モデル名が多くて遠い話。",
+      "触り込んでいる人向け。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c11",
+    "text": "AIの「公開してよい」を、私は鵜呑みにしてません。\n\n「この案いいと思う」を付けずに渡し、会話を知らない別のAIにも読ませていたのに、理由がいくつもある問いを1つに言い切った記事が通ったからです。\n\n指摘を出すのはAI、公開するかは自分と分けてます。\n\nhttps://aicontent-note.com/ai-yesman-sycophancy/",
+    "quote": "",
+    "hash": "2850f2a066849034",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "理由がいくつもある問いを1つに言い切った記事"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIが出す「公開してよい」の判断を信じてよいかという話",
+      "AIの『公開してよい』の判定を信じてよいかという話",
+      "AIの「公開してよい」をそのまま信じてよいか"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "AIの「公開してよい」をそのまま信じてよいという考え",
+      "AIの「公開してよい」を信じて公開する"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.0,
+    "comments": [
+      "「鵜呑みにしてません」と立場がはっきりしていて読みやすいが、2文目が長くて途中で読む気が落ちた。失敗した記事の中身を短く具体的にすると良い。",
+      "1行目で止まる。2文目が長いので失敗した記事の具体例を短く入れてほしい。",
+      "1行目で立場がはっきりしていて、理由と今の分け方まで流れで読めた。2段落目の1文が長いので2文に分けるともっと入ってくる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "F",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでもチャットが無制限になったという話",
+      "ChatGPTの無料プランのチャットが無制限になったという話",
+      "ChatGPTの無料プランでもチャットが無制限になったという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.0,
+    "comments": [
+      "共感した。",
+      "刺さる。",
+      "決め手の比べ方が見えなかった。"
+    ]
+  }
+]

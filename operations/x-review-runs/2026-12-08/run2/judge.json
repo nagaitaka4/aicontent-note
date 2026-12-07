@@ -1,0 +1,217 @@
+[
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "A",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPT機能が終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPT機能が終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "ニュースっぽい。",
+      "ニュースに見えます。",
+      "発表の要約。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c12",
+    "text": "AIをイエスマンにしないよう、こう頼んでます。\n\n・「この案いいと思う」を付けずに渡す\n・会話を知らない別のAIに読ませる\n\nそれでも見落としはあり、AIで生産性が上がらない理由を1つに言い切った記事も「公開してよい」でした。\n指摘はAI、公開の判断は自分です。\n\nhttps://aicontent-note.com/ai-yesman-sycophancy/",
+    "quote": "",
+    "hash": "f9757d6ecf3af1d8",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "イエスマンにしない（AIが何でも肯定する問題のこと？）",
+      "イエスマン（AIの文脈での意味）"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 3,
+    "premise_topics": [
+      "AIは頼んだ人に同調しがちで、何でも褒めてしまう",
+      "AIはユーザーに同調してイエスマンになりがち、という話",
+      "AIは褒めてばかりのイエスマンになりがちだという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.0,
+    "comments": [
+      "「1つに言い切った記事」の部分が何の話か分かりにくくて読む気が落ちました。最後がリンクなので宣伝っぽさも少し。",
+      "「AIで生産性が上がらない理由を1つに言い切った記事」のところが長くて分かりにくい。",
+      "頼み方の2つは真似できそう。「理由を1つに言い切った記事」の文がわかりにくい。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：イエスマンにしない（AIが何でも肯定する問題のこと？）・イエスマン（AIの文脈での意味）",
+      "受けている話が投稿の中に無い3人：AIは頼んだ人に同調しがちで、何でも褒めてしまう／AIはユーザーに同調してイエスマンになりがち、という話／AIは褒めてばかりのイエスマンになりがちだという話"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "C",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.67,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claudeの上位プランで標準のモデルがOpus 5に変わった",
+      "Claude Maxの標準モデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトのモデルがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "固有名詞ばかり。",
+      "モデル名ばかり。",
+      "モデル名ばかり。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c10",
+    "text": "AIに「公開してよい」と言われた記事が、理由がいくつもある問いを1つの理由で言い切っていたことがあります。\n\n「この案いいと思う」を付けずに渡し、書いた会話を知らない別のAIにも読ませていたのにです。\n\n今は、指摘を出すのはAI、公開するかは自分と分けてます。\n\nhttps://aicontent-note.com/ai-yesman-sycophancy/",
+    "quote": "",
+    "hash": "6c3702a1a9683105",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.67
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "理由がいくつもある問いを1つの理由で言い切る（具体的にどんな記事か）"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 1,
+    "premise_topics": [
+      "AIにチェックさせても見落としがある",
+      "AIはこちらの案に同調しがちで、チェックを任せても見落とす",
+      "AIにチェックさせれば公開してよいかを判断できる、という考え方"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 2.0,
+    "comments": [
+      "「AIにOKと言われたのに失敗した」という入りは気になりました。2文目が長く重い。具体的な問いの例が1つあればもっと伝わります。",
+      "失敗から始まるので引き込まれました。2文目が少し長いので、どんな問いだったのかを一言の例で示してくれるともっと分かりやすい。",
+      "1行目が長くて硬く、「理由がいくつもある問いを1つの理由で」は一度では頭に入らない。失敗談と役割の分け方には納得できる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 4.33,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランが無制限になった",
+      "ChatGPTの無料プランでもチャットが無制限になったこと",
+      "ChatGPTの無料プランの制限がなくなったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 1.67,
+    "comments": [
+      "自分ごと。",
+      "参考になりました。",
+      "重なる。"
+    ]
+  }
+]

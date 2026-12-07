@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-07
+最終更新: 2026-12-08
 
+
+---
+
+## [2026-12-08] 調査結果（デイリー・火曜）
+
+- npm：**新しい版2.1.339**（2026-12-07 19:41 UTC）。ただし配布タグは`next`だけ（`latest`は2.1.337のまま・`stable`は2.1.332）＝本人の画面にはまだ来ていない可能性が高い。CHANGELOGの主な中身：auto modeの組み込みの安全チェックが終わる旨の警告（verbatim `Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it`）／許可の確認画面で日本語などの入力が消える不具合の修正（verbatim `Fixed text that you paste, dictate or type in Japanese, Chinese or Korean at a permission prompt being lost: it now goes to your message`）／休止のあとの最初のメッセージが2回送られ使用量に2回数えられることがある不具合の修正（verbatim `Fixed the first message after a pause, or after resuming a session, occasionally being sent twice and counted twice toward usage`）／定期実行のタスクが再起動のあと1回飛ぶ不具合の修正。**`latest`に来たら、auto modeの件は本人の設定（グローバルAutoモード）に関わる＝そのとき軸②の候補として見直す**。今日は記録のみ
+- [claude.com/changelog](https://claude.com/changelog)：新規なし（最新はDec 4）。11/24掲載の告知どおり、今日（12/8）Claude Sonnet 4.6がモデル選択から外れる＝本人は使っていない・記録のみ
+- [anthropic.com/news](https://www.anthropic.com/news)：題のある新規なし。「December 7, 2026」の日付ラベルだけあり中身が空（取得時点）
+- [claude.com/blog](https://claude.com/blog)：新規1本（Dec 7）「How Anthropic's engineers turn ideas into AI agents」（verbatim `The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off`）＝企業向けのエージェント開発の手順・本人の使い方に関係なし
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

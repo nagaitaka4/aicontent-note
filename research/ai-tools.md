@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-07
+最終更新: 2026-12-08
+
+---
+
+## [2026-12-08] 調査結果（デイリー・火曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：Dec 5〜8の新規なし（最新はDec 4）。あとから足されていたDec 1〜2の項目＝Dec 2「Sign in to websites with 1Password in ChatGPT Work and dots」（verbatim `You can now use 1Password with ChatGPT Work on ChatGPT Plus, Pro, and Business.`）・「Updated Salesforce workflows in ChatGPT (beta)」・Dec 1「Find movies and showtimes in ChatGPT」（米国のみ）・「Buy gift cards directly in ChatGPT」＝どれも本人の使い方に関係なし・記録のみ
+- Gemini：リリースノートは2026.11.17が最新＝差分なし
+- 国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

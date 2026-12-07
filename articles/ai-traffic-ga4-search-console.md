@@ -17,9 +17,9 @@ ui_labels: AI Assistant,トラフィック獲得
 
 # AI流入をGA4で見る方法。GoogleのAI検索はサーチコンソールで
 
-AI流入は、どのAIから来たかで見る場所が違います。
+AI流入は、どこから来たかで見る場所が違います。
 ==ChatGPTやGeminiからはGA4の「AI Assistant」、GoogleのAI検索からはSearch Console==で見ます。
-私のブログでは、同じ3か月でAIのサービスからの訪問が2回、GoogleのAI検索のクリックが14回でした。
+私のブログでは、同じ3か月でAIのサービスからの訪問が2回、GoogleのAI検索からのクリックが14回でした。
 
 【インフォ】<br>
 GoogleのAI検索：AIによる概要（AI Overview）とAIモード<br>
@@ -37,9 +37,7 @@ Search Console（サーチコンソール）：検索での表示とクリック
 | **AIのサービス** | ChatGPT・Gemini・Copilotなど | ==GA4の「AI Assistant」== |
 | **GoogleのAI検索** | AIによる概要・AIモード | ==Search Consoleの生成AIレポート== |
 
-[Googleアナリティクスのヘルプ](https://support.google.com/analytics/answer/9756891?hl=ja)には、AI Assistantの例が挙がっています。
-ChatGPT・Gemini・Deepseek・Copilot・Grokです。
-そのうえで、GoogleのAI検索から来た人はAI Assistantに入らない、と書かれています。
+[Googleアナリティクスのヘルプ](https://support.google.com/analytics/answer/9756891?hl=ja)にも、GoogleのAI検索はAI Assistantに入らないと書かれています。
 
 【本】<br>
 「Google の AI による概要と AI モードは除外されます。」
@@ -60,7 +58,7 @@ ChatGPT・Gemini・Deepseek・Copilot・Grokです。
 GA4には、AIのサービスからの訪問をまとめた「AI Assistant」という分類（チャネル）があります。
 日本語の画面でも、名前は英語のまま出ます（ヘルプの訳は「AI アシスタント」）。
 
-1. 左のメニューの「レポート」から「トラフィック獲得」を開く（標準は「ライフサイクル」＞「集客」の中。サイトによっては「ビジネス目標」＞「見込み顧客の発掘」の中）<br>
+1. 左のメニューで「レポート」＞「ライフサイクル」＞「集客」＞「トラフィック獲得」を開く。無いときは「ビジネス目標」＞「見込み顧客の発掘」の中にあります<br>
 2. 右上で、期間を長めにする（例：過去90日）<br>
 3. 表の左上の項目を「セッションのデフォルト チャネル グループ」にする<br>
 4. 表の上の検索欄に「AI Assistant」と入れ、「セッション」（訪問の回数）を見る
@@ -74,7 +72,7 @@ Googleの標準の分け方は「デフォルト」のほうです。
 ### どのAIから来たかを見る
 
 1. 表の左上の項目を「セッションの参照元 / メディア」（どこから、どんな経路で来たか）に変える<br>
-2. 検索欄で「ai-assistant」に絞り込む
+2. 検索欄の「AI Assistant」を消し、「ai-assistant」で絞り込む
 
 `gemini.google.com / ai-assistant`のように、前半の名前でどのAIか分かります。
 
@@ -84,8 +82,7 @@ AI Assistantに分類された訪問がなければ、行そのものが出ま�
 私のブログも、過去28日では行がなく、期間を広げると2回出てきました。
 
 ただし、==行がないことは、AIから誰も来ていないという意味ではありません==。
-ヘルプによると、AI Assistantに入るのは、来る前のページのURLがAIのサービスのリストに合う訪問です。
-リストに無いAIから来た訪問は、AI Assistantには入りません。
+ヘルプでは、来る前のページのURLがAIのサービスのリストに合うと、AI Assistantに自動で入ります。
 
 ---
 
@@ -100,7 +97,7 @@ AI Assistantに分類された訪問がなければ、行そのものが出ま�
 検索パフォーマンスのグラフの下にあるバナーの「レポートを開く」からも入れます。
 
 どのキーワードで出たかは、このレポートでは分かりません。
-検索画面での確かめ方は、「[AI Overviewの確認方法。管理画面と検索画面の2つで見る](https://aicontent-note.com/ai-overview-check-method/)」にまとめました。
+レポートが見つからないときや、検索画面での確かめ方は、「[AI Overviewの確認方法。管理画面と検索画面の2つで見る](https://aicontent-note.com/ai-overview-check-method/)」にまとめました。
 
 ---
 
@@ -118,10 +115,7 @@ GA4は訪問の回数、Search Consoleはクリックの回数で、数え方が
 足し合わせず、別々に見ます。
 
 GA4のAI Assistantだけを見ていたら、==GoogleのAI検索からの14回のクリックには気づけませんでした==。
-GA4の2回の中身は、GeminiとPerplexityが1回ずつです。
-
-AI検索に向けてホームページの何を直すかは、こちらにまとめました。
-「[AI検索対策はホームページの何を直す？無料の診断ツール2つで測った](https://aicontent-note.com/ai-search-homepage-check/)」
+GA4の2回は、GeminiとPerplexityから1回ずつでした。
 
 ---
 

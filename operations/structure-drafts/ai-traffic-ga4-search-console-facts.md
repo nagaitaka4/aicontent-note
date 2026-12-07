@@ -26,7 +26,7 @@
 
 - AI Assistantの2回の中身（参照元 / メディア）：**`gemini.google.com / ai-assistant` 1**（11月上旬）・**`perplexity.ai / ai-assistant` 1**（9月下旬）。2回ともエンゲージメントあり・平均エンゲージメント時間1分07秒
 - `chatgpt`・`copilot`で表を絞り込むと0件（年初から）
-- ⚠️ 一部の解説記事は「PerplexityはAI Assistantに入らない」と書いているが、**このサイトでは`perplexity.ai / ai-assistant`に分類されていた**。Googleは対象のAIの全リストを公開していない＝本文では「このサイトではPerplexityも入っていた」と観測として書く
+- ⚠️ 一部の解説記事は「PerplexityはAI Assistantに入らない」と書いているが、**このサイトでは`perplexity.ai / ai-assistant`に分類されていた**。ヘルプの本文に挙がっているAIは例だけ（2026-12-07 別のレビュー役の指摘：同じページに「デフォルト チャネル グループの参照元とカテゴリ」のスプレッドシートへのリンクがあり、AIの分類が入っているかは未確認＝「全リストを公開していない」とは書かない）＝本文では「このサイトではPerplexityも入っていた」と観測として書く
 - 参照元の上位（年初から）：google / organic 528・(direct) / (none) 257・yahoo / organic 71・t.co / referral 49・bing / organic 29
 
 ### 2-2. Search Consoleの生成AIレポート（no.65改稿の材料・`ai-overview-check-method-facts.md` 2-1）

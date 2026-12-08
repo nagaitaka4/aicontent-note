@@ -4,7 +4,7 @@ series:
 series_no:
 title: AI Overviewの確認方法。管理画面と検索画面の2つで見る
 date: 2026-09-04
-updated: 2026-12-05
+updated: 2026-12-08
 url: https://aicontent-note.com/ai-overview-check-method/
 slug: ai-overview-check-method
 status: published
@@ -50,11 +50,9 @@ Search Consoleに登録していない場合は、検索画面のほうだけで
 
 AIの答えからはクリックされないと思っていましたが、確認したら少しですが来ていました。
 
-![Search Consoleの生成 AI 機能のレポートで、合計クリック数14、合計表示回数705、平均CTR 2%の枠が並ぶスクリーンショット](https://aicontent-note.com/wp-content/uploads/2026/12/img_0065_03.png "グラフの上の3つの枠が、クリック数・表示回数・平均 CTR。押すとグラフと表に出る数字が切り替わる")
+![Search Consoleの生成 AI 機能のレポートで、合計クリック数・合計表示回数・平均CTRの3つの枠が並ぶスクリーンショット（数字の部分は消している）](https://aicontent-note.com/wp-content/uploads/2026/12/img_0065_03-1.png "グラフの上の3つの枠が、クリック数・表示回数・平均 CTR。押すとグラフと表に出る数字が切り替わる")
 
-2026年9月から12月までの3か月で、==AIによる概要とAIモードからのクリックは14回、表示は705回でした==。クリック率は2%です。
-
-この数字は、検索の種類の初期値「ウェブ（テキスト）」のものです。
+レポートの数字は、検索の種類の初期値「ウェブ（テキスト）」の分です。
 Googleレンズやかこって検索で調べた分は、検索の種類を切り替えると見られます。
 
 【メモ】<br>

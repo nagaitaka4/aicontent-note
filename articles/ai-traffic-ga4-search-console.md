@@ -3,10 +3,10 @@ no: 100
 series:
 series_no:
 title: AI流入をGA4で見る方法。GoogleのAI検索はサーチコンソールで
-date: 2026-12-07
+date: 2026-12-08
 url: https://aicontent-note.com/ai-traffic-ga4-search-console/
 slug: ai-traffic-ga4-search-console
-status: draft
+status: published
 description: AI流入は、どこから来たかで見る場所が違います。ChatGPTやGeminiなどから来た人はGA4の「AI Assistant」、GoogleのAI検索から来た人はSearch Consoleの生成AIレポートで見ます。GA4の手順と、私のブログで見比べた結果もまとめました。
 eyecatch: eyecatch_0100.png
 eyecatch_alt: 青緑の地に「GA4＋サーチコンソール」のリボンと「AI流入は2か所で見る」の大きな2行、「手順つき」の丸いバッジを置き、左に吹き出しと検索欄からの矢印、右にグラフの窓と虫めがねを描いたイラスト
@@ -42,13 +42,6 @@ Search Console（サーチコンソール）：検索での表示とクリック
 「Google の AI による概要と AI モードは除外されます。」
 
 同じGoogleでも、Geminiから来た人はGA4のAI Assistantで数えます。
-
----
-
-＼　ブログ更新が止まっている・記事運用を任せたい方へ　／
-企画から執筆・公開まで、まるごとお任せください。お気軽にご相談を。
-
-[お問い合わせフォームはこちら](https://aicontent-note.com/contact/)
 
 ---
 

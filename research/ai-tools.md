@@ -1,6 +1,14 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-08
+最終更新: 2026-12-09
+
+---
+
+## [2026-12-09] 調査結果（デイリー・水曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：Dec 8「Email your dot」（verbatim `You can now give your dot its own email address and send it tasks from your inbox.`）＝dotsの機能。本人はdotsを使っていない＝記録のみ
+- Gemini・国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

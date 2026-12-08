@@ -1,0 +1,50 @@
+[
+  {
+    "id": "r1",
+    "text": "私も記事作りはほぼAIに任せてますが、公開ボタンだけはあえて自分で押してます。仕組みの中の私の仕事は、ダメ出しと出すかどうかの判断だと決めてます。",
+    "hash": "fdcabcf8052e8702",
+    "label": "A",
+    "on_core": 1,
+    "same_subject": 3,
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "lecture": 0,
+    "template": 0,
+    "glad_author": 4,
+    "glad_avg": 3.33,
+    "profile": 3,
+    "comments": [
+      "",
+      "",
+      ""
+    ],
+    "pass": false,
+    "why": [
+      "本題に返していると答えたのが1/3人（全員必要）"
+    ]
+  },
+  {
+    "id": "r2",
+    "text": "どこまで関わるか、私は記事作りをAIに任せてから「出すかどうかは自分で決める」の1つだけ残しました。公開ボタンは任せられますが、あえて自分で押してます。",
+    "hash": "726f6dee906330fc",
+    "label": "B",
+    "on_core": 1,
+    "same_subject": 3,
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "lecture": 0,
+    "template": 0,
+    "glad_author": 4,
+    "glad_avg": 3.33,
+    "profile": 3,
+    "comments": [
+      "",
+      "",
+      ""
+    ],
+    "pass": false,
+    "why": [
+      "本題に返していると答えたのが1/3人（全員必要）"
+    ]
+  }
+]

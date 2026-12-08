@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-08
+最終更新: 2026-12-09
 
+
+---
+
+## [2026-12-09] 調査結果（デイリー・水曜）
+
+- npm：新しい版2.1.340（2026-12-08 20:08 UTC・`next`だけ）。配布タグは`latest`＝2.1.337・`stable`＝2.1.332のまま＝本人の画面に来ていない。CHANGELOG.mdの最新見出しは2.1.339のまま（2.1.340の項目は未掲載）
+- [claude.com/changelog](https://claude.com/changelog)：Dec 8に3件（verbatim `Claude Tag in Slack is now generally available on Team and Enterprise plans`／`You can now add Intuit QuickBooks in Claude`／`We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.`）、Dec 7に2件（Enterprise向けPluginsページ・Claude TagのGitHub読み取り）。どれもTeam／Enterprise・会計・利用規約で、本人の使い方に関係なし
+- [anthropic.com/news](https://www.anthropic.com/news)：Dec 5「Joint statement from Anthropic and OpenAI on recent advances in cryptography」＝暗号の話で本人の使い方に関係なし
+- [claude.com/blog](https://claude.com/blog)：Dec 8に3本（Claude TagのSlack正式版・Workload Authorization Grant〔Managed Agents〕・QuickBooks）＝企業向け
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

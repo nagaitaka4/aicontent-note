@@ -2,8 +2,9 @@
 no: 68
 series:
 series_no:
-title: ロゴのパクリはどこまで？AIで作るときの著作権・商標と類似チェック
+title: ロゴのパクリはどこまで？著作権・商標の判断の基準と類似チェック
 date: 2026-09-17
+updated: 2026-12-08
 url: https://aicontent-note.com/logo-plagiarism-how-far-ai-copyright-font/
 slug: logo-plagiarism-how-far-ai-copyright-font
 status: published
@@ -14,11 +15,11 @@ tags: ロゴ,商標,著作権,フォント,AI活用
 eyecatch: eyecatch_0068.png
 ---
 
-# ロゴのパクリはどこまで？AIで作るときの著作権・商標と類似チェック
+# ロゴのパクリはどこまで？著作権・商標の判断の基準と類似チェック
 
-**AIを使うかどうかに関係なく、既存のロゴを参考にするのはよくあること**です。
-ただ、==どこまで似たらパクリか==の線は、特許庁にも文化庁にも、[日本グラフィックデザイン協会](https://archive.jagda.or.jp/pdf/qa.pdf)にもありません。
-商標を取る・取らないに関わらず、作ったロゴを出していいかの決め方をまとめます。
+==どこまで似たらパクリか==の線は、どこにも決まっていません。
+著作権は「参考にしたか」、商標は「紛らわしいか」で判断します。
+特許庁・文化庁・[日本グラフィックデザイン協会](https://archive.jagda.or.jp/pdf/qa.pdf)の資料をもとに、作ったロゴを出していいかの決め方をまとめます。
 
 ## ロゴが似ているかは、著作権と商標で見る所が違う
 

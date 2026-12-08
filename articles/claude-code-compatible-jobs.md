@@ -2,22 +2,24 @@
 no: 14
 series: cc-writer
 series_no: 1
-title: Claude Codeと相性が良い職種・業種まとめ【業務効率化の視点で整理】
+title: Claude Codeと相性が良い職種は？仕事で使えるかの見分け方
 date: 2026-04-23
+updated: 2026-12-08
 url: https://aicontent-note.com/claude-code-compatible-jobs/
 slug: claude-code-compatible-jobs
 status: published
-description: Claude Codeと相性が良い職種・業種を、業務効率化の視点で整理しています。共通する業務の特徴、職種別の具体的な活用例（ライター・マーケター・事務・PMなど）、相性が悪いケースまで、実体験をもとにまとめました。自分の業務が当てはまるか確認する方法も解説しています。
+description: Claude Codeと相性が良いのは、文章とファイルの作業が中心の職種だと考えています。ライター・マーケター・事務・PMなどでの使い方、相性が悪い仕事、自分の業務が当てはまるかの見分け方を、このメディアの運用での経験をもとに整理しました。
 eyecatch: eyecatch_0014.png
 eyecatch_alt: Claude Codeと相性が良い職種・業種を業務効率化の視点で整理した記事のアイキャッチ画像
 category: Claude Code活用
 tags: Claude Code,業務効率化,職種,業種,コンテンツ運用
 ---
 
-# Claude Codeと相性が良い職種・業種まとめ【業務効率化の視点で整理】
+# Claude Codeと相性が良い職種は？仕事で使えるかの見分け方
 
-Claude Codeを業務に取り入れようとするとき、「自分の仕事に使えるのか」という疑問が最初に来ます。
-このノートでは、Claude Codeと相性が良い職種・業種を、業務効率化の視点で整理しました。
+==Claude Codeと相性が良いのは、文章とファイルの作業が中心の職種です==。
+ライター・マーケター・事務・PMなどが当てはまります。
+私の使い方をもとに、職種ごとの使い方と、仕事で使えるかの見分け方をまとめます。
 
 ---
 

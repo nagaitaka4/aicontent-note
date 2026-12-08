@@ -2,22 +2,23 @@
 no: 70
 series:
 series_no:
-title: Claudeに会社の情報を渡して大丈夫か。データが学習に使われる条件
+title: Claudeに会社の情報を渡して大丈夫？学習に使われる条件と設定
 date: 2026-09-22
+updated: 2026-12-08
 url: https://aicontent-note.com/claude-company-data-training/
 slug: claude-company-data-training
 status: published
-description: Claudeのデータは学習に使われるのか。Free・Pro・Maxでは「AIモデルの改善に協力する」の設定で、通常のチャットやClaude Codeをモデル改善に使うか選べます。私は気づかずオンのまま取引先名や領収書を入れていたので、公式の条件と自分の運用を分けて書きます。
+description: 「Help Improve our AI models」は、Claudeの設定「AIモデルの改善に協力する」の英語名です。Free・Pro・Maxでオンだと、チャットやClaude Codeの会話がモデルの改善に使われます。条件・オフにする手順・渡したときの対処をまとめました。
 eyecatch_alt: Claudeに会社の情報を渡して大丈夫か、データが学習に使われる条件と自分の設定を確かめた記事のアイキャッチ画像
 category: Claude Code活用
 tags: Claude,Claude Code,データ学習,プライバシー設定,非エンジニア
 eyecatch: eyecatch_0070.png
 ---
 
-# Claudeに会社の情報を渡して大丈夫か。データが学習に使われる条件
+# Claudeに会社の情報を渡して大丈夫？学習に使われる条件と設定
 
 Claudeでは、==通常のチャットが学習に使われるかは設定で変わります==。
-前半は学習に使われる条件、後半は渡してしまったときの対処です。
+Free・Pro・Maxでは、「AIモデルの改善に協力する」（英語ではHelp Improve our AI models）がオンだと使われます。
 私はこの設定に気づかず、オンのまま取引先名や領収書を入れていました。
 
 ## Claudeのチャットが学習に使われるかは、プランと設定で決まる

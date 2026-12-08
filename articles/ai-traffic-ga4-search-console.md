@@ -7,7 +7,7 @@ date: 2026-12-07
 url: https://aicontent-note.com/ai-traffic-ga4-search-console/
 slug: ai-traffic-ga4-search-console
 status: draft
-description: AI流入は、どこから来たかで見る場所が違います。ChatGPTやGeminiなどから来た人はGA4の「AI Assistant」、GoogleのAI検索から来た人はSearch Consoleの生成AIレポートで見ます。GA4の手順と、私のブログの3か月の数字もまとめました。
+description: AI流入は、どこから来たかで見る場所が違います。ChatGPTやGeminiなどから来た人はGA4の「AI Assistant」、GoogleのAI検索から来た人はSearch Consoleの生成AIレポートで見ます。GA4の手順と、私のブログで見比べた結果もまとめました。
 eyecatch: eyecatch_0100.png
 eyecatch_alt: 青緑の地に「GA4＋サーチコンソール」のリボンと「AI流入は2か所で見る」の大きな2行、「手順つき」の丸いバッジを置き、左に吹き出しと検索欄からの矢印、右にグラフの窓と虫めがねを描いたイラスト
 category: AIとコンテンツの実務
@@ -19,7 +19,6 @@ ui_labels: AI Assistant,トラフィック獲得
 
 AI流入は、どこから来たかで見る場所が違います。
 ==ChatGPTやGeminiからはGA4の「AI Assistant」、GoogleのAI検索からはSearch Console==で見ます。
-私のブログでは、同じ3か月でAIのサービスからの訪問が2回、GoogleのAI検索からのクリックが14回でした。
 
 【インフォ】<br>
 GoogleのAI検索：AIによる概要（AI Overview）とAIモード<br>
@@ -67,7 +66,7 @@ GA4には、AIのサービスからの訪問をまとめた「AI Assistant」と
 最初に出る「メインのチャネル グループ」は、サイトごとに組み替えられます。<br>
 Googleの標準の分け方は「デフォルト」のほうです。
 
-![GA4のトラフィック獲得の表で、項目を「セッションのデフォルト チャネル グループ」にし、検索欄に「AI Assistant」と入れて、AI Assistantの行のセッションが2と出ているスクリーンショット](https://aicontent-note.com/wp-content/uploads/2026/12/img_0100_01.png "手順3と4で見る場所。私のブログの2026年9月3日〜12月2日は、AI Assistantのセッションが2回")
+![GA4のトラフィック獲得の表で、項目を「セッションのデフォルト チャネル グループ」にし、検索欄に「AI Assistant」と入れて、AI Assistantの行が出ているスクリーンショット（数字の部分は消している）](https://aicontent-note.com/wp-content/uploads/2026/12/img_0100_01-1.png "手順3と4で見る場所。AI Assistantの行の「セッション」の列に、訪問の回数が出る")
 
 ### どのAIから来たかを見る
 
@@ -79,7 +78,7 @@ Googleの標準の分け方は「デフォルト」のほうです。
 ### 「AI Assistant」の行が見つからないとき
 
 AI Assistantに分類された訪問がなければ、行そのものが出ません。
-私のブログも、過去28日では行がなく、期間を広げると2回出てきました。
+私のブログも、過去28日では行がなく、期間を広げると出てきました。
 
 ただし、==行がないことは、AIから誰も来ていないという意味ではありません==。
 ヘルプでは、来る前のページのURLがAIのサービスのリストに合うと、AI Assistantに自動で入ります。
@@ -101,21 +100,10 @@ AI Assistantに分類された訪問がなければ、行そのものが出ま�
 
 ---
 
-## 私のブログで2つを並べた結果
+## 私のブログで2つを見比べた結果
 
-同じ3か月（2026年9月3日〜12月2日）で、次の数字が出ました。
-
-| 来た道 | 見た場所 | 3か月の結果 |
-|---|---|---|
-| **AIのサービス** | GA4の「AI Assistant」 | **2回**（セッション） |
-| **GoogleのAI検索** | Search Consoleの生成AIレポート | ==14回==（クリック） |
-
-【メモ】<br>
-GA4は訪問の回数、Search Consoleはクリックの回数で、数え方が違います。<br>
-足し合わせず、別々に見ます。
-
-GA4のAI Assistantだけを見ていたら、==GoogleのAI検索からの14回のクリックには気づけませんでした==。
-GA4の2回は、GeminiとPerplexityから1回ずつでした。
+3か月分のGA4のAI Assistantは、GeminiとPerplexityからの訪問でした。
+==AI Assistantだけを見ていたら、GoogleのAI検索から来た人には気づけませんでした==。
 
 ---
 

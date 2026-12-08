@@ -3,10 +3,10 @@ no: 101
 series:
 series_no:
 title: Claudeの上限、リセットはいつ？すぐ続ける方法と止まった日の記録
-date:
+date: 2026-12-08
 url: https://aicontent-note.com/claude-usage-limit-reset/
 slug: claude-usage-limit-reset
-status: draft
+status: published
 description: Claudeの上限は、5時間の上限が最初のメッセージから5時間後、週の上限が週に1回決まった曜日と時刻に戻ります。すぐ続けるなら、配られた無料のリセットか使用クレジットです。Claude Codeの自動で続く設定と、作業を任せている私が止まった日の記録もまとめました。
 eyecatch: eyecatch_0101.png
 eyecatch_alt: コーラル色の地に、ノートパソコンの前で手を上げて驚く縦じまシャツの男性と、赤い満タンのバーと時計、白い雲形の中に「Claudeの上限、リセットはいつ？」の題、「止まった日の記録」の札を置いたイラスト

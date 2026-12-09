@@ -1,0 +1,218 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランのチャットが無制限になったという話",
+      "ChatGPTの無料プランが無制限になったという話",
+      "ChatGPTの無料プランが無制限になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "1行目は気になるが、後半は「Plusを続けた」だけで理由がふわっとしている。何に使っていて何が困るから続けたのか、具体的な一場面があると読み応えが出る。",
+      "1行目は有料プランで迷っている自分に刺さって止まった。迷った理由が並ぶだけで、続けて何が良かったかの実感が一言あると判断材料になる。",
+      "前半はお知らせの要約で、迷った末に続けた理由も「安定して使いたい」だけなので薄い。何に使っていて何が困るから続けたのかがあれば読みたい。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c11",
+    "text": "最近のClaudeに「もう一度確認して」と念押ししても、正確さは変わらず費用が約23%増える。公式の模擬テストで「足を引っぱる書き方」とされてました。\n\n私もAIへの指示に「省略禁止」を30か所以上書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、見直す価値ありです。",
+    "quote": "",
+    "hash": "b7a0ae9bb4f05bb4",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "公式の模擬テスト"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「もう一度確認して」と念押しすると正確になるという通説",
+      "AIへの指示で念押しすると精度が上がるという通念",
+      "AIへの指示に念押しや禁止を書き足すと精度が上がるという思い込み"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "念押しすれば正確さが上がる",
+      "念押しすれば正確になる",
+      "念押しを増やせばAIは正確になる"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.33,
+    "comments": [
+      "1行目に「最近のClaudeに」とあって自分には関係ない話かなと一瞬思った。「省略禁止を30か所」の実話は面白いので、どう見直して何が変わったかまであればフォローしたくなる。",
+      "1行目が「最近のClaudeに」から入るので、Claudeを使っていないと一瞬流しそうになる。2段目の自分の失敗は良いので、どう書き直したら効いたかまであると保存したくなる。",
+      "1行目の「23%増える」で止まった。「公式の模擬テスト」が何か分からず少し引っかかるので、出典の一言とどう書き直したら効いたかがあればもっと良い。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：公式の模擬テスト"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "C",
+    "avg": {
+      "stop": 1.67,
+      "fun": 2.33,
+      "follow": 1.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの標準モデルがOpus 5に変わった発表",
+      "Claude Maxのデフォルトモデルが変わったという話",
+      "Claude MaxのデフォルトがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "1行目から知らない名前が並んでいて、自分向けではないと感じてすぐ流した。何に使っていて何が違わなかったのか、具体的な作業の例が欲しい。",
+      "製品名が多すぎて、使っていない人には何の話か分からない。違いを感じなかった具体的な場面が1つあれば読める。",
+      "モデル名が並ぶだけで自分には違いが分からず、1行目で流した。どんな作業で差が出なかったのかが具体的にあれば読める。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c12",
+    "text": "「もう一度確認して」と念押ししても正確さは変わらず、費用が約23%増える。公式が最近のClaudeで模擬テストした「足を引っぱる書き方」の1つです。\n\n私もAIへの指示に「省略禁止」を30か所以上書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、見直す価値ありです。",
+    "quote": "",
+    "hash": "ae7e2995b641d8da",
+    "label": "D",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 3.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "公式が最近のClaudeで模擬テスト",
+      "公式の模擬テスト"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに「もう一度確認して」と念押しすると正確になるという通説",
+      "AIへの指示で念押しすると精度が上がるという通念",
+      "AIへの指示に念押しを書き足すと精度が上がるという思い込み"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "念押しすれば正確さが上がる",
+      "念押しすれば正確になる",
+      "念押しを増やせばAIは正確になる"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.33,
+    "comments": [
+      "「もう一度確認して」は自分もChatGPTでやるので1行目で止まった。2文目の「公式が最近のClaudeで模擬テスト」が少し分かりにくいのと、見直した後どうなったかが無いのが惜しい。",
+      "1行目の「念押ししても正確さは変わらず費用が増える」が意外で止まった。自分の失敗もあって良いが、代わりにどう書けばいいかが一言あるともっと良い。",
+      "Bとほぼ同じで、1行目が「もう一度確認して」から入るので自分ごととして止まりやすい。見直した後どう変えたかが一言あればフォローしたくなる。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：公式が最近のClaudeで模擬テスト・公式の模擬テスト"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.67,
+    "comments": [
+      "前半は発表の要約だが、「8/21に書いたばかり＞＜」で人柄が見えて親しみが湧いた。自分の作ったマイGPTをどう移す予定かまであると次も読みたくなる。",
+      "前半は発表の要約で、最後に自分の書いたことが外れた話が来て少し人柄が見える。「8/21に書いた」は前を知らないと伝わりにくく、困ったことや次どうするかがあると良い。",
+      "前半は終了のお知らせの要約。「書いたばかりでした＞＜」で人柄が見えたが、自分が作ったものをどうするかまであると良い。"
+    ]
+  }
+]

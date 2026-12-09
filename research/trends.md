@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-09
+最終更新: 2026-12-10
 
+
+---
+
+## [2026-12-10] 調査結果（デイリー・木曜）
+
+- npm：新しい版2.1.341（2026-12-09 18:20 UTC・`next`だけ）。配布タグは`latest`＝2.1.337・`stable`＝2.1.332のまま＝本人の画面に来ていない。CHANGELOGの先頭は2.1.341（不具合修正が中心。verbatim `Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted`）
+- [claude.com/changelog](https://claude.com/changelog)：Dec 9に5件（verbatim `Find and build on artifacts your coworkers share with the new Explore page, now in beta on web and desktop.`／IP Allowlist API〔Enterprise・Console〕／Microsoft 365コネクタの書き込みツールが既定でオン／Security Center〔Enterprise〕／Async tools〔API〕）＝同僚の共有・企業向け・APIで、本人の使い方は変わらない
+- [anthropic.com/news](https://www.anthropic.com/news)：「December 9, 2026」の日付ラベルだけで中身が空（取得時点）。題のある新規なし
+- [claude.com/blog](https://claude.com/blog)：Dec 9に3本（Explore・Async tools〔Managed Agents〕・Microsoft Purview〔Enterprise〕）＝企業向け
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

@@ -1,6 +1,14 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-09
+最終更新: 2026-12-10
+
+---
+
+## [2026-12-10] 調査結果（デイリー・木曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：Dec 9「Connect your lab results and find healthcare appointments in ChatGPT」（verbatim `These updates are rolling out to ChatGPT Free, Go, Plus, and Pro users in the U.S.`）＝米国だけ・健康の機能で本人に関係なし。Dec 8以前の項目は記録済み（あとから足された過去日付の項目は見当たらず）
+- Gemini・国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

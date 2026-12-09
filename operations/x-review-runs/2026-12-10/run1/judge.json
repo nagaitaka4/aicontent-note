@@ -1,0 +1,219 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランのチャットが無制限になったという変更",
+      "ChatGPTの無料プランが無制限になったという変更",
+      "ChatGPTの無料プランが無制限になった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "1行目は気になったが、最後に「Plusを続ける」のか結論がはっきりせず、「安定して使いたい」が何に勝ったのかが分かりにくい。続けた理由をもう一歩具体的に言ってくれると読める。",
+      "1行目は有料プランで迷っている自分に刺さった。ただ結局Plusを続けたのか分かりにくく、決めた結論をはっきり書いてほしい。",
+      "前半がほぼ発表の要約で、迷いの中身（何が決め手か）が後半の数語だけなので薄い。自分の使い方で何が困るかが1つあると読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 1.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの標準モデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "1行目からカタカナと型番が並び、何の話か分からずそこで止まった。どんな作業で試して何が同じだったのかが一つあれば、知らない人にも伝わる。",
+      "モデル名が並んで、Claudeを使い込んでいない自分には遠い話に感じた。どんな作業で比べたのか一例あれば読める。",
+      "モデル名が4つ並び、中小企業の担当者には何の話か分からない。どんな作業で試して差が出なかったかが具体的にあれば参考になる。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c7",
+    "text": "Claudeに守らせるルールに「もう一度確認して」と念押しを足すと、正確さは変わらず、コストが約23%増えたそうです。公式のテストの結果です。\n\n私も「省略禁止」を30か所以上書いてましたが、増やすほど1つずつが効かなくなりました。\n\nルールを育ててきた人ほど、一度見直す価値ありです。",
+    "quote": "",
+    "hash": "ee3402e4580bf5e3",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.67
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Claudeに守らせるルール",
+      "公式のテスト"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 1,
+    "premise_topics": [
+      "AIへの指示に念押しを足すほど正確になる、という思い込み",
+      "AIへの指示に念押しを足すと良くなるという思い込み",
+      "AIへのルールに念押しを足すと正確になると思われている"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "念押しを足せばAIは正確になる",
+      "念押しを足せば正確になる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 1.33,
+    "comments": [
+      "「念押ししても正確さは変わらずコストだけ増える」は意外で止まった。「ルール」が何を指すのか（設定ファイル？プロンプト？）が一言あるとChatGPTユーザーにも自分ごとになる。",
+      "「コストが23%増えるだけ」は意外で止まった。自分の30か所の失敗も具体的。どう見直したかの一言があればもっと良い。",
+      "「正確さは変わらずコスト23%増」は意外で止まる。自分の失敗も入っていて良いが、ではどう見直したか（削ったら効いた等）があればフォローする。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：Claudeに守らせるルール・公式のテスト"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c8",
+    "text": "Claudeに守らせるルールに「毎回とにかく慎重に」と足すとコストが約11%、「もう一度確認して」の念押しは約23%増えたそうです。公式のテストの結果です。\n\n私も「省略禁止」を30か所以上書いてましたが、増やすほど1つずつが効かなくなりました。\n\nルールを育ててきた人ほど、一度見直す価値ありです。",
+    "quote": "",
+    "hash": "2cc3b2d960b811cb",
+    "label": "D",
+    "avg": {
+      "stop": 3.0,
+      "fun": 2.67,
+      "follow": 2.67
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Claudeに守らせるルール",
+      "公式のテスト"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 1,
+    "premise_topics": [
+      "AIへの指示に慎重さや念押しを足すほど良くなる、という思い込み",
+      "AIへの指示に慎重さや念押しを足すと良くなるという思い込み",
+      "AIへのルールに慎重さや念押しを足すと良くなると思われている"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "慎重に・念押しを足せばAIは良くなる",
+      "慎重に・念押しを足せば良くなる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.33,
+    "comments": [
+      "1行目に数字が2つ並んで情報っぽく、流し見だと読み飛ばしそうになった。Cの「正確さは変わらず」の一言がないので、コストが増えて何が困るのかが伝わりにくい。",
+      "数字が2つ並んで1行目が重く、「正確さは変わらない」が抜けたので何が問題か分かりにくい。Cの方がすっと入る。",
+      "数字が2つあり情報は多いが、Cにある「正確さは変わらず」が無いのでコスト増が悪いのか判断できない。効果が無いことを一言書けば強くなる。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：Claudeに守らせるルール・公式のテスト"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.67,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.0,
+    "comments": [
+      "マイGPTは使っているので1行目で止まった。「書いたばかりでした＞＜」で人柄が出て良いが、中盤は発表の要約なので、自分は移すのか・どう対応するかがあるとフォローしたくなる。",
+      "前に書いた事がすぐ覆った「＞＜」に人柄が出ていて面白い。ただ中盤は発表の要約で、使っている人以外には用語が分からない。",
+      "「書いたばかりでした＞＜」で人柄が見えて面白いが、前半は発表の要約。移行で自分が実際にどうしたかがあると読み続けたくなる。"
+    ]
+  }
+]

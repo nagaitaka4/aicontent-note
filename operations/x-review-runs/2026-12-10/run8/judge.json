@@ -1,0 +1,217 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランが無制限になったという話",
+      "ChatGPTの無料プランが無制限になった",
+      "ChatGPTの無料プランが無制限になったという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "1行目は気になるが、結局Plusを続けた理由が「安定して使いたい」だけで意外性がない。何に困って続けたかの具体的な場面があると良い。",
+      "有料を続けるか迷っている自分には刺さる1行目。ただ『安定して使いたい』の中身がふわっとしていて、具体的に何で困ったかがあると参考になる。",
+      "結局Plusを続けたのか分かりにくく、結論がぼやけて読む気が落ちた。何に使っていて何が決め手だったかが具体的なら良い。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "B",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた",
+      "8/21に書いた内容",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.33,
+    "comments": [
+      "「終了する」は驚いて止まったが、真ん中は発表の要約で、「スキル」「カスタムアクション」が何か分からず流した。自分ならどう移すか・何が困るかの一言があると読む価値が出る。",
+      "前半は発表の要約で、用語が分からず読む気が落ちた。『書いたばかり』の失敗は人柄が見えるが、8/21の投稿を知らないので伝わりにくい。",
+      "前半は発表の要約で、「8/21に書いた」は前の投稿を知らないと通じない。移行で困ること・どうするかまで書いてあれば役に立つ。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "u6",
+    "text": "Anthropicが最近のClaudeで試したら、「もう一度確認して」と念押ししても正確さは変わらず、費用が約23%増えたそうです。\n\n私もAIへの指示に「省略禁止」を何か所も書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、足を引っぱっていないか見直す価値ありです。",
+    "quote": "",
+    "hash": "3b48945cce15decb",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.67
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "Anthropic",
+      "Claude"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに念押しの指示を足すと正確さが上がるという一般的な考え",
+      "Anthropicの『念押ししても正確さは変わらず費用が増える』という検証",
+      "Anthropicの検証で念押しの指示は正確さを上げず費用だけ増えたという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "念押しや「省略禁止」を増やせばAIの精度が上がる",
+      "AIへの指示に念押しや禁止を足すほど良くなる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.0,
+    "comments": [
+      "1行目が知らない会社名から始まるので一瞬流しかけたが、「念押ししても変わらず費用だけ増えた」は意外で、自分の失敗も入っていて良い。最後の一文がややまとめっぽいので、実際にどう減らしたかがあればもっと良い。",
+      "数字入りの1行目で止まり、自分の失敗談につながるのが良い。どう見直したら効いたか、直し方が一言あればもっと保存したくなる。",
+      "自分の「省略禁止」の失敗が入っていて共感できた。何に置き換えたら効いたのかが一言あればさらに良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "u5",
+    "text": "Anthropicが最近のClaudeで試したら、「もう一度確認して」と念押ししても正確さは変わらず、費用が約23%増えたそうです。\n\n私もAIへの指示に「省略禁止」をあちこち書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、足を引っぱっていないか見直す価値ありです。",
+    "quote": "",
+    "hash": "367d1c33501e903d",
+    "label": "D",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.67
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "Anthropic",
+      "Claude"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに念押しの指示を足すと正確さが上がるという一般的な考え",
+      "Anthropicの『念押ししても正確さは変わらず費用が増える』という検証",
+      "Anthropicの検証で念押しの指示は正確さを上げず費用だけ増えたという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "念押しや「省略禁止」を増やせばAIの精度が上がる",
+      "AIへの指示に念押しや禁止を足すほど良くなる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 1.0,
+    "comments": [
+      "Cとほぼ同じ印象。「あちこち」の方が少し口語で読みやすい。見直して何を消したら良くなったかまであれば保存したくなる。",
+      "Cとほぼ同じで印象も同じ。『あちこち』の方が少し口語で読みやすいが、見直した後どうなったかが欲しい。",
+      "Cとほぼ同じで、「あちこち」の方が少し自然に読めた。見直した後どうしたかがあれば保存したくなる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "E",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの既定のモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Claude MaxのデフォルトがOpus 5になったという話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "知らない製品名ばかりで1行目から自分向けではないと感じた。違いが分からなかった具体的な作業例があれば、詳しくない人にも伝わる。",
+      "モデル名ばかりで有料プランを迷っている自分には遠い話。どんな作業で差が出なかったのか具体例があれば判断材料になる。",
+      "モデル名が並んでいて、自分の業務に関係あるのか分からず1行目で離れた。どんな作業で違いが出なかったかが書いてあれば読める。"
+    ]
+  }
+]

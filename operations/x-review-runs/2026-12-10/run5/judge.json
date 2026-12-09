@@ -1,0 +1,215 @@
+[
+  {
+    "kind": "candidate",
+    "id": "u2",
+    "text": "ClaudeのAnthropicの公式発表では、最近のモデルで試すと「もう一度確認して」と念押ししても正確さは変わらず費用が約23%増えたそうです。\n\n私もAIに「省略禁止」と30か所以上書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、足を引っぱってないか見直す価値ありです。",
+    "quote": "",
+    "hash": "85d4ca6f748d1726",
+    "label": "A",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "Anthropic"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Anthropicの公式発表で、念押しの指示は正確さを上げず費用だけ約23%増えたという話",
+      "Anthropicの公式発表で、念押しの指示を足しても正確さは変わらず費用が約23%増えたという話",
+      "Anthropicの公式発表：念押ししても正確さは変わらず費用が約23%増えた"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 1.33,
+    "comments": [
+      "1行目が「ClaudeのAnthropicの公式発表では」と固くて止まりにくい。「省略禁止を30か所」の自分の失敗を1行目に出すと読みたくなる。",
+      "1行目が公式発表の紹介なのでニュースかと思って流しかけた。2行目の「省略禁止を30か所以上」が面白いので、そこを1行目に持ってきて、減らしたらどうなったかまで書いてあれば止まる。",
+      "1行目が公式発表の紹介で始まるので流しそうになったが、2段落目の「省略禁止を30か所以上」で自分ごとになった。何をどう減らしたら効いたのか、具体的な直し方が1行あれば社内でAIを回す参考になる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "製品名が4つ並んで何の話か分からず1行目で離れた。どんな作業で違いが出なかったかの具体例があれば共感できる。",
+      "モデル名が3つ並ぶと、有料プランに入るか迷っている段階の私には違いが分からず置いていかれる。どんな作業で試して差が出なかったのか、1つ具体例があれば読める。",
+      "モデル名とプラン名が続き、使っていない自分には何の話か分からず1行目で離れた。どんな作業で違いを見たのかが書いてあれば、ブログ運用に関係あるか判断できる。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "C",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた投稿",
+      "8/21に書いた（前の投稿を知らない）",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表と、書き手が以前「無料でもマイGPTは使える」と書いていたこと",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.67,
+    "comments": [
+      "「8/21に書いたばかり」の部分で人柄が見えて良いが、前半はほぼ発表の要約。前の投稿を知らないので8/21の話はやや置いていかれる。",
+      "「終了」で止まったが、中盤は発表の要約で用語も分からず読む気が落ちた。「8/21に書いたばかり」は前の投稿を知らないと響かないので、自分がマイGPTを何に使っていて今どうするかがあると良い。",
+      "終了の知らせは止まるが、中身は発表の要約が中心。「書いたばかりでした＞＜」の人柄は良いので、作っていたマイGPTをどう移すかの判断まであれば読みたくなる。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでもチャットが無制限になったこと",
+      "ChatGPTのチャットが無料プランでも無制限になったこと",
+      "ChatGPTのチャットが無料でも無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "Plusを続けるか迷った話は身近で共感できる。結局続けたのかがはっきり書いてあるとすっきりする。",
+      "有料を続けるか迷った話は、まさに今の私と同じ悩みなので最後まで読んだ。「・・・」で並べた比較の中身と、結局いくら払う価値があると判断したかがもう一歩あれば保存したい。",
+      "有料を続けるか迷った過程は自分の悩みに近く読めた。「画像生成・速度・モデル・・・」がぼんやりしているので、何を比べて決めたかが具体的だと参考になる。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "u1",
+    "text": "ClaudeのAnthropicが公式の発表で、最近のモデルで試したら、「もう一度確認して」と念押ししても正確さは変わらず、費用が約23%増えたそうです。\n\n私もAIに「省略禁止」と30か所以上書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、足を引っぱっていないか見直す価値ありです。",
+    "quote": "",
+    "hash": "19f3194ac46e1772",
+    "label": "E",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "Anthropic"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Anthropicの公式発表で、念押しの指示は正確さを上げず費用だけ約23%増えたという話",
+      "Anthropicの公式発表で、念押しの指示を足しても正確さは変わらず費用が約23%増えたという話",
+      "Anthropicの公式発表：念押ししても正確さは変わらず費用が約23%増えた"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 2.67,
+    "comments": [
+      "Aとほぼ同じで、1行目の読点が多く少し読みにくい。自分の失敗を先に出すと止まりやすい。",
+      "Aとほぼ同じ内容で、1行目が「Anthropicが公式の発表で、〜試したら、」と読点が多く少し読みにくい。自分の失敗談を先に出したほうが止まる。",
+      "Aと同じ内容だが1行目の「ClaudeのAnthropicが公式の発表で、」の読点続きで少し引っかかった。2段落目以降は同じく自分ごとに感じた。"
+    ],
+    "pass": true,
+    "why": []
+  }
+]

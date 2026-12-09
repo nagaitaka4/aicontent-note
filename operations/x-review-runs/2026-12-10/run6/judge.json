@@ -1,0 +1,221 @@
+[
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "A",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "スキル（ChatGPTの機能としての）",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "ChatGPTのマイGPT機能が終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "8/21に本人が「無料でもマイGPTは使える」と書いた件"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "使っている機能が終わるという1行目は止まるが、中盤は発表の要約で読む気が落ちる。自分の8/21の投稿は前を知らないので響きにくく、終わると何に困るかの具体例があると良い。",
+      "1行目のニュースは気になって止まるが、中盤は公式情報の要約で読む気が落ちる。8/21に書いた話の失敗をもう少し膨らませて、自分はどう移すかまで書いてあればフォローしたくなる。",
+      "前半は公式発表の要約で、ブログ担当の自分には関係が薄い。終了を受けて自分は何に乗り換えるか、まで書いてあれば読みたい。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "u3",
+    "text": "ClaudeのAnthropicの公式ブログでは最近のモデルで試すと「もう一度確認して」と念押ししても正確さは変わらず費用が約23%増えたそうです。\n\n私もAIに「省略禁止」と30か所以上書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、足を引っぱってないか見直す価値ありです。",
+    "quote": "",
+    "hash": "7fdb64adfa3d68ac",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Anthropic",
+      "ClaudeのAnthropic"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIへの指示に念押しや禁止事項を書き足すほど良くなるという考え",
+      "AIに念押しの指示を足すほど正確になるという考え",
+      "Anthropic公式ブログで「もう一度確認して」と念押ししても正確さは変わらず費用が増えたという報告"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "念押しや「省略禁止」を増やせばAIは正確になる",
+      "「もう一度確認して」と念押しすれば正確さが上がる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.0,
+    "comments": [
+      "1行目が「ClaudeのAnthropicの公式ブログでは」と長く、主語が分かりにくくて少し読み飛ばしそうになった。2行目の自分の失敗談が良いので、そこを先頭に出すと止まりやすい。",
+      "1行目が長く「ClaudeのAnthropic」の言い回しで少しつまずく。「省略禁止を30か所以上」の実話は刺さるので、これを1行目に持ってきて、減らしたらどうなったかまであれば強い。",
+      "「省略禁止を30か所以上」という実体験で一気に親近感が出た。1行目の「ClaudeのAnthropicの」が少し引っかかるのと、見直した後どう直したかが一言あるともっと良い。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：Anthropic・ClaudeのAnthropic"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでもチャットが無制限になったこと",
+      "ChatGPTの無料プランでチャットが無制限になった話",
+      "ChatGPTの無料プランのチャットが無制限になった話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "無料で無制限は気になって止まる。迷った末に有料を続けた判断は共感できるが、「画像生成・速度・モデル・・・」が並べただけで、何が決め手だったかもう一歩欲しい。",
+      "有料プランで迷っている自分には1行目が刺さる。ただ「画像生成・速度・モデル・・・」で迷った中身がぼやけていて、何が決め手だったかもう一歩具体的だと参考になる。",
+      "迷って結局Plusを続けた、という判断は共感できる。ただ社内で使う側としては、何が決め手になったかの具体例がもう少し欲しい。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "D",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5になった話",
+      "Claude MaxのデフォルトモデルがOpus 5になった話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "Opus 5はSonnet 5より違いが実感できる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "知らない製品名が続いて1行目から自分の話ではないと感じた。違いを感じなかった具体的な作業が書いてあれば、詳しくなくても読めそう。",
+      "Maxプランの話で自分には遠く、Fableが何か分からない。違いを感じなかった具体的な作業名が1つあれば読みやすい。",
+      "モデル名が並んで何の話か分からず1行目で離れた。どんな作業で違いを感じなかったかを書けば自分ごとになる。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "u2",
+    "text": "ClaudeのAnthropicの公式発表では、最近のモデルで試すと「もう一度確認して」と念押ししても正確さは変わらず費用が約23%増えたそうです。\n\n私もAIに「省略禁止」と30か所以上書いてましたが、増やすほど効きが薄れました。\n\n指示を育ててきた人ほど、足を引っぱってないか見直す価値ありです。",
+    "quote": "",
+    "hash": "85d4ca6f748d1726",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Anthropic",
+      "ClaudeのAnthropic"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIへの指示に念押しや禁止事項を書き足すほど良くなるという考え",
+      "AIに念押しの指示を足すほど正確になるという考え",
+      "Anthropic公式発表で「もう一度確認して」と念押ししても正確さは変わらず費用が増えたという報告"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "念押しや「省略禁止」を増やせばAIは正確になる",
+      "「もう一度確認して」と念押しすれば正確さが上がる",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 2.0,
+    "comments": [
+      "Bとほぼ同じ内容で、1行目の長さと分かりにくさも同じ。「30か所以上書いていた」という自分の話から始めた方が引き込まれる。",
+      "Bとほぼ同じで、2行目の実体験が一番おもしろい。1行目の出典説明が長いので、自分の失敗から入ると止まりやすい。",
+      "Bとほぼ同じで、実体験の一文が効いている。公式発表の紹介から入るので最初はニュースっぽく見えた。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者2人：Anthropic・ClaudeのAnthropic"
+    ]
+  }
+]

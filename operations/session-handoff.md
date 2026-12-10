@@ -6,7 +6,7 @@
 
 ## 次のセッションでまず行うこと
 
-0. **▶ 次：no.103「AIへのルールが2,500行に。決まりではない中身を移した先」（TOP10 #1）はWPの下書きとアイキャッチ（12/10 21:40・media 1380）まで完成＝公開待ち・公開はユーザー**（post 1378・https://aicontent-note.com/wp-admin/post.php?post=1378&action=edit ・スラッグ`ai-rules-too-long`）。アイキャッチが届いたら：リサイズ・リネーム（eyecatch_0103.png）→alt→下書きに設定（`rules/article-flow.md` 7.6の6）。プロンプトは`operations/structure-drafts/ai-rules-too-long-eyecatch-prompt.md`（`cb no103-eyecatch-prompt`・新しいチャット・デスクトップ`アイキャッチ添付/`のno103_1・no103_2を添付）。公開されたらTOP10 #1を外して繰り上げ
+0. **▶ 次：no.103「AIへのルールが2,500行に。決まりではない中身を移した先」（TOP10 #1）はWPの下書きとアイキャッチ（12/10 21:40・media 1380）まで完成＝公開待ち・公開はユーザー**（post 1378・https://aicontent-note.com/wp-admin/post.php?post=1378&action=edit ・スラッグ`ai-rules-too-long`）。公開されたらTOP10 #1を外して繰り上げ
    - ✅ 直前の作業：no.103を材料シート（`operations/structure-drafts/ai-rules-too-long-facts.md`）→構成案（3稿・`articles/no103_composition.md`）→本文（読者役2回・事実確認役3回で「必ず直す」0件）→WP下書き（2026-12-10 17時台）。題は「足すのをやめて」が最後のH2「また足した」と逆に読めるため変えた。数字の範囲＝CLAUDE.md＋rules/4本（2,553→1,756→今1,846行）・188件はアイキャッチ用を含む6本から。N-111（デザインの作業の指示書を軽くする）は先取りせず、最後のH2で予告だけ。WP：H2 5・表3・マーカー3・CTA1・関連記事3・SSP 127字・ディスカッション closed・dirty false
    - ✅ その前の作業：**no.102「Claude Codeの引き継ぎを450回更新。AIが取り違えたもの」を公開**（2026-12-10 16:18・post 1371・https://aicontent-note.com/claude-code-handoff-file/ ・本人がURL検査からリクエスト済み・index-check NG 0件）。公開前（16時台）に本人の指摘で組み直し：インフォ「セッション：1つの会話（スレッド）」・「取り違えが見つかったらやること2つ」・最後のH2を次回予告に。本人がWPで足した太字5か所はMDに移した（メモ`feedback_wp_user_bold_pattern`）。公開後のWPとMDはブロック34個すべて一致。MD published・article-md-workflow・backlog D-42・tasks（#1を外して繰り上げ・新#7に重なりの注意）・Xキューにネタ3本（リンク型の枠1/8〜1/11）
    - ✅ さらに前：no.102を材料シート→構成案（4稿）→本文（3稿）→WP下書きまで作った（12/8 21:30〜22:20）・12/9 7:34 アイキャッチ設定（media 1373）

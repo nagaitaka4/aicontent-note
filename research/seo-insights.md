@@ -1,6 +1,20 @@
 # SEOトレンド・キーワード調査
 
-最終更新: 2026-12-07
+最終更新: 2026-12-11
+
+---
+
+## [2026-12-11] 調査結果（フル版・金曜）
+
+**③の注目：December 2026 spam update が12/8〜12/9に完了した（core update はまだ未開始）。スパムの手法は使っていないので影響は小さい見込み。**
+
+- **December 2026 spam update：完了**（[incidents.json](https://status.search.google.com/incidents.json)・verbatim `The rollout was complete as of December 9, 2026.`・開始12/8）
+- **December 2026 core update：未開始**（verbatim `This update is scheduled to be released in December 2026.`・予告11/24のまま）。始まったら約2週間は順位の数字で記事を評価しない
+- **Search Central Latest updates**（[Latest updates](https://developers.google.com/search/updates)）：12/9「Updated guidance on allowing Googlebot to fetch explicit video files」（成人向け動画の扱い＝このサイトに関係なし）
+- AI Overviews／AIモードの日本での変更：Google Japan Blogで新しい発表は見当たらず
+
+### 記事側への影響
+- なし
 
 ---
 

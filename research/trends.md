@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-10
+最終更新: 2026-12-11
 
+
+---
+
+## [2026-12-11] 調査結果（デイリー・金曜）
+
+- npm：新しい版2.1.345（2026-12-10 19:01 UTC・`next`）。**配布タグ`latest`が2.1.341に上がった**（12/10まで2.1.337）＝本人の画面に2.1.341が来る。`stable`は2.1.332のまま。CHANGELOGの先頭は2.1.341（2.1.345の項目は未掲載）。使う側に関係しそうなもの：verbatim `Improved compaction speed: /compact, auto-compact and /rewind now write the summary directly, without a draft first`／`Fixed scheduled tasks sometimes running in several sessions at once, or not running in a background session that was restarted`／`Fixed images sometimes being dropped from the conversation`＝不具合修正と速さの改善で、本人の使い方は変わらない
+- [claude.com/changelog](https://claude.com/changelog)：Dec 10「Claude Duet is out of research preview」（Pro・Max・Ultra・Team）。[claude.com/blog](https://claude.com/blog) Dec 10「Work has a new rhythm with Claude Duet」verbatim `Claude Duet is now out of research preview and available in more than 150 countries`（EEA・英国・スイスは次）。メール・カレンダーをつないで先回りで動くエージェント＝本人は使っていない・記録のみ。`support.claude.com`のリリースノートは`claude.com/changelog`へ転送（302）されるようになった（@claudeaiの投稿「Claude now has a changelog」5,017いいね・Yahoo!リアルタイム検索で確認）
+- [anthropic.com/news](https://www.anthropic.com/news)：「December 10, 2026」の日付ラベルだけで中身が空（取得時点）
+- 📌 研究（X投稿の写す元に使った）：[arXiv:2612.13262](https://arxiv.org/abs/2612.13262)「Evaluating Multilingual Sycophancy in Frontier Large Language Models」（2026-12-08）。誤った前提の質問→AIが訂正→不満をぶつけて5回押し返す実験で、Claude Opus 5.5が最後まで守った割合は英語83.2%・日本語63.0%（Discontent設定・日本語が12言語で最下位）。あらかじめ書いた押し返しでは英語88.2%・日本語81.5%。verbatim `the tone of the user simulator (expressing displeasure) rather than the quality of the arguments can make frontier models fold`（口調の比較は英語・ドイツ語・テルグ語のみ）。対策 verbatim `prompting the model to ignore the user's opinions or comments about the question and to trust its own knowledge`（gemini-3.8-flashで英語・テルグ語に有意な改善）。紹介した@ai_databaseの投稿が52万表示・1,730いいね（12/9 21:02）
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**（研究は①の投稿候補`ORERU-01`の写す元として使った）
 
 ---
 

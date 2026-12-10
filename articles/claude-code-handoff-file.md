@@ -3,13 +3,13 @@ no: 102
 series:
 series_no:
 title: Claude Codeの引き継ぎを450回更新。AIが取り違えたもの
-date:
+date: 2026-12-10
 url: https://aicontent-note.com/claude-code-handoff-file/
 slug: claude-code-handoff-file
-status: draft
+status: published
 description: Claude Codeに書かせている引き継ぎファイルを、4月から450回ほど更新してきました。書いたことは、古くても推測でも次のセッションで事実として読まれます。AIが取り違えた4つと、防ぐために決めた書かせ方、引き継ぎのひな形をまとめます。
 eyecatch: eyecatch_0102.png
-eyecatch_alt:
+eyecatch_alt: 紫の地に、虫めがねで紙の書類を確かめる茶色い髪の女性と「前回の続き、どこから？」の手書きの文字、明るい地に「Claude Codeの引き継ぎを450回更新」「AIが取り違えた4つのこと」の題と「ひな形つき」の札を置いたイラスト
 category: Claude Code活用
 tags: Claude Code,AI活用,業務設計
 ---

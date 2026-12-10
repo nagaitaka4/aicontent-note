@@ -2454,3 +2454,146 @@ TOP10 7本・待機列0本のため③を実行。ただし11/27（金）の③�
 - **GSC：クリック295／表示8,630／CTR 3.4％／平均11.9位**。上位：no.14 56／1,077／6.1位・no.70 48／1,255／6.9位・no.56 33／517／5.9位・mercari 26／286／8.0位・no.71 25／740／8.0位・no.41 14／546／17.2位・SWELL 12／272・ai-like-text-checker 10／115・no.72 8／145・ai-image-remove-ai-look 7／77／10.5位・no.68 6／529／8.5位・no.76 6／441／8.1位・no.81 0／174／10.9位
 - はてなブックマーク：記事98本の合計1件（`bookmark.hatenaapis.com/count/entries`）
 - 分析と打ち手は`operations/theme-criteria-review-2026-12-08.md` 6章
+
+## 2026-12-10（第13回・2週間おき定点観測。ルーティン`biweekly-gsc-x-checkup`の自動実行）
+
+- 取得方法：実Chrome（claude-in-chrome）でGSCを直接操作（ログインは残っていた）。表は`tbody tr`の`td`をスクリプトで読み取り。直近2週間は`start_date=20261124&end_date=20261207`。⚠️ `javascript_tool`の戻り値は約1,500字で切れる＝`window`に貯めて30行前後ずつ返す
+- 期間：**直近3か月＝2026-09-08〜2026-12-07**
+- 公開記事数：99本（`articles/`の`status: published`）
+- ⚠️ **12/8に上位5本（no.70・14・71・68・76）の題・説明文・冒頭を改稿済み＝今回のデータ（12/7まで）には効果は入っていない。**判定は`rewrite-log.md`どおり2027-01-08以降
+- X投稿分析：**停止中（仮ラベル）**
+
+### 全体
+
+| 指標 | 2026-12-10 | 前回（11/26・第12回） | 前々回（11/12・第11回） |
+|---|---|---|---|
+| クリック | **297** | 287 | 261 |
+| 表示回数 | **8,800** | 7,680 | 6,740 |
+| 平均CTR | **3.4%** | 3.7% | 3.9% |
+| 平均掲載順位 | **11.9** | 12.8 | 14.0 |
+
+- **直近2週間（11/24〜12/7）単独：クリック48／表示2,010／CTR 2.4%／平均13.7位。**前回の直近2週間（11/10〜11/23）は48／1,600／3.0%／11.8位。**クリックは横ばい（戻らず）、表示は約1.26倍、CTRは3.0→2.4%に低下**
+- 直近2週間のクリックの内訳：**ai-image-remove-ai-look（no.89）8**・no.70 7・no.14 6・no.41 5・prompt-markdown（no.87）4・mercari 3・no.56 2・ai-like-text-checker 2・ほか1ずつ（no.76・no.71・no.78・readme-basics・no.72・ai-scheduled-tasks-overnight〔no.93〕・agent-skills-how-to-create・claude-subscription-change・ai-productivity-bottleneck〔no.91〕・vibe-coding-risks〔no.95〕・claude-code-limitations）
+- **11月公開の新しい記事が直近のクリックの約4割（no.89・87・93・91・95で計15）**。一方、no.71（前回の直近5→1）・mercari（9→3）・no.14（10→6）が減った
+
+### 上位ページ（3か月・クリック2以上）
+
+| ページ | クリック | 表示 | CTR | 掲載順位 | 前回（11/26）比 |
+|---|---|---|---|---|---|
+| claude-code-compatible-jobs（no.14） | 58 | 1,080 | 5.4% | 6.2 | 57→58／1,044→1,080 |
+| claude-company-data-training（no.70） | 49 | 1,280 | 3.8% | 7.0 | 42→49／1,109→1,280 |
+| chatgpt-work-claude-code-comparison（no.56） | 31 | 492 | 6.3% | 5.9 | **42→31**（前半が窓から抜けた） |
+| mercari-ai-listing（no.42） | 26 | 294 | 8.8% | 8.0 | 24→26 |
+| claude-code-permission-modes（no.71） | 25 | 749 | 3.3% | 8.0 | 24→25／635→749 |
+| directory-structure-basics（no.41） | 14 | 560 | 2.5% | **17.6** | 12→14／457→560・17.9→17.6位 |
+| swell-seo-settings | 12 | 266 | 4.5% | 12.9 | 12→12 |
+| ai-like-text-checker（固定ページ） | 10 | 118 | 8.5% | 9.3 | 8→10 |
+| chatgpt-claude-division-of-work（no.72） | 8 | 152 | 5.3% | 10.9 | 7→8 |
+| **ai-image-remove-ai-look（no.89）** | **8** | 86 | **9.3%** | 10.9 | 0→8（11/19公開） |
+| logo-plagiarism-how-far-ai-copyright-font（no.68） | 6 | 553 | 1.1% | 8.9 | 6→6／400→553・6.8→8.9位 |
+| claude-code-conversation-history（no.76） | 6 | 463 | 1.3% | 8.1 | 5→6／312→463 |
+| claude-chat-cowork-code-difference（no.73） | 5 | 174 | 2.9% | 17.3 | 5→5 |
+| readme-basics | 4 | 232 | 1.7% | 8.5 | 5→4 |
+| ai-like-writing-features-fix（no.78） | 4 | 140 | 2.9% | 32.5 | 3→4 |
+| **prompt-markdown（no.87）** | 4 | 54 | 7.4% | 6.1 | 初登場 |
+| claude-code-writing-rewrite | 3 | 110 | 2.7% | 8.4 | 3→3 |
+| claude-subscription-change-june-2026 | 2 | 72 | 2.8% | 9.1 | 1→2 |
+| claude-code-company-introduction-no-it-staff（no.74） | 2 | 63 | 3.2% | 7.1 | 2→2 |
+| claude-cowork-usage-data | 2 | 24 | 8.3% | 14.9 | 3→2 |
+| claude-code-lawyer-case-management（no.49） | 2 | 17 | 11.8% | 11.3 | 4→2 |
+
+**クリック1**：ai-overview-check-method（199表示・38.0位）／chatgpt-free-paid-difference（130・9.1位）／ai-writing-tool-comparison（111・21.3位）／ai-hallucination-where-it-happens（no.75・100・7.8位）／markdown-basics（58・8.2位）／ai-work-environment-setup（39・12.7位）／ai-scheduled-tasks-overnight（no.93・33・6.0位）／agent-skills-how-to-create（no.79・25・12.3位）／rule-file-basics（21・5.1位）／ai-information-organization（20・12.0位）／claude-code-entry-publish（19・6.9位）／blog-owakon-ai-search（no.83・18・12.5位）／ai-productivity-bottleneck（no.91・11・35.4位）／vibe-coding-risks（no.95・10・42.7位）／geo-ng-practices（4・3.8位）／claude-code-limitations（4・6.8位）
+
+**クリック0で表示が多いもの**：**chatgpt-training-opt-out（no.81）181表示・10.9位（前回40表示・16.4位）**／no.56の`#index_id0`・`#index_id3`・`#index_id7`が各178表示・4.8位（`#index_id6`85）／search-console-crawled-not-indexed（no.57）177表示・55.5位（前回403）／no.14の見出しリンク4行（173・125・115・65表示・4.8〜5.8位）／blog-outsource-pricing-guide（no.40）69表示・9.3位／service 64表示・26.7位／blog-rewrite-ai（no.94）57表示・77.9位／**ai-yesman-sycophancy（no.92）55表示・8.9位**／ai-article-review-how-to（no.85）33・40.2位／claude-code-dynamic-workflows-article-check 29・17.3位／トップページ 27・6.7位／**ai-character-count（no.96）27・7.5位**／token-design-basics 25・7.3位／internal-link-guide（no.46）24・8.2位／chatgpt-ads-ai-search-geo 23・7.9位
+
+### 直近2週間（11/24〜12/7）のページ（クリックありと表示25以上）
+
+| ページ | クリック | 表示 | CTR | 掲載順位 |
+|---|---|---|---|---|
+| no.89 ai-image-remove-ai-look | 8 | 62 | 12.9% | 11.3 |
+| no.70 claude-company-data-training | 7 | 171 | 4.1% | 6.3 |
+| no.14 claude-code-compatible-jobs | 6 | 169 | 3.6% | 6.0 |
+| no.41 directory-structure-basics | 5 | 132 | 3.8% | **14.6** |
+| no.87 prompt-markdown | 4 | 50 | 8% | 6.1 |
+| mercari-ai-listing | 3 | 68 | 4.4% | 8.2 |
+| no.56 chatgpt-work-claude-code-comparison | 2 | 49 | 4.1% | 4.2 |
+| ai-like-text-checker | 2 | 38 | 5.3% | 12.5 |
+| no.76 claude-code-conversation-history | 1 | 151 | 0.7% | 8.0 |
+| no.71 claude-code-permission-modes | 1 | 114 | 0.9% | 8.8 |
+| no.78 ai-like-writing-features-fix | 1 | 106 | 0.9% | 33.2 |
+| readme-basics | 1 | 63 | 1.6% | 8.7 |
+| no.72 chatgpt-claude-division-of-work | 1 | 43 | 2.3% | 14.4 |
+| no.93 ai-scheduled-tasks-overnight | 1 | 33 | 3% | 6.0 |
+| **no.68 logo-plagiarism-how-far-ai-copyright-font** | **0** | 153 | 0% | **14.6** |
+| **no.81 chatgpt-training-opt-out** | 0 | 141 | 0% | 9.3 |
+| no.94 blog-rewrite-ai | 0 | 57 | 0% | 77.9 |
+| no.92 ai-yesman-sycophancy | 0 | 55 | 0% | 8.9 |
+| no.96 ai-character-count | 0 | 27 | 0% | 7.5 |
+
+（ほかクリック1：agent-skills-how-to-create・claude-subscription-change・no.91・no.95・claude-code-limitations）
+
+### 主要クエリ（3か月・全305行のうち、クリックありと表示14以上）
+
+| クエリ | クリック | 表示 | 掲載順位 |
+|---|---|---|---|
+| **aiっぽい文章** | 1 | **62** | 45.6 |
+| ロゴ パクリ どこまで | 1 | 46 | 4.8 |
+| readme.md とは | 1 | 34 | 8.3 |
+| chatgpt work claude code 比較 | 1 | 13 | 3.7 |
+| 権限をバイパスとは | 1 | 5 | 9.2 |
+| chatgpt work claude cowork 比較 / aiっぽい文章 直す プロンプト / claude chatgpt 課金するなら / claude cowork | 各1 | 4 / 3 / 2 / 2 | 37.8 / 7.0 / 7.0 / 10.5 |
+| ブログ オワコン / chatgpt claude 比較 | 各1 | 1 / 1 | 7.0 / 44.0 |
+| help improve our ai models 意味 | 0 | 147 | 7.8 |
+| ディレクトリ階層 | 0 | 107 | 38.9 |
+| help improve our ai models とは | 0 | 86 | 7.8 |
+| ディレクトリ構造 | 0 | 56 | 24.2 |
+| **ロゴ 著作権 どこまで** | 0 | **51** | 24.2 |
+| ai overview チェック | 0 | 48 | 24.5 |
+| 検出 - インデックス未登録 / クロール済み – インデックス未登録 / インデックス未登録 | 0 | 46 / 46 / 44 | 55.1 / 56.2 / 67.2 |
+| ai検索 表示 確認 | 0 | 35 | 38.8 |
+| chatgpt 記事作成ツール 違い | 0 | 33 | 47.9 |
+| claude 2（リライト）claude 2 | 0 | 32 | 5.4 |
+| seo simple pack 使い方 | 0 | 32 | 29.2 |
+| **claude 職種** | 0 | 28 | **2.1** |
+| swell seo対策 | 0 | 28 | 18.7 |
+| ディレクトリ構造とは | 0 | 27 | 25.3 |
+| ai overview | 0 | 27 | 70.5 |
+| ロゴ パクリ | 0 | 25 | 6.2 |
+| claude code 仕事 | 0 | 25 | 7.8 |
+| swell seo | 0 | 20 | 13.6 |
+| ai記事 評価 | 0 | 19 | 64.2 |
+| shinjidainotobira.com | 0 | 18 | 29.0 |
+| 記事 リライト ai | 0 | 17 | 76.9 |
+| プロンプト マークダウン | 0 | 16 | 8.6 |
+| aiライティングツール 比較 | 0 | 15 | 6.4 |
+| ブログ 作成 代行 料金 / ブログ記事 代行 | 0 | 15 / 15 | 21.2 / 56.8 |
+| ai overview 表示されない | 0 | 14 | 72.7 |
+
+- no.81（chatgpt-training-opt-out）のクエリ内訳：表に出るのは`チャットgpt 協力しない`3表示・8.0位など各1〜3表示だけ。181表示の大半は伏せられたクエリ（件数の少ない語の集まり）
+
+### 判定
+
+**① 11〜20位に滞留していて表示があるページ（リライト候補）**
+
+| ページ | 表示 | 順位 | 見立て |
+|---|---|---|---|
+| **directory-structure-basics（no.41）** | **560** | **17.6** | 3か月は17.9→17.6位で止まった。直近2週間は14.6位（前回の直近23.2位）・クリック5＝持ち直し気味。`ディレクトリ階層`107表示・38.9位は変わらず下の順位。**表示3桁で候補の一番上は変わらない** |
+| swell-seo-settings | 266 | 12.9 | 横ばい |
+| claude-chat-cowork-code-difference（no.73） | 174 | 17.3 | 横ばい |
+| ai-writing-tool-comparison | 111 | 21.3 | 18.2→21.3位（20位を出た） |
+| chatgpt-training-opt-out（no.81） | 181 | 10.9 | 16.4→10.9位・表示4.5倍。直近は9.3位で10位以内に入った |
+
+→ **リライト計画（no.40→9/1検証→no.46→no.14）は変更しない。**no.41は候補として記録するだけ（決めるのはTOP10）
+
+**② 順位が良いのにクリックが少ない／0のページ**
+
+- **no.70・no.14・no.71・no.68・no.76**：12/8に題・説明文・冒頭を改稿済み。今回のデータは改稿前＝**判定しない**（2027-01-08以降）。参考：改稿前の直近2週間はno.68が153表示・14.6位・クリック0（順位が6.8→14.6位に下がっていた）、no.76が151表示・クリック1、no.71が114表示・クリック1
+- **no.81（新しく入った）**：181表示・10.9位・クリック0。直近2週間141表示・9.3位でクリック0。表示が3桁になった＝**題・description改善の候補**（ただし表に出るクエリが少なく、狙う語を決める材料が弱い）
+- no.92（55表示・8.9位）・no.96（27表示・7.5位）：表示2桁＝CTRは根拠にしない。様子見
+- `claude 職種`28表示・2.1位でクリック0（no.14の見出しリンクで出ている可能性）。no.14は12/8に改稿済みなので次回見る
+
+**③ カニバリ**：`インデックス未登録`系はno.57、`help improve our ai models`系はno.70、`ロゴ`系はno.68、`ディレクトリ`系はno.41、`aiっぽい文章`系はno.78。**カニバリなし**（クエリごとのページ内訳はno.81以外は取っていない）
+
+**④ 新しい記事**：11月公開分が効き始めた。**no.89（8クリック・CTR 9.3%）とno.87（4クリック・6.1位）**が直近のクリック上位に入った。no.93（6.0位）・no.92（8.9位）・no.96（7.5位）は順位は良いが表示が2桁。no.91（35.4位）・no.95（42.7位）・no.94（77.9位）・no.85（40.2位）は順位が低い。no.97以降（12/2〜）はまだ表に出ていない
+
+**⑤ 全体の見立て**：3か月の合計は4回続けて増え、平均順位も11.9位まで上がった。**直近2週間はクリック48で前回と同じ＝「戻る」は確認できず、表示だけ+26%・CTRは2.4%に低下。**表示の増加は新しい記事とno.81、CTRの低下は上位5本（no.68の順位低下・no.71/no.76のクリック減）が主因。上位5本は12/8の改稿の効果を2027-01-08以降に見る。次回（12/24前後）はno.81・no.41の順位と、改稿5本の初期の動き（判定はしない）を見る

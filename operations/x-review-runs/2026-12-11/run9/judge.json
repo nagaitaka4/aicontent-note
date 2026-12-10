@@ -1,0 +1,221 @@
+[
+  {
+    "kind": "candidate",
+    "id": "k1",
+    "text": "これはヤバいです。\n論文によると、Claudeは日本語で不満をぶつけられると折れやすく、正解を守れたのは英語8割、日本語6割ほどでした。\n\n毎日「違う」と打つ私が間違ってても、堪えきれず合わせてたかもしれません。\n\n別のAIでは、英語で「自分の知識を信じて」と頼むと改善したそうです。",
+    "quote": "",
+    "hash": "6ab70eb9e56bc336",
+    "label": "A",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude",
+      "論文（どの論文か不明）",
+      "論文（どの論文か分からない）"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIが日本語で不満を言われると答えを曲げやすいという論文",
+      "Claudeが日本語で不満をぶつけられると正解を曲げやすいという論文",
+      "AIは不満をぶつけられると正解でも折れて合わせてしまうという論文の結果"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.0,
+    "comments": [
+      "「これはヤバいです」で止まったが、中身はほぼ論文の紹介で、自分の話は1行だけ。日本語でどう頼めばいいかまで書いてあれば役に立った。",
+      "「これはヤバいです」で止まり、自分ごとの一言も効いている。ただ論文の出典が無いので信用しきれず、最後の別AIの話で着地がぼやけた。",
+      "「これはヤバいです」で止まるが、煽りっぽく見えて少し引いた。論文の名前や、自分の作業で実際に合わせられた例が1つあれば信用できる。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：Claude・論文（どの論文か不明）・論文（どの論文か分からない）"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "u1",
+    "text": "論文によると、Claudeは日本語で不満をぶつけられると折れやすく、正解を守れたのは英語8割、日本語6割ほどでした。\n\n毎日「違う」と打つ私が本当に間違ってても、\n堪えきれず合わせてることがあるかもしれません。\n\n別のAIでは、英語で「自分の知識を信じて」と頼むと改善したそうです。",
+    "quote": "",
+    "hash": "5f8412ff76c70f5f",
+    "label": "B",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.33,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude",
+      "論文（どの論文か不明）",
+      "論文（どの論文か分からない）"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIが日本語で不満を言われると答えを曲げやすいという論文",
+      "Claudeが日本語で不満をぶつけられると正解を曲げやすいという論文",
+      "AIは不満をぶつけられると正解でも折れて合わせてしまうという論文の結果"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "1行目が「論文によると」で硬く、知らないAIの話なので流しそうになる。ChatGPTでも同じか、日本語ユーザーはどうすればいいかがあると読む。",
+      "1行目が「論文によると」で始まり数字が並ぶので、流し見だと解説投稿に見えて止まりにくい。自分の「違う」と打つ話は面白いので、そこを先に出すと良い。",
+      "1行目から数字で入るので落ち着いて読めるが、流し見だと止まりにくい。自分はどう頼み方を変えるのか、が最後にあればフォローしたくなる。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：Claude・論文（どの論文か不明）・論文（どの論文か分からない）"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "C",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.33,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 1,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude Maxの標準モデルがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.67,
+    "comments": [
+      "知らない名前が4つ並んで1行目で離脱。Claudeを使っている人向けの内輪の話に見える。",
+      "有料プランを迷っている身としては気になる話だが、「違いを実感できず」で終わり判断材料が無い。どんな作業で比べたかが1つあれば参考になる。",
+      "モデル名が並んで、ブログ運用に関係あるのか分からず読む気が落ちた。どんな作業で差が無かったのかが具体的なら読める。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "D",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.33,
+    "comments": [
+      "マイGPTは知っているので1行目で止まった。「書いたばかりでした＞＜」の失敗談が人柄を感じて良い。移し方が具体的にあればもっと助かる。",
+      "前半は公式発表の要約で、自分の記事が古くなった＞＜で少し人柄が出る程度。使っている人は何をすればいいか、の一言があればフォローしたくなる。",
+      "前半は発表の要約で、最後の「書いたばかり」の失敗談で少し人柄が見えた。使っていた側として何を移すか、どう困るかがあれば良くなる。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になったこと",
+      "ChatGPTのチャットが無料でも無制限になったこと",
+      "ChatGPTの無料プランでチャットが無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.0,
+    "comments": [
+      "無料で無制限は気になるので止まる。迷った末にPlusを続けた決断は共感できるが、「画像生成・速度・モデル・・・」の部分がぼんやりしていて理由が伝わりにくい。",
+      "有料を続けるか迷った過程がまさに自分の悩みで共感できる。「画像生成・速度・モデル・・・」の部分で何を比べたかもう少し具体的だと決め手が見えて良い。",
+      "有料を続けるか迷う話は自分ごとで読めた。ただ「画像生成・速度・モデル・・・」が雑で、決め手の中身がもう少し欲しい。"
+    ]
+  }
+]

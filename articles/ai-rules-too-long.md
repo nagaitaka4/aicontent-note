@@ -3,10 +3,10 @@ no: 103
 series:
 series_no:
 title: AIへのルールが2,500行に。決まりではない中身を移した先
-date: 2026-12-10
+date: 2026-12-11
 url: https://aicontent-note.com/ai-rules-too-long/
 slug: ai-rules-too-long
-status: draft
+status: published
 description: 2,500行を超えたAIへのルールを別のAIに読ませると、決まりではない経緯や日々の記録、重複が多く混ざっていました。外に出して重複を消すと、中身を変えずにX投稿用の決まりは3分の2ほどに。何が膨らんでいたか、どこへ移したか、仕分けを頼む型をまとめます。
 eyecatch: eyecatch_0103.png
 eyecatch_alt: ベージュとからし色に分けた地に、「仕分けの型つき」の札と「AIへのルールが2,500行に」の題、「決まりではない中身を移した先」の枠を置き、右に積み上がった紙の束からファイル・トレー・箱へ紙が仕分けられていく棚を描いたイラスト

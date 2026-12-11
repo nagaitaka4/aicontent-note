@@ -1,0 +1,214 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "A",
+    "avg": {
+      "stop": 2.67,
+      "fun": 2.67,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わった",
+      "Claude MaxのデフォルトモデルがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.33,
+    "comments": [
+      "固有名詞が並んでいて分からない。",
+      "Fableが何か分からず、そこで置いていかれた。どんな使い方で違いが出なかったのか、具体的に一例あれば参考になる。",
+      "モデル名が並んでいて違いが分からない。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "H",
+    "text": "私もブログの題を「〇〇はなぜ？〜する方法」の形に寄せてましたが、AIに聞けば答えが出る題でした。\nそういう記事は、ほぼ押されてません。\n\nこのままだと早晩、記事は開かれずAIに聞かれるだけになりそうです。\nそうなる前に、AIに聞いても出ない中身に切り替えないと、ほんとマズいです。",
+    "quote": "",
+    "hash": "8b94c91047d8d126",
+    "label": "B",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "押されてません（何が押されるのか：検索結果のクリック？）"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 2,
+    "premise_topics": [
+      "AIに聞けば答えが出る記事は読まれなくなる、という話",
+      "誰かの「AIに聞けば済むので記事が開かれなくなる」という話",
+      "記事は開かれずAIに聞かれるだけになる、という話"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.67,
+    "comments": [
+      "「私も」で始まるので、何を受けて書いているのか分からず少し引っかかりました。ブログを書いていない人には自分ごとになりにくいので、何に切り替えたのか具体例が1つあると読みたくなります。",
+      "「私も」で始まるので、何に同意しているのか分からず最初で引っかかった。「AIに聞いても出ない中身」が具体的に何なのか、一例あれば刺さる。",
+      "自分の会社のブログにも刺さる話で止まった。「AIに聞いても出ない中身」が具体的に何かの例が1つあれば、フォローまで行く。"
+    ],
+    "pass": false,
+    "why": [
+      "受けている話が投稿の中に無い2人：AIに聞けば答えが出る記事は読まれなくなる、という話／誰かの「AIに聞けば済むので記事が開かれなくなる」という話／記事は開かれずAIに聞かれるだけになる、という話"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 2.67,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPT終了の発表",
+      "8/21に書いた過去の記事・投稿"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "中身はほぼ発表のまとめ。",
+      "前半はニュースの要約で、自分にどう関係するかは分からなかった。8/21に書いた話は人柄が見えてよかったが、何に書いたのか説明が欲しい。",
+      "公式発表の要約。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "Aq",
+    "text": "書く側としても、ほんとマズいです。\n\nAIを使う人は記事を開く前にAIに聞くので、\nAIで答えが出る記事は読まれにくいと思ってます。\n\n私のブログでも、押されるのは製品の新しい設定の記事で、\n用語や手順の記事はほぼ押されてません。\n\nなので、AIに聞いても出ない中身を書くことにしました。",
+    "quote": "Facebookの投稿からねとらぼの記事を見ようとしたんだけど、web広告はもはや人間の閲覧体験を破綻させてしまった。こんなザマだと早晩、「この記事の内容を再構成して見せて」ってAIに頼むようになるでしょ。そうなる前に早く紙時代の「コンテンツとして価値のある広告」に回帰しないとほんとマズいよ",
+    "hash": "f9812bda415a67cf",
+    "label": "D",
+    "avg": {
+      "stop": 2.67,
+      "fun": 3.0,
+      "follow": 3.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ウェブ広告がひどくて、記事は開かれずAIに要約させるようになる、という引用先の意見",
+      "ウェブ広告のせいで記事が読みにくく、いずれAIに再構成させるようになるという引用元の意見",
+      "Web広告が閲覧体験を壊し、いずれ記事はAIに再構成させて読むようになるという引用投稿の意見"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 2.0,
+    "comments": [
+      "1行目の「書く側としても、ほんとマズいです」は、引用を読まないと意味が分からず止まりにくいです。押される記事と押されない記事の違いは実体験でおもしろい。",
+      "引用元は広告の話で、こちらは検索・記事の話なので少しずれて見えた。押される記事と押されない記事の実際の差が見えて、そこは参考になる。",
+      "1行目の「書く側としても」は引用を読まないと意味が分からず、そこで一瞬止まる。自分のブログの実例があるのは良い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になった",
+      "ChatGPTの無料プランが無制限になったこと",
+      "ChatGPTの無料プランのチャットが無制限になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.0,
+    "comments": [
+      "決め手がぼんやり。",
+      "有料プランを迷っている自分にはまさに知りたい話。迷ったときの決め手は分かったが、Plusで実際に何が良かったのか一言あるとさらにいい。",
+      "羅列で薄い。"
+    ]
+  }
+]

@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-11
+最終更新: 2026-12-12
 
+
+---
+
+## [2026-12-12] 調査結果（デイリー・土曜）
+
+- npm：新しい版2.1.346（2026-12-11 18:45 UTC・`next`だけ）。配布タグは`latest`＝2.1.341・`stable`＝2.1.332のまま＝本人の画面に来ていない。CHANGELOGの先頭は2.1.346（不具合修正が中心。verbatim `Fixed Claude sometimes undoing your edits to a file it wrote, after you mention only some lines of that file`／`Fixed long conversations failing with "Prompt is too long" after a large `CLAUDE.md` changes`）
+- [claude.com/changelog](https://claude.com/changelog)：Dec 11に2件（verbatim `Dispatch in Claude Cowork is now retired`＝本人はCowork未使用／ステータスページの稼働率を成功したリクエストの割合で出すように変更）。Dec 10に成果物の招待を既存アカウントで受けられる・Enterpriseのプロジェクトタグ
+- [claude.com/blog](https://claude.com/blog)：Dec 11「Giving defenders the advantage in the AI transition」（Enterprise・セキュリティ）＝記録のみ
+- [anthropic.com/news](https://www.anthropic.com/news)：Dec 10「Updating the alignment and AI R&D risk assessments from our August Risk Report」。Xでは海外アカウントが「Claudeが研究者のメモリファイルの変更を元に戻した」等の話を拡散（1万いいね超・英語）＝安全性の報告で、使う側の何かが変わる話ではない・記録のみ
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

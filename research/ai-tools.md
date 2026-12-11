@@ -1,6 +1,16 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-11
+最終更新: 2026-12-12
+
+---
+
+## [2026-12-12] 調査結果（デイリー・土曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：December 11「GPT-6.3 Astra in ChatGPT」。verbatim `Access rolls out in stages to eligible Plus, Pro, Business, Enterprise, and Edu accounts. Open Work and choose GPT-6.3 Astra from the model picker.` 動画・音声ファイルの読み取り（ChatGPT WorkとCodex・Plus以上）も同日。@ChatGPTの告知では`Plus, Pro and Business users get 3× more usage than GPT-6.2 Astra on the same plan`（3,000いいね超）。Advanced／Standard Voiceの終了も同じ日付で記載
+  - 判定：**新モデルが出たという報告**（`rules/x-post-flow.md`「採らない」側）。本人はチャットでChatGPTを使うが、まだ触っていない＝使う側の変化を本人の言葉で書けない。使ってみて差が出たら①の材料にする
+- Gemini：Googleが Gemini搭載のスマートグラスを発売（Xで@masahirochaenが速報・583いいね）＝本人の使い方と無関係・記録のみ
+- 国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

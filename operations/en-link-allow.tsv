@@ -26,4 +26,4 @@ https://ai.google.dev/gemini-api/docs/prompting-strategies?hl=ja	no.87	?hl=jaで
 https://arxiv.org/abs/2411.10541	no.87	論文は英語のみ。H2②の段落で、同じ中身を4つの書き方で比べた結果（GPT-4は影響が小さい傾向・タスクによって大きな差・一番良い形は決まらない）を日本語で説明
 https://arxiv.org/abs/2604.04721	no.88	論文の本文で日本語版が無い（日本語の報道はギズモード・ジャパンで、使い方別の数字は載っていない）。H2①の「答えをそのまま聞いた人だけ」の表で、使い方ごとの割合と正答率の変化を日本語で説明
 https://www.anthropic.com/news/claude-text-watermark	no.104	/ja/も英語のページ（12/11 事実確認役が確認）。直前の文で、少し直したくらいでは残り・全部の単語を書き換えると消えるという中身を日本語で説明
-https://platform.claude.com/docs/en/release-notes/overview	no.104	日本語版なし（/ja/はリリースノートに無い・12/11 事実確認役）。直前の表で、前の世代（Opus 4.6・Sonnet 4.6・Haiku 4.5）が11月に加わったと日本語で説明
+https://deepmind.google/models/synthid/	no.104	日本語版なし（/ja/は404・ai.google.devの?hl=jaは英語ページへ転送・12/11 事実確認役）。Geminiの段落で、Geminiアプリとウェブ版の文章に透かしが入ることを日本語で説明

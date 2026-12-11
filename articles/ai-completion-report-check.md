@@ -9,7 +9,7 @@ slug: ai-completion-report-check
 status: draft
 description: AIの「直しました」は、報告の言葉ごとに決めた証拠をAIに出させ、AI自身に確かめさせています。直したはずの下書きが前のままだった、「無い」と言った物が同じ画面にあったなど、私の手元で事実と違った6つの報告と、出させる証拠、AIへの指示に貼れる型をまとめます。
 eyecatch: eyecatch_0105.png
-eyecatch_alt:
+eyecatch_alt: 方眼の地に「AIの「直しました」が直っていなかった」の題と「完了報告の確かめ方」のラベルを置き、チェックの吹き出しで報告する男性と、2枚の紙を見比べて「本当に？」と考える女性を描いたイラスト
 category: AIとコンテンツの実務
 tags: AI活用,Claude Code,品質チェック
 ---

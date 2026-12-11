@@ -44,20 +44,20 @@ AIで書いたとバレるきっかけは、次の3つです。
 
 | 会社 | 文章の透かしが入る範囲 | 文章の透かしを調べられる人 | 誰でも使える確認 |
 |---|---|---|---|
-| **Claude** | 今の主なモデル（地域の制限なし） | EUの決まりで認められた組織（規制当局・報道・研究者・教育機関など）／法律の義務で、自社がClaudeで作った文章を確かめる一部の企業 | **Claudeが作った画像などのファイルだけ**（文章は不可） |
-| **ChatGPT** | EU域内のChatGPTとCodexの文章 | 承認された研究者と専門機関 | 画像と音声だけ（組織向け） |
+| **Claude** | 今の主なモデル（地域の制限なし） | 条件を満たした組織（規制当局・報道・研究者・教育機関など）／法律を守るために、自社のClaudeの出力を確かめる必要がある一部の企業 | **Claudeが作った画像ファイル（PNG・JPEGなど）だけ**（文章は不可） |
+| **ChatGPT** | EU域内のChatGPTとCodex（コードを書くAI）の文章 | 承認された研究者と専門機関 | なし（画像と音声の確認は組織向け） |
 | **Gemini** | Geminiアプリの文章 | 公開の案内なし | **画像・動画・音声だけ** |
 
 Claudeの検出は、今は限られた組織向けの試験提供です。
 申込フォームがあり、使える組織は少しずつ広げる予定です。
 出典はAnthropicの「[Claudeが生成したAIコンテンツにマークを付ける方法](https://support.claude.com/ja/articles/16266773-claude%E3%81%8C%E7%94%9F%E6%88%90%E3%81%97%E3%81%9Fai%E3%82%B3%E3%83%B3%E3%83%86%E3%83%B3%E3%83%84%E3%81%AB%E3%83%9E%E3%83%BC%E3%82%AF%E3%82%92%E4%BB%98%E3%81%91%E3%82%8B%E6%96%B9%E6%B3%95)」です。
 
-ChatGPTの透かしは、EU域内のChatGPTに入ります。
+ChatGPTの透かしは、12月2日からEU域内のChatGPTに入っています。
 日本で使うChatGPTは、この導入の対象に入っていません。
 検出の道具は、見逃しや誤判定のおそれがあるとして、今は一般に出していません。
 出典はOpenAIの「[EU のテキスト来歴規則への取り組み](https://openai.com/ja-JP/index/eu-text-provenance/)」です。
 
-Geminiアプリとウェブ版の文章には、Googleの透かしが入ります（[Google DeepMindの説明](https://deepmind.google/models/synthid/)）。
+Geminiアプリ（ウェブ版を含む）の文章には、Googleの透かしが入ります（[Google DeepMindの説明](https://deepmind.google/models/synthid/)）。
 Geminiアプリで確かめられるのは、画像・動画・音声がGoogleのAIで作られたかどうかです。
 出典はGoogleの「[AI 生成の画像、動画、音声を検証する](https://support.google.com/gemini/answer/16722517?hl=ja)」で、文章の確認は入っていません。
 
@@ -81,7 +81,7 @@ Geminiアプリで確かめられるのは、画像・動画・音声がGoogle�
 
 [Anthropicの公式ブログ](https://www.anthropic.com/news/claude-text-watermark)によると、==少し直したくらいでは、透かしはおそらく消えきりません==。
 全部の単語を書き換えれば消えます。
-残り方は、Claudeが選んだ単語がどれだけ残るかで決まります。
+残り方は、Claudeが選んだ単語がどれだけ残るかで変わります。
 
 | 使い方 | 透かしはどうなるか |
 |---|---|
@@ -112,7 +112,7 @@ Geminiアプリで確かめられるのは、画像・動画・音声がGoogle�
 1. **出す先にAIの使い方の決まりがあるか**：学校の課題・応募・取引先・寄稿先に決まりがあれば、それに従う
 2. **ブログなら検索順位への影響**：「[AI記事はSEOで不利？ペナルティの条件とAIで書いた74本の数字](https://aicontent-note.com/blog-half-year-ai-article-results/)」にまとめた
 
-私の最近の記事は、Claude Code（Opus 5.5）の下書きに私がダメ出しをしています。
+最近の記事は、Claude Code（Opus 5.5）が書いた下書きに私がダメ出しをして作っています。
 直しもClaude Codeに書き直してもらうので、透かしは残っていると思います。
 記事をAIで書いていると明かしているので、消そうとはしていません。
 

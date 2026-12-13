@@ -1,6 +1,19 @@
 # SEOトレンド・キーワード調査
 
-最終更新: 2026-12-11
+最終更新: 2026-12-14
+
+---
+
+## [2026-12-14] 調査結果（フル版・月曜）
+
+**③の注目：December 2026 core update は12/14時点でも未開始。Search Centralの12/10以降の新規もなし。**
+
+- **December 2026 core update：未開始**（[incidents.json](https://status.search.google.com/incidents.json)・verbatim `This update is scheduled to be released in December 2026.`・11/24の予告のまま。12/10以降に作られた項目なし）
+- **Search Central Latest updates**（[Latest updates](https://developers.google.com/search/updates)）：12/10〜14の項目なし（12/11付「Updated UGC Fresh Data Program eligibility criteria for forum and Q&A platforms」＝掲示板・Q&Aサイト向け・このサイトに関係なし）
+- Search Central Blog・Google Japan Blog：12/11以降のAI Overviews／AIモードの発表は見当たらず（ページに日付が出ないため検索でも確認）
+
+### 記事側への影響
+- なし
 
 ---
 

@@ -1,7 +1,17 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-12
+最終更新: 2026-12-14
 
+
+---
+
+## [2026-12-14] 調査結果（デイリー・月曜）
+
+- npm：**配布タグ`latest`が2.1.346に上がった**（12/12まで2.1.341）＝本人の画面に2.1.346が来る。`stable`は2.1.332のまま。新しい版は無し（最新2.1.346・2026-12-11 18:45 UTC）。CHANGELOGの先頭も2.1.346（12/12に記録済み・不具合修正が中心。追加はmacOSのサンドボックス設定`sandbox.allowNewRepositories`等の開発者向け）
+- [claude.com/changelog](https://claude.com/changelog)・[claude.com/blog](https://claude.com/blog)：Dec 11より後の新規なし
+- [anthropic.com/news](https://www.anthropic.com/news)：12/13付「Joint statement from Anthropic and OpenAI on recent advances in cryptography」（[URL](https://www.anthropic.com/news/joint-statement-cryptography)・暗号の研究についての共同声明）＝使う側の何かが変わる話ではない・記録のみ
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**
 
 ---
 

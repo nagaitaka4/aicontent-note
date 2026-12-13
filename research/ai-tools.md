@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-12
+最終更新: 2026-12-14
+
+---
+
+## [2026-12-14] 調査結果（デイリー・月曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：Dec 11「GPT-6.3 Astra in ChatGPT」より後の新規なし。Xでは週末にAstra 6.3の作例・感想が多数（いいね数百〜千台）＝本人は未使用・記録のみ
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：最新は2026.11.17「Gemini Task」のまま
+- 国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

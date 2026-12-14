@@ -1,12 +1,14 @@
 # セッション引き継ぎ
 
-最終更新：2026-12-11 22:15
+最終更新：2026-12-14 12:15
 
 ---
 
 ## 次のセッションでまず行うこと
 
-0. **▶ 次は：1位の決め直し**（`rules/task-management.md`の手順・はてなブックマークで伸びた記事から候補を作り、TOP10と比べてCCが決める）。繰り上げ後の#1「ChatGPTに渡している執筆の指示書を公開。Claudeと出来を比べた」は題にChatGPT・Claudeの名前が入る＝決まり（名前が無い題を優先）では、TOP10で名前が無い最初の題は#2「AIの長い返事を読まなくなった。最後の数行に置かせている」。TOP10は6本・待機列は空＝補充も要る（10本を切っている）。
+0. **▶ 次は：no.106の公開待ち（本人が下書きを確認して公開ボタン）＋アイキャッチ画像待ち**。画像が`~/Downloads`か`images/`に届いたら、1200×630に整えて`images/eyecatch_0106.png`で保存し、下書き post 1389 のアイキャッチに設定する（alt は MD の`eyecatch_alt`）。公開の報告が来たら`rules/article-flow.md` 8章。その次は1位の決め直し（TOP10は10本・#2は題にChatGPT・Claudeが入る）
+   - ✅ 2026-12-14 12時台：**no.106「AIの回答が長くて途中を読まない。大事なことは最後に置かせている」をWPの下書きまで作った**（post 1389・スラッグ`ai-answer-too-long`・https://aicontent-note.com/?p=1389 ）。1位の決め直し＝はてブ12/05以降のAI関連104件からQiita yuyanz「Copilotで認知負荷を減らす方法」（375）を写す元に、旧#2を1位へ（`operations/theme-candidates-2026-12-14-copy-growing.md`）。TOP10が6本だったので4本補充（束08・束01・改稿no.85・改稿no.93）＝10本、no.41改稿は待機列。材料シート`operations/structure-drafts/ai-answer-too-long-facts.md`→構成案2稿（`articles/no106_composition.md`）→本文3稿（読者役2回・事実確認役2回で「必ず直す」0件）。大きく直したのは、「結論を最初の1〜2文で」を本人の決まりのように書いていた所（誰が書いたか記録が無い・本人は11/23に「よくわからない」）、ChatGPTでもやっているように読める所（置かせているのはClaude Codeだけ・ChatGPTは「書ける場所」として載せるだけ）、表の「3行」はAIの最初の案だった所、詳しいままなのは作業の報告だけな所。12/3の本人の言葉はno.99で使用済み＝2文とリンクだけ。題は機械チェック（題に「まとめ」不可）で「最後にまとめさせている」→「大事なことは最後に置かせている」。WP：H2 3・H3 2・表3・マーカー2＝MDの`==`2・ポイント1・CTA1・関連記事3・SSP 133字・本文はハッシュでMDと一致（a34b70bfc970）・コメント/ピンバック closed・dirty false・プレビューに記法の残りなし。アイキャッチのプロンプトは`operations/structure-drafts/ai-answer-too-long-eyecatch-prompt.md`（人物なし・参考画像は`~/Desktop/アイキャッチ添付/no106_1_文字と組み方と絵_SNSレポートの作り方.jpg`・新しいチャット・`cb no106-eyecatch-prompt`）
+   - ✅ 同日11時台の前の作業：1位の決め直し（下の旧▶）
    - ✅ 2026-12-14 11時台：**no.105「AIの「直しました」が直っていなかった。完了報告の確かめ方」を公開**（11:37・post 1384・https://aicontent-note.com/ai-completion-report-check/ ・本人がURL検査からリクエスト済み・index-check NG 0件）。WPで本人が直した2か所（「題で聞かれていることに答えているか」を太字／「押します」→「押しています」）をMDに反映し、本文はハッシュでWPと一致。MD published・article-md-workflow・tasks（#1を外して繰り上げ）・Xキューにネタ3本（リンク型の枠1/14〜1/17）。backlogに該当の行は無い
    - ✅ 2026-12-11 22時台：**no.105「AIの「直しました」が直っていなかった。完了報告の確かめ方」をWPの下書きまで作った**（post 1384・スラッグ`ai-completion-report-check`）。材料シート`operations/structure-drafts/ai-completion-report-check-facts.md`（最初の1問の判定2点とも通す）→構成案（3稿・`articles/no105_composition.md`）→本文（読者役3回・事実確認役4回で「必ず直す」0件）。大きく直したのは、確かめる人の取り違え（本人は入稿まで中身をほとんど読んでいない＝N-074。確かめて証拠を出すのはAI）と、使用済みの材料（9/22の巻き戻り・文字化け＝no.77、追記＝no.99）を外したこと。WP：H2 3・表1・マーカー2＝MDの`==`2・CTA1・関連記事3・SSP 130字・本文はハッシュでMDと一致・コメント/ピンバック closed・dirty false。アイキャッチのプロンプトは`operations/structure-drafts/ai-completion-report-check-eyecatch-prompt.md`（参考画像は`~/Desktop/アイキャッチ添付/no105_1_文字と組み方と絵_かんたんガイド.jpg`・新しいチャット・`cb no105-eyecatch-prompt`）
    - ✅ その前：TOP10 #1を材料シートから（本人の記録・`rules/article-flow.md` 2章の順）

@@ -1,0 +1,209 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "A",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.67,
+    "comments": [
+      "Claudeの製品名やプランが分からず、1行目から自分に関係ない話に見えた。違いを感じなかった具体的な作業例が1つあれば読めた。",
+      "Fableが何か分からず「おっ！」の中身が伝わらない。どんな作業で違いがなかったのか具体例が1つあれば読み応えが出る。",
+      "モデル名が並んで、使っていない私には何の差の話か分かりませんでした。どんな作業で比べたのかが1つあれば読めます。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "p12",
+    "text": "AIの記事って、間違ってないのに何が言いたいのかわからない文が多いんです。\nその原因を1個ずつ指摘して、AIにルールにさせてきました。\n\n・「取れる手が変わる」みたいに、動きを名詞にまとめない\n・「明確なライン」みたいに、何の線かを抜かない\n\n違和感の正体が、やっと見えてきました。",
+    "quote": "",
+    "hash": "2448e1da94c7eb09",
+    "label": "B",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIの記事は間違っていないのに何が言いたいのか分からない",
+      "AIの記事は間違ってないのに何が言いたいかわからない",
+      "AIの記事は間違っていないのに何が言いたいか分からない"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.0,
+    "comments": [
+      "1行目は共感できるが、例の「動きを名詞にまとめない」が少し抽象的で、言い換え前後の例があればもっと腑に落ちた。",
+      "1行目は共感できて止まる。例が2つだけで、直したら記事がどう変わったかのビフォーアフターがあればもっと欲しくなる。",
+      "AI記事の違和感はうちでも感じていたので刺さりました。最後の「正体」が具体的に何だったのか一言あるとさらに良いです。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "C",
+    "avg": {
+      "stop": 3.0,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのチャットが無料でも無制限になった",
+      "ChatGPTの無料プランが無制限になった",
+      "ChatGPTの無料チャットが無制限になった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "「無制限になりました」は気になったが、結局Plusを続けたのか分かりにくく、迷った理由の列挙が「・・・」で流されて物足りない。",
+      "有料プランで迷っている自分には刺さる話題。ただ『画像生成・速度・モデル・・・』が並べただけで、何が決め手だったかが少しぼやける。",
+      "Plusを続けた判断は分かりますが、画像生成・速度・モデルの並びが投げっぱなしで、何が決め手だったかがぼやけています。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "p8",
+    "text": "AIに書かせた記事って、正しいのに目が滑るんですよね。\n私はその原因を1個ずつ指摘して、AIにルールにさせてきました。\n\n・「取れる手が変わる」みたいに、動きを名詞にまとめない\n・「明確なライン」みたいに、何の線かを抜かない\n\n言葉にできなかった違和感の正体が、やっと見えてきました。",
+    "quote": "",
+    "hash": "89c837fc0f59f3c8",
+    "label": "D",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.67,
+      "follow": 3.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに書かせた記事は正しいのに目が滑る",
+      "AIに書かせた記事は正しいのに目が滑る",
+      "AIに書かせた記事は正しいのに読みにくい"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.0,
+    "comments": [
+      "「目が滑る」は自分も感じるので止まった。ルールの例に実際の直す前と直した後の文が1つあれば、もっとフォローしたくなる。",
+      "『目が滑る』が自分の感覚そのままで止まる。ルールを入れた後の記事がどう読めるようになったか一言あれば完璧。",
+      "「目が滑る」は社内でAI記事を読んだときの感覚そのままで、1行目で止まりました。ルール2つも具体的で真似できそう。正体が何かを最後に言い切ってくれれば満点です。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 2,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了する発表と、本人が以前「無料でも使える」と書いたこと",
+      "8/21に『無料でもマイGPTは使える』と書いた過去の投稿",
+      "ChatGPTのマイGPTが終了する発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "前半は発表の要約で流し読みになった。「8/21に書いたばかり」は過去の投稿を知らないと笑えず、自分ならどう移すかの判断があれば良かった。",
+      "前半は公式発表の要約で、本人の話は最後の2行だけ。『8/21に書いた』を知らない人には恥ずかしさが伝わりにくく、移行してどうするかの判断があると良い。",
+      "前半は発表の要約で、マイGPTを使っていない私には関係が薄く感じました。「8/21に書いたばかり」の自虐は人柄が見えて良いですが、前の投稿を知らないと半分しか伝わりません。"
+    ]
+  }
+]

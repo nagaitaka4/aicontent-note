@@ -6,7 +6,7 @@ title: AIの回答が長くて途中を読まない。最後だけ読めば分�
 date: 2026-12-14
 url: https://aicontent-note.com/ai-answer-too-long/
 slug: ai-answer-too-long
-status: draft
+status: published
 description: AIの回答が長くて、私は途中をほとんど読みません。そこでClaude Codeには、回答の最後に、結論や私がやることをまとめてもらっています。よく勧められる「結論から」は、頭を読まない私には合いませんでした。最後に書いてもらう5つと、AIへの指示にそのまま貼れる型を載せます。
 eyecatch: eyecatch_0106.png
 eyecatch_alt: 方眼の地に「AIの回答が長くて途中を読まない」の題と下向きの矢印を置き、長い紙を持って困るロボットと、紙のいちばん下だけ黄色で目立たせた様子を描いたイラスト

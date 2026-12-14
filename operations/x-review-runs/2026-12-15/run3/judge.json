@@ -1,0 +1,216 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "A",
+    "avg": {
+      "stop": 3.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になったという発表",
+      "ChatGPTの無料プランが無制限になったという発表",
+      "ChatGPTの無料プランが無制限になったという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "結論が普通。",
+      "結論がぼやけた。",
+      "前半が発表の要約で薄い。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "k2",
+    "text": "AIには、指示するより聞くほうがいいと思ってます。\n\n私は先週、ブログに迷って「記事内容がよくないんでしょうか」「1日2〜3つ上げるとか」と、質問のまま並べました。\n\n返事は、本数では直らない、原因は題材のほうでした。\n\n案も質問で混ぜると、乗っからずに選んでくれるんだと思いました。",
+    "quote": "",
+    "hash": "98aed655cb218755",
+    "label": "B",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 2,
+    "premise_topics": [
+      "AIには細かく指示するのがよいという一般的な使い方",
+      "AIには細かく指示を出すべきだという通説",
+      "AIには指示を出すものという一般的な使い方"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "AIには指示したほうがいい",
+      "AIには指示したほうがいい",
+      "AIには指示するのがよい"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.0,
+    "comments": [
+      "「質問のまま並べました」「案も質問で混ぜると」の言い回しが分かりにくく、最後の一文で何を言いたいのかがぼやけた。",
+      "「質問のまま並べました」「案も質問で混ぜる」の意味が一読で取れず、最後の気づきがピンとこなかった。実際に打った文をそのまま見せるほうが伝わる。",
+      "「質問のまま並べた」と最後の「乗っからずに選んでくれる」のつながりが少し分かりにくく、2文目で止まりかけました。ブログに何を迷っていたのか（アクセスが伸びない等）が一言あると自分ごとになります。"
+    ],
+    "pass": false,
+    "why": [
+      "受けている話が投稿の中に無い2人：AIには細かく指示するのがよいという一般的な使い方／AIには細かく指示を出すべきだという通説／AIには指示を出すものという一般的な使い方"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.33,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT",
+      "＞＜"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "マイGPTの終了発表と本人が以前書いたこと",
+      "ChatGPTのマイGPTが終了するという発表",
+      "8/21に書いた過去の投稿"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.33,
+    "comments": [
+      "中盤の専門用語で置いていかれた。",
+      "人柄が見えて面白い。",
+      "ほぼ公式発表の要約。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "D",
+    "avg": {
+      "stop": 1.67,
+      "fun": 2.33,
+      "follow": 1.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5",
+      "デフォルト"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5に",
+      "Claudeの上位プランで既定のモデルが変わったこと",
+      "Opus 5は高性能で差が出るという評判"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 1,
+    "denied_views": [
+      "",
+      "",
+      "Opus 5で違いを実感できる"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "知らない名前ばかり。",
+      "固有名詞が多すぎ。",
+      "モデル名が並んでいて分からない。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "k1",
+    "text": "AIには、指示するより聞くほうがいいと思ってます。\n\n先週、ブログの方向性に迷って「何が原因だと思いますか？」と聞き、「1日2〜3つ上げるとか」と私の案も足しました。\n\n返事は、本数では直らない、原因は題材のほうでした。\n\n案はあとから足しても、ちゃんと比べてくれるんだと思いました。",
+    "quote": "",
+    "hash": "58f1d4ed842218c3",
+    "label": "E",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 2,
+    "premise_topics": [
+      "AIには細かく指示するのがよいという一般的な使い方",
+      "AIには細かく指示を出すべきだという通説",
+      "AIには指示を出すものという一般的な使い方"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "AIには指示したほうがいい",
+      "AIには指示したほうがいい",
+      "AIには指示するのがよい"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 1.33,
+    "comments": [
+      "Bより流れが分かりやすく、仕事でも試せそう。",
+      "Bより流れが自然で、真似しやすい。",
+      "流れが自然で、「本数では直らない、原因は題材」はブログを回す立場として刺さりました。"
+    ],
+    "pass": false,
+    "why": [
+      "受けている話が投稿の中に無い2人：AIには細かく指示するのがよいという一般的な使い方／AIには細かく指示を出すべきだという通説／AIには指示を出すものという一般的な使い方"
+    ]
+  }
+]

@@ -1,0 +1,253 @@
+[
+  {
+    "kind": "candidate",
+    "id": "c3",
+    "text": "AIには、方法を先に書くと引っ張られるので、聞くようにしてます。\n\n私も先週「どういう方向性で運用していくべき？」と聞いて、「1日2〜3つ上げるとか」はついでに足しただけでした。\n\nAIは本数では直らない、題材を変えるのが先と返してきました。\n\n案は後から足すくらいがちょうどいいです。",
+    "quote": "",
+    "hash": "9c3325a72f980335",
+    "label": "A",
+    "avg": {
+      "stop": 2.67,
+      "fun": 2.67,
+      "follow": 2.67
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "「1日2〜3つ上げるとか」が何の話か（記事の本数？投稿？）分かりにくい"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIへの頼み方（方法を先に書くと答えが引っ張られる）",
+      "AIには方法を先に書くと引っ張られる",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "1行目の「方法を先に書くと引っ張られる」がすぐには入ってこない。2行目の「ついでに足しただけ」も何の運用の話か分からず、読む気が落ちた。ブログの話だと最初に言えば伝わる。",
+      "2文目の「ついでに足しただけでした」で流れが追いにくくなった。何の運用か（ブログ）を最初に書けば、すっと入る。",
+      "「方法を先に書くと引っ張られる」が結論なのに、例では案を一緒に付けていて、引っ張られなかった話に読める。1行目と例が食い違っているので、少し引っかかりました。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "B",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "Claude MaxのデフォルトモデルがOpus 5に変わった",
+      "Claude MaxのデフォルトがOpus 5に変わった",
+      "Opus 5は前のモデルより性能が上がったと言われていること"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      "Opus 5ははっきり違いを感じられるほど良くなった"
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.67,
+    "comments": [
+      "固有名詞が4つ続き、Claudeを知らない私には置いていかれる感じ。違いを実感できなかった具体的な作業が1つあれば読める。",
+      "Fableが何か分からず置いていかれた。",
+      "モデル名が4つ並んで、Web担当の自分には関係ない話に見えた。どんな作業で差が出なかったのかが一つでもあれば読めました。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になった",
+      "ChatGPTが無料でも無制限になった",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.67,
+    "comments": [
+      "「無料でも無制限」は自分にも関係があるので止まる。",
+      "有料を続けるか迷っている自分には刺さる話題。",
+      "有料プランを続けるか迷った話は身近だけど、「画像生成・速度・モデル・・・」で迷った中身がぼやけた。結局何にお金を払う価値があったのかを一言書いてほしい。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c1",
+    "text": "AIには、指示するより聞くほうがいいと思ってます。\n\n先週、ブログの方向性に迷って「何が原因だと思いますか？」と聞き、「1日2〜3つ上げるとか」と私の案も足しました。\n\n返事は、本数では直らない、題材を変えるのが先でした。\n\n案は聞いたあとに足すと、ちゃんと比べてくれます。",
+    "quote": "",
+    "hash": "211b939e55c0696f",
+    "label": "D",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIには指示を出すものだという一般的な使い方",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "AIには細かく指示したほうがいい",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 2,
+    "avg_rank": 2.33,
+    "comments": [
+      "流れが一番すっきりしていて、自分でも試せそう。最後の「ちゃんと比べてくれます」は少し弱い。比べた結果の何が良かったのかが一言あると残る。",
+      "ブログの方向性に迷った実話で分かりやすく、最後の「聞いたあとに足すと比べてくれる」が使えるコツになっている。1行目がよくある言い方なので、もう少し引っかかりが欲しい。",
+      "ブログの本数か題材かは、自分も迷っているところなので刺さった。最後の「ちゃんと比べてくれます」は少し弱く、比べた結果どうしたのかまで書けば次も読みたくなる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 4.0,
+      "fun": 3.33,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた（前の投稿を知らない）",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "ChatGPTのマイGPT機能が終了するという発表",
+      "8/21に「無料でもマイGPTは使える」と書いた前の投稿",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 4.0,
+    "comments": [
+      "形は公式発表の要約だが、失敗談で人柄が見えた。",
+      "中身は公式の要約に近い。",
+      "「終了するそうです」で止まったが、中身は公式発表の要約。「8/21に書いたばかり」は前の投稿を知らないと響かない。使っていた人は何をすればいいかを一言書いてほしい。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "c2",
+    "text": "AIには、指示より聞くほうがいいと思ってます。\n\n先週、私もブログの運営に迷って「何が原因だと思いますか？」と聞き、「1日2〜3つ上げるとか」と案も足しました。\n\n返事は、本数では直らない、題材を変えるのが先でした。\n\n方法から頼んでいたら、本数を増やす段取りになってたと思います。",
+    "quote": "",
+    "hash": "7c1b6a4a65ac9330",
+    "label": "F",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.33,
+      "follow": 3.67
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIには指示を出すものだという一般的な使い方",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "AIには細かく指示したほうがいい",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.33,
+    "comments": [
+      "最後の「方法から頼んでいたら本数を増やす段取りになってた」で、聞くほうがいい理由に納得できた。冒頭の主張は似た話をよく見るので、1行目で止まる力はまだ弱い。",
+      "最後の「方法から頼んでいたら、本数を増やす段取りになってた」で、聞くほうがいい理由が腹落ちした。1行目は平凡なので、もう少し引っかかる入りなら止まりやすい。",
+      "最後の「方法から頼んでいたら本数を増やす段取りになってた」で聞く理由が腹に落ちた。ブログ運営の迷いが自分の状況に近く、この人のブログの話を続けて読みたい。"
+    ],
+    "pass": true,
+    "why": []
+  }
+]

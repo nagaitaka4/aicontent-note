@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-14
+最終更新: 2026-12-15
+
+---
+
+## [2026-12-15] 調査結果（デイリー・火曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：**12/14「Chat and Work are now in one place」**（verbatim `We're simplifying the ChatGPT experience so you no longer have to switch between Chat and Work tabs to get things done.`）＝チャットとWorkのタブが1つに。本人はChatGPTをチャットで使う＝`ideas.md` `research-20261215-01`。12/14「Skydive in ChatGPT for Mac」（verbatim `With Skydive, you can ask ChatGPT to show you how to do something on your Mac or do it for you.`）＝記録のみ。12/8〜12/11分は既知
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：2026.12.14「Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation」・「Talk it out, and watch Gemini get to work」（Gemini Live）＝本人は未使用・記録のみ
+- 国産AIライティングツール：差分は見当たらず
+- **軸②の候補1件**（ChatGPTのタブ統合・本人の画面で未確認のため下書きなし）
 
 ---
 

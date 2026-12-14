@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-14
+最終更新: 2026-12-15
 
+
+---
+
+## [2026-12-15] 調査結果（デイリー・火曜）
+
+- npm：**新しい版2.1.347（2026-12-14 17:01 UTC）・配布タグ`latest`＝2.1.347**（`stable`は2.1.345に上がった）＝本人の画面に来る。CHANGELOGの先頭2.1.347から、本人の使い方に関わるもの：verbatim `Fixed Claude overwriting saved memories that it hadn't read, or lines that another session had added to `MEMORY.md``／`Fixed Claude being told to carry on with its last task and ask you nothing after `/compact``／`Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script`。ほかは`/eval-builder`（beta）・企業向けサインイン等の開発者・管理者向け
+- [claude.com/changelog](https://claude.com/changelog)：12/14「Move chats into projects」（beta・Pro/Max/Ultra）・「Ask Claude for a Home Screen widget」（beta）・「Model router now available in beta」（Enterprise）・「Plugins API is now generally available」（Enterprise）・「Home is now available in Organization settings」／12/13「Ask about your VS Code terminal」／12/12「Also shipped this week: December 7–11」。本人はClaudeのチャット・VS Codeを使っていない＝記録のみ
+- [claude.com/blog](https://claude.com/blog)：12/14「Make your own phone widgets with Claude」ほか企業向け3本
+- [anthropic.com/news](https://www.anthropic.com/news)：12/14付の見出しはあるが題を取得できず＝未確認
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**（2.1.347のメモリの上書きの修正は本人に関わるが、本人の画面で起きていた記録が無い＝記録のみ）
 
 ---
 

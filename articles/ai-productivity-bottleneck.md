@@ -8,7 +8,7 @@ updated: 2026-12-15
 url: https://aicontent-note.com/ai-productivity-bottleneck/
 slug: ai-productivity-bottleneck
 status: published
-description: AIに記事を任せた今、書く題を決めてから下書きまでは1時間ほどです。それでも楽にならないのは、そこから公開までの確認・直し・画像・公開ボタンが、私1人の番として残るからです。私の番を3つ減らしても、1日に出す本数は決めなかった私の記録です。
+description: AIに記事を任せた今、書く題を決めてから下書きまでは1時間以内です。それでも楽にならないのは、そこから公開までの確認・直し・画像・公開ボタンが、私1人の番として残るからです。私の番を3つ減らしても、1日に出す本数は決めなかった私の記録です。
 eyecatch: eyecatch_0091.png
 eyecatch_alt: 青緑の地に「AIで生産性が上がらないのはなぜ？考えられる3つの理由と確かめ方」の題を置き、ノートパソコンから届く紙に印を付ける女性を描いたイラスト
 category: 継続できる運用設計

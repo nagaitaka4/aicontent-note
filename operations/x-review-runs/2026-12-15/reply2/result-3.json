@@ -1,0 +1,1 @@
+{"core": "CodexやClaude Codeの精度が落ちるのはスキルの重複やルールの競合など作業環境の散らかりが原因なので、モデルを疑う前に環境を見直そう", "subject": "CodexやClaude Codeの作業環境（スキル・ルール・設定ファイル）の散らかり", "replies": {"A": {"on_core": true, "same_subject": true, "unknown": [], "lecture": false, "template": false, "glad": 4, "profile": true, "comment": "共感と実例が両方入っている。"}}}

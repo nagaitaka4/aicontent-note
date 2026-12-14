@@ -1,0 +1,48 @@
+[
+  {
+    "id": "q1",
+    "text": "ルールの競合、私もやってました笑 気づいたら同じ決まりをあちこちに書いてて、Claude Codeに新しい会話で全部読んでもらって、残すのは私が選びました。",
+    "hash": "bd8efac0d75e75f3",
+    "label": "A",
+    "on_core": 3,
+    "same_subject": 3,
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "lecture": 0,
+    "template": 0,
+    "glad_author": 4,
+    "glad_avg": 4.0,
+    "profile": 2,
+    "comments": [
+      "自分も当てはまっていたと認め、具体的な直し方まで書いていて主張を裏付けている。",
+      "自分もやっていたと認め、具体的な直し方まであり、本題にそのまま乗っている。",
+      "自分の失敗としてそのまま受けていて、本人は共感されたと感じる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "id": "q2",
+    "text": "ルールの競合、耳が痛いです笑 同じ決まりをあちこちに書いちゃってて、Claude Codeに新しい会話で読んでもらって、残すものだけ私が選びました。",
+    "hash": "bdf7e787febef5d8",
+    "label": "B",
+    "on_core": 3,
+    "same_subject": 3,
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "lecture": 0,
+    "template": 2,
+    "glad_author": 4,
+    "glad_avg": 4.0,
+    "profile": 2,
+    "comments": [
+      "「耳が痛い」はよくある入り方でAより少し定型っぽい。",
+      "「耳が痛いです笑」は誰の投稿にも言える決まり文句に見え、少しテンプレっぽい。",
+      "「耳が痛いです笑」が決まり文句寄り。"
+    ],
+    "pass": false,
+    "why": [
+      "決まり文句・AIっぽい2人"
+    ]
+  }
+]

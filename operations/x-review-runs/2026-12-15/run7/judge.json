@@ -1,0 +1,209 @@
+[
+  {
+    "kind": "candidate",
+    "id": "z2q",
+    "text": "私もAIには、指示するより聞いちゃうタイプです。\n\n先週ブログで迷ったときも「記事投稿をもっと積むべき？1日2〜3つ上げるとか」って聞いてみたら、本数じゃ直らない、原因は記事の題材のほうだよって返ってきました。\n\n私の案に乗っかってこなかったの、ちょっと助かりました笑",
+    "quote": "Miyahan（@miyahancom）\n文脈が違うだろうけど、AIは聞いた方が圧倒的にアウトプットの質が良くなると思ってる。\n\n自分のなかに答えがある場合ですら知らないふりしてオープンクエスチョンで聞いてる。変に具体的な指示を含めると引っ張られるから。「こういう方法はどう？」と後出しすると比較検討してうまくやってくれる",
+    "hash": "e5dab16c3079adbc",
+    "label": "A",
+    "avg": {
+      "stop": 3.0,
+      "fun": 4.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIには指示するより聞いた方が良い答えが出る、というMiyahanさんの意見",
+      "AIには指示より質問した方が出力の質が上がるという引用元の意見",
+      "AIには指示より質問した方が出力の質が上がるという引用元の意見"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.33,
+    "comments": [
+      "「私の案に乗っかってこなかったの、ちょっと助かりました笑」で人柄が見えて親しみが湧いた。ブログ運営をしている人だと最初に分かれば、もっと興味を持てた。",
+      "「本数じゃなく題材」という返答に自分も刺さった。最後の「助かりました笑」で人柄が見えて良い。",
+      "AIの返しが具体的で読める。最後の「助かりました笑」で人柄は出ている。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "z1q",
+    "text": "私もAIには、指示するより聞いちゃう派です。\n\n先週もブログで迷って「記事投稿をもっと積むべき？1日2〜3つ上げるとか」って聞いたら、本数じゃ直らない、原因は記事の題材のほうだって返ってきました。\n\n案も質問っぽく混ぜておくと、そのまま乗っからずにちゃんと考えてくれるんですね。",
+    "quote": "Miyahan（@miyahancom）\n文脈が違うだろうけど、AIは聞いた方が圧倒的にアウトプットの質が良くなると思ってる。\n\n自分のなかに答えがある場合ですら知らないふりしてオープンクエスチョンで聞いてる。変に具体的な指示を含めると引っ張られるから。「こういう方法はどう？」と後出しすると比較検討してうまくやってくれる",
+    "hash": "02a6f349e70fe332",
+    "label": "B",
+    "avg": {
+      "stop": 3.0,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 0,
+    "unknown_terms": [],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIには指示するより聞いた方が良い答えが出る、というMiyahanさんの意見",
+      "AIには指示より質問した方が出力の質が上がるという引用元の意見",
+      "AIには指示より質問した方が出力の質が上がるという引用元の意見"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.67,
+    "comments": [
+      "最後の一文がまとめ口調で、感想よりも教訓っぽく見えた。Aのように本人の気持ちで終わる方が読みやすい。",
+      "最後の一文が引用元の言い換えのまとめになっていて、本人の感情が薄く少し教科書っぽい。",
+      "締めが引用元のまとめに戻っていて、本人の気持ちが薄い。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "C",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.0,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 1,
+    "premise_topics": [
+      "Claude Maxのデフォルトのモデルが変わったこと",
+      "Claude Maxの既定モデル",
+      "Claude MaxのデフォルトモデルがOpus 5に"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 5.0,
+    "comments": [
+      "知らない名前ばかり。",
+      "離脱。",
+      "流してしまう。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するというお知らせ",
+      "マイGPT終了の発表",
+      "マイGPT終了の発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "真ん中は公式発表の要約。",
+      "ニュースの要約。",
+      "発表の要約。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでチャットが無制限になったこと",
+      "ChatGPTの無料プランでチャットが無制限",
+      "ChatGPTの無料プランでチャットが無制限"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 2.0,
+    "comments": [
+      "気になって止まった。",
+      "まさに私の悩み。",
+      "刺さる。"
+    ]
+  }
+]

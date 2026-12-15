@@ -78,13 +78,18 @@ def parse_tasks():
     start = next(i for i, l in enumerate(lines) if l.startswith("## ▼ 全体 TOP10"))
     rows = {}
     want = 1
-    for l in lines[start:]:
+    for l in lines[start + 1:]:
+        # TOP10の節（待機列を含む）の外に出たら止める。TOP10が10本を切ると、別の表の行を拾っていた（2026-12-15）
+        if l.startswith("## ") or l.startswith("### "):
+            break
         m = re.match(r"^\| (\d+) \| (.*)$", l)
         if not m:
             continue
         n = int(m.group(1))
-        if n != want:
+        if n <= 10 and n != want:
             continue
+        if n > 10 and want <= 10:
+            want = n  # TOP10が10本を切っていても、待機列の行は読む
         cells = [c.strip() for c in l.split("|")]
         # cells[0]='' , [1]=番号, [2]=題, [3]=種類 or 判定, [4]=判定 or 根拠
         title = re.sub(r"\*\*", "", cells[2])
@@ -98,6 +103,9 @@ def parse_tasks():
             "ids": ids_in(l), "slugs": slugs_in(l), "type": classify(title, cat),
             # 対応づけに使うのは題名欄だけ（判定欄の「T-1と重なる」等の参照IDを拾わないため）
             "title_ids": ids_in(cells[2]), "title_slugs": slugs_in(cells[2]),
+            # 2026-12-15 ユーザー「方針を変えたのに変わってません」：TOP10の行には、ウェブを調べるAIの答えと、
+            # 本人の記録だけにある中身を書く（`rules/task-management.md`「TOP10に入れる前の最初の1問」）
+            "first_q": ("AIの答え" in l and "記録だけ" in l),
         }
         want += 1
         if want > 20:
@@ -237,6 +245,8 @@ def main():
     # 2026-10-20 ユーザー指示「10本切ったら補充でいいです」：補充の基準はTOP10が10本あるか。待機列の本数は表示だけ
     print(f"{mark(len(top), 10)} TOP10: {len(top)}本（10本を切ったら補充）／待機列の◯ {len(wait_ok)}本・待機列 {len(wait)}本（補充の基準にしない）")
     print(f"{mark(len(ready), MIN_SHEETS)} 材料シート完成（7節そろい＝すぐ出せる）: {len(ready)}本（下限{MIN_SHEETS}）")
+    no_q = [r for r, _ in lines_rows if r["n"] <= 10 and not r.get("first_q")]
+    print(f"{'✅' if not no_q else '🔴'} TOP10の最初の1問（行に「AIの答え」と「記録だけ」）: 書いていない行 {len(no_q)}本" + ("（" + "・".join(f"#{r['n']}" for r in no_q) + "＝判定してから入れる）" if no_q else ""))
     print()
     print("## TOP10・待機列と材料シート")
     for r, s in lines_rows:

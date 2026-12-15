@@ -1,7 +1,18 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-15
+最終更新: 2026-12-16
 
+
+---
+
+## [2026-12-16] 調査結果（デイリー・水曜）
+
+- npm：**新しい版2.1.348（2026-12-15 17:10 UTC）・配布タグ`latest`＝2.1.348**（`stable`は2.1.345のまま）＝本人の画面に来る。CHANGELOGの先頭2.1.348から、本人の使い方に関わりそうなもの：verbatim `Fixed auto mode blocking steps of a plan that you had just approved in the terminal, VS Code or Claude Desktop's Code tab`／`Fixed auto mode refusing some Bash commands that delete nothing as dangerous removals`／`Fixed the usage limit message repeating each time a background command, scheduled task, teammate or other notice woke Claude at the limit`。2.1.347の退行（HTTP MCPのツールが消える・ゲートウェイ経由の403）の修正が中心
+- [claude.com/changelog](https://claude.com/changelog)：12/15「/buddy is back」（Pro・Max・Ultra・1/3まで）／「Salesforce in Claude is now generally available」（Team・Enterprise）／「SSH sessions in Claude Desktop are now generally available」（デスクトップアプリのCodeタブ）／「MCP events are now in beta in Claude Code」（verbatim `We're testing a way for Claude Code to react to events from MCP servers`）
+- [claude.com/blog](https://claude.com/blog)：12/15「Making Claude Science easier to use and share」「Bringing Salesforce into Claude」＝企業・研究向け
+- [anthropic.com/news](https://www.anthropic.com/news)：12/15「Disrupting the use of Claude in a deceptive recruitment operation for Russia's war in Ukraine」（Security）／「Policy principles for embedding independent evaluators in frontier AI companies」（Policy）
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**（2.1.348のauto modeの修正は本人の設定〔グローバルAutoモード〕に関わるが、本人の画面で計画の手順が止められた記録が無い＝記録のみ）
 
 ---
 

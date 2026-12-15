@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-15
+最終更新: 2026-12-16
+
+---
+
+## [2026-12-16] 調査結果（デイリー・水曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：12/15「Email your dot on ChatGPT Plus」（verbatim `We're rolling out email for dots on ChatGPT Plus.`）／12/15「Updated voices in Read Aloud」（旧音声は2027-01-05まで選べる）＝本人の使い方（チャット）は変わらない・記録のみ
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：2026.12.15「Try computer use in the Gemini app for Mac for free」（verbatim `Rolling out free of charge in English to personal Google accounts (18+) in the U.S., India, Japan, and Korea.`＝英語のみ）／Macアプリが Apple Mail・メモ・リマインダー・カレンダー・メッセージに接続（米国・英語のみ）／Macアプリでファイルをチャットの横のタブで編集／Windowsアプリにミニチャット・ローカルフォルダ接続＝本人は未使用・記録のみ
+- 国産AIライティングツール：差分は見当たらず
+- **軸②に採るものなし**
 
 ---
 

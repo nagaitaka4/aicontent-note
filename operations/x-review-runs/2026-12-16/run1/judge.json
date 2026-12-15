@@ -1,0 +1,257 @@
+[
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "A",
+    "avg": {
+      "stop": 2.33,
+      "fun": 2.33,
+      "follow": 2.33
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude MaxのデフォルトがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わったこと",
+      "Claude MaxのデフォルトがOpus 5に変わったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 6.0,
+    "comments": [
+      "1行目から知らない名前ばかりで、自分には関係ない話だと思って流しました。Fableの何に「おっ！」となったのか具体的に書いてあれば、もう少し読めたと思います。",
+      "Fableが何か分からず、そこで置いていかれた。",
+      "1行目からツール名とモデル名が並んでいて、関係ない話に見えた。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "p2",
+    "text": "AIでブログのアイキャッチを作るとき、立体っぽい見本に「陰影は付けず」と書き足しても、思った絵になりませんでした。\n\n画像のAIは、書き足した一言より見本の絵に寄るんですね。\n\n私は平らな絵の見本に替えて、次で決まりました。\n\n次からは文で打ち消さず、見本から選び直すことにしました。",
+    "quote": "",
+    "hash": "9651e2f2d2d78f35",
+    "label": "B",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "アイキャッチ"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.0,
+    "comments": [
+      "失敗から直し方までがまとまっていて分かりやすいです。ただ締めがメモのように落ち着いていて、人柄はあまり見えません。前後の絵があれば止まったと思います。",
+      "失敗から直し方、次からの決まりまで流れが分かりやすく、すぐ使える。理由の一文がやや説明っぽいので、差し替え前と後の絵があればもっと止まる。",
+      "ブログのアイキャッチは自分ごとなので止まった。「書き足した一言より見本の絵に寄る」が具体的で役に立つ。ただ、見本の画像がないので、絵の違いが想像しにくい。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "p1",
+    "text": "AIでブログのアイキャッチを作るとき、立体っぽい見本に「陰影は付けず」と書き足しても、思った絵になりませんでした。\n\n私は平らな絵の見本に替えて、次で決まりました。\n\n文で打ち消すより、欲しい絵をそのまま見せるほうが効くんですね。\n\n頼むたびに、私のほうが覚えることが多いです。",
+    "quote": "",
+    "hash": "3f941b95260e9cf6",
+    "label": "C",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.33,
+      "follow": 3.33
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "アイキャッチ"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 1.67,
+    "comments": [
+      "最後の「私のほうが覚えることが多い」に少し人柄が出ていて好きです。3行目の気づきは少しありきたりに感じました。",
+      "最後の「私のほうが覚えることが多い」で人柄が見えて好感。B・Dと中身がほぼ同じなので、見本の選び方のコツが一言あると保存したくなる。",
+      "Bとほぼ同じだけど、最後の「私のほうが覚えることが多い」で人柄が少し見えた。何を覚えたのかがもう1つあれば、次も読みたくなる。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "candidate",
+    "id": "p3",
+    "text": "ブログのアイキャッチをAIで作るとき、立体っぽい見本に「陰影は付けず」と書き足しても、思った絵になりませんでした。\n\n私は平らな絵の見本に替えて、次で決まりました。\n\n「〜しないで」と文で直すより、欲しい絵を見せたほうが早いです。\n\nAIに頼むほど、頼む側の私のほうが鍛えられてます。",
+    "quote": "",
+    "hash": "c1c0d0796f0245c2",
+    "label": "D",
+    "avg": {
+      "stop": 3.33,
+      "fun": 3.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 1,
+    "unknown_terms": [
+      "アイキャッチ"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "",
+      "",
+      ""
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.0,
+    "comments": [
+      "「〜しないで」より見せる方が早い、は仕事でChatGPTに頼むときにも使えそうだと思いました。最後の「鍛えられてます」は少し決めゼリフっぽく聞こえます。",
+      "中身は分かりやすいが、締めの「鍛えられてます」がよく見る決めゼリフでやや薄く感じた。Cの締めのほうが自然。",
+      "「〜しないで」より見せたほうが早い、は分かりやすい。最後の「鍛えられてます」は少しよく見る締めで、読む気が落ちた。"
+    ],
+    "pass": true,
+    "why": []
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表",
+      "ChatGPTのマイGPTが終了するという発表"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 3.33,
+    "comments": [
+      "ChatGPTの機能が終わる話なので1行目で止まりました。中盤は発表の要約で、少し読み流しました。",
+      "前半は発表の要約で読み流した。",
+      "前半は発表のまとめで、ニュースの紹介に見えた。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "F",
+    "avg": {
+      "stop": 3.67,
+      "fun": 2.67,
+      "follow": 3.0
+    },
+    "unknown_readers": 2,
+    "unknown_terms": [
+      "Plus",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 1,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランのチャットが無制限になったこと",
+      "ChatGPTのチャットが無料でも無制限になったこと",
+      "ChatGPTの無料プランでもチャットが無制限になったこと"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 1,
+    "avg_rank": 4.0,
+    "comments": [
+      "無料で無制限、は気になって止まりました。",
+      "有料プランを続けるか迷った話は自分の悩みと同じで刺さった。",
+      "「画像生成・速度・モデル・・・」の並べ方で何を比べたのか分からなかった。"
+    ]
+  }
+]

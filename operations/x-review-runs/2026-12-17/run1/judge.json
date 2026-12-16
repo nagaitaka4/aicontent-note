@@ -1,0 +1,264 @@
+[
+  {
+    "kind": "candidate",
+    "id": "m1",
+    "text": "AIに頼むと「どうしますか？」って聞き返されて、なかなか先に進まないことありますよね笑\n\n私もClaude Codeに「どうしますか？」はやめてって言ったら、その日のうちに「どちらにしますか？」って聞かれました。\n\n聞くならおすすめと理由を先に言ってもらってて、「はい」で返せるのでラクです。",
+    "quote": "",
+    "hash": "797a7f6e7212df17",
+    "label": "A",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 3.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Code"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに頼むと「どうしますか？」と聞き返されて先に進まないことがある",
+      "AIに頼むと「どうしますか？」と聞き返されて先に進まない",
+      "AIに頼むと「どうしますか？」と聞き返されて進まないことがある"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 2.0,
+    "comments": [
+      "「やめてと言ったら同じ日に『どちらにしますか？』」のオチは笑えた。最後の文が「言ってもらってて」で、いつどう頼んだのかが少し分かりにくい。",
+      "「やめてと言ったらその日のうちに『どちらにしますか？』」は笑えた。3文目の「言ってもらってて」がどうやって頼んだのか曖昧で、オチの後に少し失速する。",
+      "「やめてと言ったら別の聞き方で返ってきた」が笑えて共感しました。最後の「言ってもらってて」が少し読みにくく、どう頼んだかの一言があれば真似できて良くなります。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：Claude Code"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "m2",
+    "text": "AIに何か頼むと、答えの代わりに「どうしますか？」が返ってくること、ありますよね笑\n\n私がClaude Codeにそれはやめてって言ったら、同じ日に今度は「どちらにしますか？」って聞かれました。\n\n聞くならおすすめと理由を先に言ってもらうようにしたら、「はい」だけで返せてラクになりました。",
+    "quote": "",
+    "hash": "1d99142f1dcdeae8",
+    "label": "B",
+    "avg": {
+      "stop": 4.0,
+      "fun": 4.0,
+      "follow": 4.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Code"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに頼むと答えの代わりに「どうしますか？」が返ってくることがある",
+      "AIに頼むと答えの代わりに「どうしますか？」が返ってくる",
+      "AIに頼むと答えの代わりに「どうしますか？」が返ってくることがある"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 3,
+    "avg_rank": 1.0,
+    "comments": [
+      "あるある→失敗→直し方の流れがすっと入る。ChatGPTでもそのまま真似できる頼み方の一文例があればもっと保存したくなる。",
+      "あるある→言い換えで返されるオチ→直し方、の流れが一番すっと読めた。どんな言葉で頼んだかの一言があれば真似できてさらに良い。",
+      "1行目のあるあるで止まり、オチの「どちらにしますか？」で笑えて、最後に直し方まで分かるので一番すっきり読めました。実際の頼み方の文言が見られたらもっと良いです。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：Claude Code"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Plus3-気",
+    "text": "ChatGPTのチャット、無料でも無制限になりました。\n\n無料プランにしても、\n作ったマイGPTは使えるようです。\n\nPlusを続けるか迷いました。\n画像生成・速度・モデル・・・。\n\n利用制限がどれくらいかも明確じゃないので、\n「結局は安定して使いたい」が勝ちました。",
+    "hash": "cdc2803e7e531853",
+    "label": "C",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 2,
+    "premise_missing": 0,
+    "premise_topics": [
+      "ChatGPTの無料プランでもチャットが無制限になった",
+      "ChatGPTが無料でも無制限になった",
+      "ChatGPTの無料プランのチャットが無制限になった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 3.33,
+    "comments": [
+      "1行目は気になるが、結論の「安定して使いたいが勝った」が続けたのかやめたのか一瞬分かりにくい。「だからPlusは続けた」と言い切ってほしい。",
+      "有料プランを迷っている身としては1行目で止まる。「画像生成・速度・モデル・・・」で何が決め手だったかがぼやけていて、続けた理由がもう一歩具体的なら刺さった。",
+      "前半はニュースの紹介で流しそうになりました。迷った末にPlusを続けた理由は人柄が出ていますが、業務でどう使っているかが見えると参考になります。"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "Opus5-気",
+    "text": "Claude MaxのデフォルトがOpus 5になりました。\n\n少し触ってみましたが、\n今のところ、私の使い方では Sonnet 5 との違いを実感できず…。\n\nFableを初めて使ったときは\n「おっ！」となったんですが。\n\nOpus 5で差を感じる人はどんな使い方をしているか気になります。",
+    "hash": "6021741be711a0f6",
+    "label": "D",
+    "avg": {
+      "stop": 2.0,
+      "fun": 2.0,
+      "follow": 2.0
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "Claude Max",
+      "Fable",
+      "Opus 5",
+      "Sonnet 5"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 0,
+    "premise_topics": [
+      "Claude Maxの標準モデルがOpus 5に変わった",
+      "Claude MaxのデフォルトがOpus 5になった",
+      "Claude MaxのデフォルトモデルがOpus 5に変わった"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 6.0,
+    "comments": [
+      "知らない名前が4つ並んで1行目で読む気が落ちた。どんな作業で比べて差が無かったのか、具体例が1つあれば読める。",
+      "モデル名が並ぶ1行目で自分向けではないと感じて流した。Fableが何かも分からず、違いを感じられなかった具体的な作業が一つあれば読めた。",
+      "モデル名が並んでいて、自分には関係ない詳しい人向けの話に見えて読む気が落ちました。どんな作業で違いを感じなかったかが書いてあれば判断材料になります。"
+    ]
+  },
+  {
+    "kind": "candidate",
+    "id": "k4",
+    "text": "AIに頼むと「AとB、どっちにしますか？」って返ってくること、ありますよね笑\n\n私もClaude Codeに「選択肢を並べないで、おすすめを先に言って」って言ってて、似た決まりがAIの読むメモにいくつも入ってます。\n\n聞くならおすすめと理由が先にあると、「はい」で返せるのでラクです。",
+    "quote": "",
+    "hash": "ced1f5d6831599dd",
+    "label": "E",
+    "avg": {
+      "stop": 3.67,
+      "fun": 2.67,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "AIの読むメモ",
+      "Claude Code"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 0,
+    "premise_missing": 0,
+    "premise_topics": [
+      "AIに頼むと「AとB、どっちにしますか？」と返ってくることがある",
+      "AIに頼むと「AとB、どっちにしますか？」と返ってくる",
+      "AIに頼むと「AとB、どっちにしますか？」と返ってくることがある"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.0,
+    "comments": [
+      "「AIの読むメモ」が何なのか分からず2文目で止まった。A・Bのような失敗のオチが無いので印象に残りにくい。",
+      "「AIの読むメモ」が何のことか分からず2文目で引っかかった。オチや失敗がなく、決まりを入れているという報告で終わっていて印象に残らない。",
+      "1行目は共感できますが、「AIの読むメモにいくつも入ってます」が何のことか分からず止まりました。A・Bのような笑えるオチがない分、印象が弱いです。"
+    ],
+    "pass": false,
+    "why": [
+      "分からない言葉を挙げた読者3人：AIの読むメモ・Claude Code"
+    ]
+  },
+  {
+    "kind": "baseline",
+    "id": "GPTEND-01",
+    "text": "ChatGPTのマイGPTが、終了するそうです。\n\n全プランが対象で、個人向けの終了日は未定（会社向けは12/11）。\n\n中の指示は「スキル」に移せるけど、カスタムアクションは移りません。\n\n8/21に「無料でもマイGPTは使える」って書いたばかりでした＞＜\n\nChatGPT特有の機能でいいなと思ってたんですが。",
+    "hash": "0e3f71a3c765bb0b",
+    "label": "F",
+    "avg": {
+      "stop": 3.67,
+      "fun": 3.0,
+      "follow": 2.67
+    },
+    "unknown_readers": 3,
+    "unknown_terms": [
+      "8/21に書いた投稿",
+      "カスタムアクション",
+      "スキル",
+      "マイGPT"
+    ],
+    "unknown_quote_only": [],
+    "news_votes": 3,
+    "premise_missing": 2,
+    "premise_topics": [
+      "ChatGPTのマイGPTが終了する",
+      "8/21に書いた「無料でもマイGPTは使える」という自分の投稿",
+      "8/21に「無料でもマイGPTは使える」と投稿していた"
+    ],
+    "premise_asked": true,
+    "denied_uncommon": 0,
+    "denied_views": [
+      "",
+      "",
+      ""
+    ],
+    "common_asked": true,
+    "person_votes": 3,
+    "profile_votes": 0,
+    "avg_rank": 4.67,
+    "comments": [
+      "「8/21に書いたばかり」は前の投稿を知らないと通じない。移行で自分は何をするのかまで書いてあると役に立つ。",
+      "前半は公式発表の要約で、「書いたばかりでした＞＜」で人柄が出るが最後に少しだけ。使っていた人がまず何をすればいいかが一言あれば保存したくなる。",
+      "前半は公式発表の要約で、終了日や移行の話が自分ごとになりませんでした。「書いたばかり」の前の投稿を知らないので、しまったの気持ちが伝わりきらないです。"
+    ]
+  }
+]

@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-16
+最終更新: 2026-12-17
+
+---
+
+## [2026-12-17] 調査結果（デイリー・木曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：12/10以降の項目を確認（12/15 dotのメール・Read Aloudの音声／12/14 ChatとWorkの統合〔Plus・Pro・Business順次〕・Mac版「Skydive」〔Pro・EEA等を除く〕／12/11 GPT-6.3 Astra・動画と音声の分析・Advanced/Standard Voiceの終了〔GPT-Liveが既定〕／12/10 ChatGPT Imagesのグッズ注文〔米国のみ〕）。**12/16の巡回以降に新しく足された項目は見当たらず**
+- [openai.com/news](https://openai.com/news/)：12/15「The judgement bubble」「AI use is accelerating. So is the gap between companies.」ほか（本文未読）
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：2026.12.15より新しい項目なし（12/16に記録済み）
+- **軸②に採るものなし**
 
 ---
 

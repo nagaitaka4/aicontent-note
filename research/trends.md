@@ -1,7 +1,19 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-16
+最終更新: 2026-12-17
 
+
+---
+
+## [2026-12-17] 調査結果（デイリー・木曜）
+
+- npm：**新しい版2.1.349（2026-12-16 15:17 UTC）・2.1.350（12-16 19:16 UTC）・配布タグ`latest`＝`next`＝2.1.350**（`stable`は2.1.345のまま）。2.1.350は verbatim `Bug fixes and reliability improvements` のみ。2.1.349から本人の使い方に関わりそうなもの：verbatim `macOS: Fixed a MacBook with its lid closed sending the same long request again at each short wake, which used up usage overnight and then failed the turn`／`Fixed Claude replacing a long conversation with a summary on your return after you had turned idle compaction off`／`Fixed a scheduled task's cloud run being shown as failed after you cancelled it`／新機能 `Added Claude Platform, a built-in plugin that searches the Claude API docs as you build`（Pro・Max・Ultra・ターミナルの対話セッション）・`Added CLAUDE_CODE_WEB_SEARCH_MODEL`
+- [claude.com/changelog](https://claude.com/changelog)：**12/15「Voice conversations in Claude Code」（Beta・verbatim `in beta on Pro, Max, Ultra, and Team plans.`・ウェブ版とデスクトップ版のClaude Code）＝12/16の巡回で拾えていなかった**／12/16「Sign in to plugins with your Claude account」（Beta）／「Claude for PowerPoint now builds slides in parallel」／「Claude for Word now lists its redlines in one place」／「MCP tunnels」（Enterprise）／「Security center now covers Claude for Microsoft 365」（Enterprise管理者）／「Rust SDK」（公開ベータ）／「OpenTelemetry for the Claude Platform」（GA）／3PのDesktopで管理MCPへのファイル送受信／12/15「Claude profiles now available on Max plans」（Beta）／「Design and Slides … in Claude Desktop on 3P」（GA）
+- [claude.com/blog](https://claude.com/blog)：12/16「How the Claude Code team uses Artifacts」／「Rethinking Claude Code best practices」（claude.dev・verbatim `Our best practices moved from the prompt to your setup.`）／「Let users sign up and connect to your plugin with their Claude account」／「Advancing Claude for Microsoft 365」
+- [anthropic.com/news](https://www.anthropic.com/news)：12/16「Advancing the Model Hardware Standard with Arm」（Announcements）
+- support.claudeのリリースノートは claude.com/changelog へ転送（302）＝changelogで確認
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**：Claude Codeの音声会話は本人の音声入力の線引き（「考えがまとまってるときは便利・考えながらなら手打ち」）に関わるが、本人の画面で出ているか・使ったかの記録が無い（手元で開けない機能は投稿候補にしない）＝記録のみ。「best practices moved from the prompt to your setup」は本人の運用（指示を足す→機械チェックに移す）と重なる＝次回の材料候補（本文未読）
 
 ---
 

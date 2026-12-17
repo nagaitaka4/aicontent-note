@@ -1,7 +1,19 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-17
+最終更新: 2026-12-18
 
+
+---
+
+## [2026-12-18] 調査結果（デイリー・金曜）
+
+- npm：**新しい版2.1.351（2026-12-16 22:48 UTC）・2.1.352（12-17 15:32 UTC）・配布タグ`latest`＝`next`＝2.1.352**（`stable`は2.1.345のまま）。CHANGELOGの2.1.352から本人の使い方に関わりそうなもの：verbatim `Fixed workflow agents starting over from the beginning after a usage limit reset, or when you resumed the workflow; they can now continue from where they stopped`／`Fixed Claude Desktop sessions overwriting the signed-in account in `~/.claude.json`, which could switch a terminal or VS Code session on the same machine to another account or organization`／`Fixed a message being lost when you sent it after `/clear` while Claude was working`。どれも本人の画面で起きた記録は無い＝記録のみ
+- [claude.com/changelog](https://claude.com/changelog)：12/17「Dictate with quick write」（verbatim `lets you dictate with Claude in other apps on macOS, Windows, and Linux (X11)`・beta・段階的に展開）／「Smart Reports MCP is now available in beta」（Enterprise管理者）／「Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers」（事業者向け）
+- [claude.com/blog](https://claude.com/blog)：12/17「Talk instead of type with Claude in more apps and languages」（verbatim `Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.`）／「How to evaluate new models: four best practices from six teams」／「The path to an AI-native SDLC: where and how to start」／「How T-Mobile uses Claude to reimagine the customer experience」
+- 12/16「[Rethinking Claude Code best practices](https://claude.dev/blog/rethinking-claude-code-best-practices/)」（claude.dev・Lydia Hallie）を読んだ：verbatim `Our best practices moved from the prompt to your setup.`／`If you keep pushing newer models as hard as before, it can even work against you.`（CLAUDE.mdのIMPORTANT・MUSTの強い指示は新しいモデルでは逆効果になりうる→`/doctor prompt-audit`で見直す）。品質は確認の仕組み（受け入れテスト・フック・CI・別セッションのレビュー）で持つ
+- [anthropic.com/news](https://www.anthropic.com/news)：12/17「Introducing Claude Conjectures」（Science・verbatim `providing up to $100 million in grants so that scientists can pursue them`）
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**：①quick write（口述入力）は本人の音声入力の線引き（考えがまとまってるときは便利・考えながらなら手打ち）に関わるが、本人の画面で出ているか・使ったかの記録が無い＝記録のみ ②「best practices」のIMPORTANT・MUSTの話は本人の運用（「省略禁止」をあちこち書いて効きが薄れた）と重なるが、12/10の`NENOSHI-u6`（念押しは正確さが変わらない）とほぼ同じ話＝カニバリ。続編にするなら本人が`/doctor prompt-audit`を実際にかけた結果が要る
 
 ---
 

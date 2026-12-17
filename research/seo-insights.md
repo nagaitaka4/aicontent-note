@@ -4,6 +4,19 @@
 
 ---
 
+## [2026-12-18] 調査結果（フル版・金曜）
+
+**③の注目：Googleが「January 2027 core update」を事前告知（12/16・Search Status Dashboard・Informational）。中身は「情報の新しさ」の評価、とくに長く込み入った質問のとき。**
+
+- **January 2027 core update（予告）**（[Search Status Dashboard](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp)）：verbatim `Preannounced the January 2027 core update, which focuses on improving how our systems evaluate content, including freshness, especially when people ask longer, more complex questions.`／`This update is scheduled to be released in January 2027.` ⚠️ 12/14時点で「December 2026 core update は未開始」と記録していた。12月分が始まったか・1月に回ったかは今回確かめていない（未確認）
+- Search Central Blog：12/14以降の新しい記事なし（12月は12/1の2本・12/9の1本）
+- AI Overviews／AIモード：12/14以降の公式発表は見当たらず（blog.googleは検索での確認のみ＝未確認）
+
+### 記事側への影響
+- 1月のアップデートは「情報の新しさ」が中心＝製品の仕様・料金・日付を書いた記事（AI動向・Claude運用の記事）は、古いまま残っていないか見直す価値がある。改稿の優先順位を決めるときの材料（TOP10の順位は自動で動かさない）
+
+---
+
 ## [2026-12-14] 調査結果（フル版・月曜）
 
 **③の注目：December 2026 core update は12/14時点でも未開始。Search Centralの12/10以降の新規もなし。**

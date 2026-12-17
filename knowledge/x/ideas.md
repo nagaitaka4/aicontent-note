@@ -109,12 +109,15 @@ research/配下の更新時にX向きと判断したAI動向ネタ。
 
 > **📅 2026-11-24 06〜07時台（`x-morning-brief`・火曜）：追記2件（`research-20261124-01`＝ChatGPTのチャットがGPT-6.2に〔Plus〕・`research-20261124-02`＝Claude Codeのデスクトップのサイドパネルがタブに〔Mac〕）＝どちらもrolling outで本人の画面で未確認のためキュー投入なし。**Claude Ship（/ship・プルリクエスト）・Enterpriseのゼロデータ保持・2.1.331の修正は使う側が変わらない＝research/への記録のみ
 
+> **📅 2026-12-18 06〜07時台（`x-morning-brief`・金曜）：追記1件（`research-20261218-01`＝Claude Codeのデスクトップ版が作業中でも質問・追加の依頼に返事をする）＝本人の画面で未確認のため下書きなし。**ほかは口述入力（quick write・beta）・Claude Code 2.1.352・公式の「best practices」（12/10の`NENOSHI-u6`と重なる）＝記録のみ
+
 > **📅 2026-11-22 06〜07時台（`x-morning-brief`・日曜）：追記1件（`research-20261122-01`＝Claude Codeに頼むとグラフを描く内蔵の機能〔easel〕）＝本人の画面で未確認のためキュー投入なし。**Claude Mobileの見た目の刷新・AnthropicのIPO完了＝記録のみ。期限内の生存行：`research-20261121-01`（ChatGPTのSpace・期限11/23・本人の画面で未確認のまま）
 
 > **📅 2026-11-21 06〜07時台（`x-morning-brief`・土曜）：追記1件（`research-20261121-01`＝ChatGPTのSpaceがPlusへ・ライブラリと入れ替わり）＝本人の画面で未確認のためキュー投入なし。**`research-20261119-01`（ChatGPTの音声入力・期限11/21＝今日）は、no.86のリンク型の材料としては使わなかった（本人がChatGPTのマイクで話した記録が無い）
 
 | ID | 使う側の何が変わるか | 出典 | 鮮度期限 | 軸 |
 |---|---|---|---|---|
+| research-20261218-01 | **Claude Codeのデスクトップ版で、作業している途中でも「今どこまで進んだ？」と聞いたり依頼を足したりでき、作業を止めずにすぐ返事が来るようになった（2026-12-18・順次展開・アプリの更新が必要）。**これまでは作業が終わるまで待つか、止めて割り込むしかなかった。⚠️ 本人の画面に来ているか未確認＝本人が使って「待たずに聞けた／足した依頼が反映された」を言えば、本人の線引き（返事は最後の数行しか読まない・途中経過は聞かない派か）と合わせて材料になる | [@ClaudeDevs](https://x.com/ClaudeDevs/status/2133656801111679125)（verbatim `Claude Code on desktop can now answer your messages while it's still working. Ask how it's going or add a request, and Claude replies quickly without interrupting the task. Rolling out now, make sure to update the app.`・アプリ内ブラウザでログアウトのまま読んだ・4,853いいね・16.7万表示〔06:4x時点〕） | 2026-12-21 | 軸② |
 | research-20261215-01 | **ChatGPTで、ChatとWorkのタブを切り替えずに1か所で使えるようになった（2026-12-14）。**チャットで相談していた流れのまま作業を頼める。⚠️ 本人の画面に来ているか未確認・本人がWorkタブを使っていたかの記録なし | [ChatGPT release notes](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)「Chat and Work are now in one place」verbatim `so you no longer have to switch between Chat and Work tabs to get things done.` | 12/17 | 軸② |
 | ~~research-20261204-01~~（→`AICLICK-01`） | **Search Consoleの生成AIレポート（AI Overview・AIモード）に、クリック数と平均CTRが出るようになった（2026-12-01）。これまでは表示回数だけ。**AI検索で表示されたあと、実際にサイトまで来たかが見える。⚠️ 本人の記事no.65（ai-overview-check-method）は「クリックされたのかは分からない」と書いている＝古くなった。⚠️ 検索語グループ・表示シェアは一部のプロパティから段階展開＝「誰でも」と書かない。⚠️ 自サイトのクリック数・表示回数の実数は投稿に出さない | [Search Central Blog 2026-12-01](https://developers.google.com/search/blog/2026/12/search-generative-ai-insights) verbatim `Starting today, we are adding clicks and average CTR to both reports.` | 12/4 | ② |
 | research-20261202-01 | **Claudeの毎月のふりかえり（設定の「Reflect」）に、Claudeを使った時間の推計が出るようになった（11/22以降の日が対象）。**1か月でどれだけClaudeと作業したかが数字で見える。⚠️ 本人の画面で出るか・どの数字かは未確認＝本人が画面で見て数字を言えば、そのまま投稿の材料（「ブログをほぼ任せている私の1か月は◯時間」） | [Claude Appsリリースノート](https://support.claude.com/en/articles/12138966-release-notes) December 1, 2026「Time spent in your monthly recap」verbatim `now shows an estimate of your time with Claude, for days starting from November 22, 2026.` | 12/4 | ② |

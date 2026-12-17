@@ -1,0 +1,144 @@
+<!-- wp:paragraph -->
+<p>【WPの入力欄に写す情報】※各欄に写したら、このブロックを削除する<br><br>■ タイトル（32字）<br>AIの定期実行を毎朝3か月動かした。止まった日と取りこぼしの記録<br><br>■ スラッグ<br>ai-scheduled-tasks-overnight<br><br>■ URL<br>https://aicontent-note.com/ai-scheduled-tasks-overnight/<br><br>■ 説明文・SEO（126字）<br>AIの定期実行で毎朝の調べものを3か月任せたら、決めた時刻の回が止まった朝は92日のうち4日でした。止まった原因は、AIの説明ではなくアプリの記録で確かめました。困ったのは、動いたのに発表を取りこぼした10件のほうで、その型と直したことをまとめました。<br><br>■ カテゴリー<br>AIとコンテンツの実務<br><br>■ タグ<br>AI活用,自動化,Claude Code<br><br>■ アイキャッチ<br>eyecatch_0093.png<br><br>■ アイキャッチalt<br>温かい白に近い地に「AIの定期実行で寝ている間の作業を任せるには？」の題と「指示に書く5つのこと」の札を置き、ベッドで眠る男性と机のノートパソコン、チェックリストのカードを描いたイラスト<br><br>■ 記事no.<br>93（ ）</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><strong>AIの定期実行を3か月動かして、止まった朝は92日のうち4日でした。<br></strong>止まった原因は、AIの説明ではなくアプリの記録に照らして確かめました。<br>困ったのは止まった朝より、動いたのに発表を取りこぼしたときで、<strong><span class="swl-marker mark_yellow">3か月で10件</span></strong>ありました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-style-icon_info"} -->
+<p class="is-style-icon_info"><strong>定期実行</strong>は、決めた時刻にAIが自動で作業を始める機能です。
+私はClaude Codeのデスクトップアプリで、毎朝6時半にAIの最新情報を調べさせています。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">止まった朝は92日のうち4日。起きたことは1日ずつ違った</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>止まった朝は、決めた時刻の回が動かなかった日と、途中で止まった日です。<br>4日とも、起きたことが違いました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th>日</th><th>起きたこと</th><th>記録に残っていたこと</th><th>その後</th></tr></thead><tbody><tr><td>9⁠/⁠1⁠8</td><td><strong>決めた時刻の回が動かなかった</strong></td><td>その朝に、起動の時刻を変えていた</td><td>その日は手で回した</td></tr><tr><td>9⁠/⁠2⁠7</td><td><strong>途中で止まり、結果を出さなかった</strong></td><td>途中のコマンドが24時間戻らなかった。理由は分かっていない</td><td>翌朝の回は動いた</td></tr><tr><td>1⁠0⁠/⁠3</td><td><strong>止まっては再開を繰り返した</strong></td><td>アプリのスリープのエラー・接続切れ・認証切れが重なっていた</td><td>夜に私が止めた</td></tr><tr><td>1⁠2⁠/⁠1⁠3</td><td><strong>決めた時刻の回が動かなかった</strong></td><td><strong><span class="swl-marker mark_yellow">アプリのログインが切れていた</span></strong></td><td>翌朝もログインを戻すまで止まり、動いたのは翌朝の分だけ</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>12/13は、パソコンがスリープしておらず、アプリも開いたままでした。<br>アプリのログには、サインインが必要なので飛ばした、という1行が残っていました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ログイン切れは、公式ヘルプが挙げる飛ばす理由に入っていません。<br>動かなかった朝は、アプリがログアウトしていないかも見ると、早く気づけます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>ほかに、遅れて動いた朝が8日ありました（起動が遅れた6日と、途中で止まって遅れた2日）。<br>それ以外の朝は、6時40分前後に動いていました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>公式ヘルプには、決めた時刻から少し遅れて始まり、同じタスクは毎回同じずれで始まるとあります。<br>私の場合、そのずれが13分ほどでした。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">止まった原因の確かめ方：AIの説明より先に記録を見る</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>止まった朝や遅れた朝に、その回のAIが原因を書いて終えたことがありました。<br>記録と照らすと、合わないものや、記録で裏付けられないものがありました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table -->
+<figure class="wp-block-table"><table class="has-fixed-layout"><thead><tr><th>AIの説明</th><th>記録で分かったこと</th></tr></thead><tbody><tr><td><strong>止まった朝（9/27）の報告</strong>：途中でMacがスリープした</td><td>アプリにスリープのエラーは出ていなかった</td></tr><tr><td><strong>遅れた朝（10/17）の報告</strong>：6時半に始まるはずが、接続切れなどが重なって、仕上がりが18時台になった</td><td><strong><span class="swl-marker mark_yellow">始まったのが10時27分</span></strong>だった。6時半には動いていなかった</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>どちらも、その場で読むとそれらしく聞こえる説明でした。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p><a href="https://www.itmedia.co.jp/news/article/2612/16/2000004051/"><strong>ITmedia NEWSの記事</strong></a>では、AIで業務ツールを自作した税理士の方が紹介されていました。<br>その方は、AIが挙げた原因をうのみにせず、仕様書と動作のログで確かめていました。<br>私の定期実行では、次の4つを見ました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"has-border -border03 is-style-bg_grid"} -->
+<p class="has-border -border03 is-style-bg_grid"><strong>1. <strong>設定どおりならいつ動くか</strong>：決めた時刻と少しの遅れ。<a href="https://code.claude.com/docs/ja/desktop-scheduled-tasks"><strong>Claude Codeの公式ヘルプ</strong></a>では、アプリが閉じているときやスリープ中は飛ばす。前の回やほかのタスクが動いている間も飛ばす<br>2. <strong>タスクの詳細ページの履歴</strong>：飛ばした回にマウスを置くと、理由が出る（公式ヘルプ）<br>3. <strong>アプリのログ</strong>：Macなら<code>~/Library/Logs/Claude/</code>の中。12/13の、サインインが必要（sign_in_required）という1行はここにあった<br>4. <strong>電源の記録</strong>：Macなら、ターミナルに<code>pmset -g log</code>と打つと出る。結果のファイルの更新時刻も手がかりになる</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-style-big_icon_caution"} -->
+<p class="is-style-big_icon_caution"><strong><span class="swl-marker mark_yellow">電源の記録は1週間ほど、アプリのログは2週間ほどで古い分から消えていました</span></strong>。
+止まったと気づいたら、数日のうちに見ます。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">使える型：止まった原因をAIに調べてもらう文</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>記録を読むのもAIに頼めます。<br>私は、原因を説明させるのではなく、記録の行と時刻を引用させました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code -->
+<pre class="wp-block-code"><code>［例：12月13日の朝6時30分］の定期実行が動かなかった原因を調べてください。
+見る記録：［例：アプリのログ・電源の記録・結果のファイルの更新時刻］
+原因は、記録の行と時刻を引用できるものだけを書いてください。
+引用できないものは「分かっていない」と書いてください。
+最後に、見た記録の場所と、残った原因の候補を並べてください。</code></pre>
+<!-- /wp:code -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:heading -->
+<h2 class="wp-block-heading">困ったのは、動いたのに発表を取りこぼしたこと</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>止まった朝は、結果が届かないので気づけます。<br>気づけないのは、動いたのに発表を拾えていなかった朝です。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:table {"hasFixedLayout":false} -->
+<figure class="wp-block-table"><table><thead><tr><th>取りこぼしの型</th><th>件⁠数</th><th>例</th><th>気⁠づ⁠い⁠た⁠の⁠は</th></tr></thead><tbody><tr><td><strong>見に行くページに入っていなかった</strong></td><td><strong><span class="swl-marker mark_yellow">6⁠件</span></strong></td><td>Claudeの大きな発表（公式ブログと開発者向けの公式アカウントにだけ出た）・プラン名の変更（料金ページと公式アカウントにだけ出た）</td><td>2⁠〜⁠8⁠日⁠後</td></tr><tr><td><strong>一覧の先頭だけ見て、新しいものは無いと決めていた</strong></td><td>1⁠件</td><td>開発者向けの公式アカウントの投稿2つ</td><td>2⁠日⁠後</td></tr><tr><td><strong>日本語版と米国版で中身が違った</strong></td><td>1⁠件</td><td>Geminiの新機能が、米国版のリリースノートにだけあった</td><td>1⁠1⁠日⁠後</td></tr><tr><td><strong>そのほか</strong>（見に行ったのに見落とした など）</td><td>2⁠件</td><td>公式ニュースの新着記事・Claude Codeの新機能</td><td>2⁠〜⁠4⁠日⁠後</td></tr></tbody></table></figure>
+<!-- /wp:table -->
+
+<!-- wp:paragraph -->
+<p>取りこぼした朝も、結果はいつもどおり細かく届いていました。<br>毎朝の結果を読んでいるだけでは、気づけませんでした。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph -->
+<p>月曜と金曜は、見に行くページを増やした詳しい回にしています。<br>10件のうち5件は、この詳しい回で増やしたページから気づきました。</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"is-style-big_icon_point"} -->
+<p class="is-style-big_icon_point"><strong>見落としから決まりに足したことのうち、中心は2つです。</strong>
+見に行く公式ページを足す / 一覧の並び順や先頭の日付だけで「新しいものは無い」と決めず、1件ずつ日付を見る</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:paragraph {"style":{"typography":{"textAlign":"center"}}} -->
+<p class="has-text-align-center"><strong>＼　ブログ更新が止まっている・記事運用を任せたい方へ　／ <br>企画から執筆・公開まで、まるごとお任せください。お気軽にご相談を。</strong></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:loos/button {"hrefUrl":"https://aicontent-note.com/contact/","isCount":true,"color":"green","className":"is-style-btn_normal"} -->
+<div class="swell-block-button green_ is-style-btn_normal" data-id="e8d05f37"><a href="https://aicontent-note.com/contact/" class="swell-block-button__link"><span>お問い合わせフォームはこちら</span></a></div>
+<!-- /wp:loos/button -->
+
+<!-- wp:separator -->
+<hr class="wp-block-separator has-alpha-channel-opacity"/>
+<!-- /wp:separator -->
+
+<!-- wp:loos/post-link {"linkData":{"title":"AIの「直しました」が直っていなかった。完了報告の確かめ方","id":1384,"url":"https://aicontent-note.com/ai-completion-report-check/","kind":"post-type","type":"post"},"icon":"link"} /-->
+
+<!-- wp:loos/post-link {"linkData":{"title":"バイブコーディングの危険性は？コードを読まずに任せて起きたこと","id":1316,"url":"https://aicontent-note.com/vibe-coding-risks/","kind":"post-type","type":"post"},"icon":"link"} /-->
+
+<!-- wp:loos/post-link {"linkData":{"title":"ブログ自動化をAIに任せると起きること。任せる作業と人が決めること","id":879,"url":"https://aicontent-note.com/blog-operation-automation-limit/","kind":"post-type","type":"post"},"icon":"link"} /-->

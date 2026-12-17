@@ -10,9 +10,10 @@
   2. 1行目の型：x-hook.py のA（報告型の語尾でない）
   3. 構成：x-hook.py のB（一人称が最後のブロックだけ＝ニュース紹介型でない）
   4. 文脈漏れ：x-hook.py のC（「昨日の」など前を知らないと通じない言い回しがない）
-  5. 盲検：この本文と一字一句同じものが、今日か昨日の x-review-judge.py で合格している
+  5. 3問（2026-12-17〜・旧：盲検）：この本文と一字一句同じものが、今日か昨日の x-three-q.py judge で合格している
+     （問1 AIに聞いたら同じ答えが出ない／問2 本人の記録にしかない線引きがある／問3 フォローしたいと思える）
      → レビューのあとで1文字でも直したら、ここで落ちる（2026-09-25：最後の2語修正が未レビューのまま出た）
-  6. 型（2026-09-30新設）：--model の型IDが knowledge/x/model-posts.md の型一覧にある
+  6. 型（2026-09-30新設）：--model の型IDが knowledge/x/model-posts.md の型一覧にある（本人の記録から書いたなら --model 記録・2026-12-17〜）
      → 伸びた実物のどの型を真似たかが言えない候補は出さない
   10. 見送り（2026-10-19新設）：queue.md で見送り・不採用の下書きと同じ材料なら止める（--overlap でも通らない）。
   7. カニバリ（2026-09-30新設）：x-cannibal.py で直近14日の投稿・キューと重なっていない。
@@ -118,16 +119,18 @@ def main():
 
     h = pack.text_hash(text)
     days = [date.today(), date.today() - timedelta(days=1)]
-    prefix = "reply-pass" if reply else "pass"
+    # 2026-12-17：投稿の合否は x-three-q.py（本人の基準の3問）。旧盲検の pass- では通さない
+    prefix = "reply-pass" if reply else "q3-pass"
     hits = [p for d in days for p in (RUNS / d.isoformat()).glob(f"*/{prefix}-{h}.txt")]
-    label = "リプライレビュー" if reply else "盲検"
+    label = "リプライレビュー" if reply else "3問"
     print(f"5 {label}: {'[OK] ' + str(hits[0].relative_to(HERE.parent)) if hits else '[NG] この本文は' + label + 'に合格していない（hash=' + h + '）'}")
     if not hits:
         ng.append(label)
     if not reply:
         lib = (HERE.parent / "knowledge" / "x" / "model-posts.md").read_text(encoding="utf-8")
-        ok_model = bool(model) and f"| {model} |" in lib
-        print(f"6 型     : {'[OK] ' + model if ok_model else '[NG] --model の型IDが model-posts.md の型一覧にない（' + str(model) + '）'}")
+        # 2026-12-17：本人の記録から書いた投稿は --model 記録 で通す（写す元は必須にしない）
+        ok_model = model == "記録" or (bool(model) and f"| {model} |" in lib)
+        print(f"6 型     : {'[OK] ' + model if ok_model else '[NG] --model の型IDが model-posts.md の型一覧にない（' + str(model) + '）。本人の記録から書いたなら --model 記録'}")
         if not ok_model:
             ng.append("型")
         import subprocess

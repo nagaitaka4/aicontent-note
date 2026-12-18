@@ -1,7 +1,21 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-18
+最終更新: 2026-12-19
 
+
+---
+
+## [2026-12-19] 調査結果（デイリー・土曜）
+
+- npm：**新しい版2.1.353（2026-12-18 17:37 UTC）・配布タグ`latest`＝`next`＝2.1.353・`stable`は2.1.352に上がった**。CHANGELOGから本人の使い方に関わりそうなもの：verbatim `Fixed Claude Desktop's Code tab and cloud sessions saying nothing when automatic compaction keeps failing`／`Fixed every Bash command in the desktop app's Code tab waiting again for slow login files such as `~/.zprofile``／`Fixed Claude missing cloud scheduled tasks past the first 20 when listing them`。本人の画面で起きた記録は無い＝記録のみ
+- [claude.com/changelog](https://claude.com/changelog) 12/18：
+  - **「[Auto mode changes on February 16, 2027](https://claude.com/changelog/auto-mode-changes-february-16)」**：verbatim `Starting February 16, 2027, auto mode will require server-side safety checks, and client-side checks will stop working.`／`Update to Claude Code 2.1.345 or later and Claude Desktop 19.9903.1 or later.`＝**本人はオートモードを使っている。デスクトップアプリは19.39161.1＝条件を満たす**（12/19にこのMacで確認）。ターミナル用のClaude Codeは2.1.312＝2.1.345より古いので、ターミナルでオートモードを使うなら2/16までに更新が要る
+  - 「[Saved logins for Claude's browser tasks](https://claude.com/changelog/saved-logins-for-browser-tasks)」：verbatim `rolling out gradually on Pro, Max, and Ultra plans in the US`＝日本は対象外の書き方
+  - PINやAPIキーを安全なフォームで入力／Teamプランの確認コード／Agent Proxy（自社で動かす人向け・beta）／Project tags（Enterprise）＝本人の使い方に関わらない
+- 同じページの12/16に、12/17の記録に無かった「[connect multiple Google accounts](https://claude.com/changelog/connect-multiple-google-accounts)」：verbatim `Multiple accounts are in beta on Free, Pro, and Max plans.`（Gmail・カレンダー・ドライブに2つ目のアカウントを足せる）＝本人が使った記録は無い＝記録のみ
+- [claude.com/blog](https://claude.com/blog)：12/18「Seven security projects for defenders to start now」（企業のセキュリティ担当向け）／[anthropic.com/news](https://www.anthropic.com/news)：12/17より新しい項目なし
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**：オートモードの変更は期限が2か月先で、アプリを更新していれば何も変わらない＝読者の使い方が変わる話にならない
 
 ---
 

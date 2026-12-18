@@ -1,6 +1,18 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-18
+最終更新: 2026-12-19
+
+---
+
+## [2026-12-19] 調査結果（デイリー・土曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：
+  - 12/18「Live 1.2, video, and screen sharing in ChatGPT Voice」：verbatim `On Plus and Pro, you can share your camera or screen while you talk in Chat or Work. Sharing is available only in the ChatGPT apps for iOS and Android.`（音声だけはFree・Goも可）
+  - 12/17「Your dot on Apple Watch」・「Use Reminders, Contacts, Home and Alarms on iPhone」（Plus・Pro）。⚠️ 12/18朝は「12/16〜12/18の項目なし」だった＝あとから足された
+- [openai.com/news](https://openai.com/news/) 12/18：「Introducing GPT-Live-1.2 with full-duplex video」「How we built Intelligent UI in ChatGPT」ほか
+- X（@ChatGPT・12/19 05:57ごろ・Yahoo!リアルタイム検索で読んだ）：verbatim `Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.`
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：2026.12.15より新しい項目なし
+- **軸②に採るものなし**：本人が使った記録が無い（音声・Apple Watch・Skydive）＝製品の紹介にしかならない
 
 ---
 

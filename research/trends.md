@@ -1,7 +1,22 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-19
+最終更新: 2026-12-20
 
+
+---
+
+## [2026-12-20] 調査結果（デイリー・日曜）
+
+- npm：2.1.353（2026-12-18 17:37 UTC）より新しい版なし（`latest`＝`next`＝2.1.353・`stable`＝2.1.352）
+- [claude.com/changelog](https://claude.com/changelog)（1ページ目だけ読んだ）：最新の日付は12/18。12/19朝の記録に無かった12/18の項目：
+  - 「[Transfer files with connectors](https://claude.com/changelog/files-now-work-with-connectors)」：verbatim `Now generally available, you can ask Claude to send your files to supported connected apps and save files from those apps.`
+  - 「[Skills from MCP servers are now generally available](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available)」：verbatim `on by default for Pro, Max, and Ultra plans.`
+  - 「[Privacy mode for Personal Finance](https://claude.com/changelog/personal-finance-privacy-mode)」（beta）／「Claude can now see images returned through the MCP connector」（Messages API・beta）
+- 12/17の項目で記録に無かったもの：「[Claude Sheets is now generally available](https://claude.com/changelog/claude-sheets-is-generally-available)」「[Claude Whiteboards](https://claude.com/changelog/claude-whiteboards-is-now-generally-available)」（GA・プランの記載なし）／「Claude Motion」（Team・Enterprise）／「[More voice and dictation languages](https://claude.com/changelog/more-voice-and-dictation-languages)」（verbatim `in beta on all plans.`）／「live translation」（beta）
+- [anthropic.com/news](https://www.anthropic.com/news)：12/18「[Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)」（一覧のverbatim `explains why Anthropic will block pretraining research on our next Opus model`・本文は未読）。「December 19, 2026」の見出しはあるが中身は見えず
+- [claude.com/blog](https://claude.com/blog)：12/18が最新（企業・セキュリティ向け）。support.claudeのリリースノートはchangelogへ転送（302）
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+- **軸②に採るものなし**：本人が使った記録が無い機能か、AI研究者・企業向けの話＝読者の使い方が変わらない
 
 ---
 

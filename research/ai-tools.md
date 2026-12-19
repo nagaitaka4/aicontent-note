@@ -1,6 +1,15 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-19
+最終更新: 2026-12-20
+
+---
+
+## [2026-12-20] 調査結果（デイリー・日曜）
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：最新の日付は12/18。12/19朝の記録に無かった項目＝「Support for Intel-based Macs ends January 15, 2027」（ChatGPTデスクトップアプリ・Codex CLI・Codexの拡張。verbatim `Existing installations will not be disabled.`）
+- [openai.com/news](https://openai.com/news/)：12/18が最新。12/19朝の記録に名前を書いていなかったもの＝「Staying in the loop: Measuring human oversight of agent-mediated AI research」「Market beyond your means」（ChatGPT for Marketing・verbatim `Availability varies by plan, region, and workspace settings.`）
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：2026.12.15より新しい項目なし
+- **軸②に採るものなし**：Intel Macの終了は、対象のMacを使う人だけの話で、本人の体験も無い
 
 ---
 

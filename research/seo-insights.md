@@ -4,6 +4,21 @@
 
 ---
 
+## [2026-12-21] 調査結果（フル版・月曜）
+
+**③の注目：Search Status Dashboardの履歴では「December 2026 core update」が終わった扱い（`24 Nov 2026`・`23 days, 19 hours`＝12/18ごろまで）。**
+
+- **December 2026 core update**（[Search Status Dashboard・ランキングの履歴](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)）：表示は `24 Nov 2026`・`23 days, 19 hours`＝12/18ごろに終わった扱い。⚠️ 11/24は予告の日で、12/14の`incidents.json`は `scheduled to be released in December 2026` のままだった＝実際の展開の開始日はこのページからは分からない（未確認）
+- **December 2026 spam update**：開始 `8 Dec 2026`・期間 `1 day, 4 hours`
+- **January 2027 core update**：12/16の予告から変化なし（`16 Dec 2026`・Information）
+- Search Central Blog：12/18以降の新しい記事なし
+- AI Overviews／AIモード：12/16にブラジル・メキシコでAI OverviewsとAIモードに広告を入れる発表があったと業界メディア（[Search Engine Roundtable 12/16のまとめ](https://www.seroundtable.com/recap-12-16-2026-42779.html)）が報じている。Googleの公式発表は未確認・日本は対象外の報道
+
+### 記事側への影響
+- 11/24〜12/18ごろはコアアップデートの最中＝この期間のGSCの順位・クリックの上下は、記事の改稿の効果と切り分けて読む（計測カレンダーで答え合わせをするときの注意）
+
+---
+
 ## [2026-12-18] 調査結果（フル版・金曜）
 
 **③の注目：Googleが「January 2027 core update」を事前告知（12/16・Search Status Dashboard・Informational）。中身は「情報の新しさ」の評価、とくに長く込み入った質問のとき。**

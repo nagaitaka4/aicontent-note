@@ -1,6 +1,12 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-20
+最終更新: 2026-12-21
+
+---
+
+## [2026-12-21] 調査結果（デイリー・月曜）
+
+- 差分なし：[ChatGPTのリリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)・[openai.com/news](https://openai.com/news/)・[Geminiのリリースノート](https://gemini.google/release-notes/)とも、12/19〜12/21の日付の項目なし（⚠️ ChatGPTは過去の日付の後足しがあるが、今朝は日付で拾っただけで12/18以前の見出しの中身までは見ていない）
 
 ---
 

@@ -1,7 +1,14 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-20
+最終更新: 2026-12-21
 
+
+---
+
+## [2026-12-21] 調査結果（デイリー・月曜）
+
+- 差分なし：npmは2.1.353より新しい版なし（`latest`＝`next`＝2.1.353・`stable`＝2.1.352）／[claude.com/changelog](https://claude.com/changelog)の最新は12/19の週まとめ「Also shipped this week: December 14–18」（記録済み）／[anthropic.com/news](https://www.anthropic.com/news)は12/17「Introducing Claude Conjectures」が最新（記録済み）／[claude.com/blog](https://claude.com/blog)に12/19以降の項目なし
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
 
 ---
 

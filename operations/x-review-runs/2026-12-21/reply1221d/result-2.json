@@ -1,0 +1,1 @@
+{"core": "確認画面を全部読もうとして反射で許可するより、削除・パッケージ導入・外部公開の危ない3操作だけ許可前に3秒止めるほうが事故を防げる", "subject": "Claude Code・Antigravityの許可の確認画面", "replies": {"A": {"on_core": true, "same_subject": true, "unknown": [], "lecture": false, "template": false, "glad": 4, "profile": true, "comment": "反射で押していた実感と、危ない操作だけ止める工夫が親投稿の主張にそのまま重なっていて、親投稿への同意と実体験の両方になっている。どの設定で聞かれるようにしたのかが一言あれば、さらに具体的で読む価値が増す。"}}}

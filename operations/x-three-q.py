@@ -20,7 +20,10 @@
 合格の条件（読者役3人）:
   問1：「AIの答えと同じ」と答えた人が0人（1人でも同じと言えば×・ここがいちばん大事なので厳しく）
   問2：線引きがあり、しかも本人が何度もやって得たものと読めた人が2人以上
-  問3：フォローしたいと答えた人が2人以上
+  問3：**2026-12-21〜本人が判定する（本人承認「本人の判定に替える」）**。読者役の答え（フォロー◯/3と理由）は
+        参考として表示するだけで、合否には使わない。経緯：12/16〜12/21の6日で3問の合格は1本だけ。
+        落ち方が「手当てなし→問3×」「手当てを書く→問1×」に固まり、同じ中身が12/17合格・12/21不合格とぶれた
+  → スクリプトの合格（問1・問2）＝「本人に問3を見てもらう候補」。本人が「フォローしたいと思える」と言ったものだけ出す
 CCが点数やコメントを読んで合否を変えない。
 """
 import importlib.util
@@ -146,11 +149,11 @@ def cmd_judge(args):
                    only_here=[p["q1"].get("only_here", "") for p in ps],
                    lines=[p["q2"].get("line", "") for p in ps],
                    reasons=[p["q3"].get("reason", "") for p in ps])
-        row["pass"] = q1 and q2 and q3
+        row["pass"] = q1 and q2  # 2026-12-21〜問3は本人が判定（読者役の答えは参考）
         rows.append(row)
         mark = lambda b: "○" if b else "×"
         print(f"{it['id']}  問1{mark(q1)}（AIと同じ{same}/3）  問2{mark(q2)}（線引きあり{line_ok}/3）"
-              f"  問3{mark(q3)}（フォロー{follow}/3）  → {'✅合格' if row['pass'] else '❌不合格'}  hash={it['hash']}")
+              f"  問3は本人（参考：フォロー{follow}/3）  → {'✅合格（問3は本人が判定）' if row['pass'] else '❌不合格'}  hash={it['hash']}")
         if not q1:
             for a in row["ai_answers"]:
                 if a:
@@ -159,16 +162,17 @@ def cmd_judge(args):
         if not q3:
             for r in row["reasons"]:
                 if r:
-                    print(f"    フォローしない理由：{r}")
+                    print(f"    （参考）読者役がフォローしない理由：{r}")
         if row["pass"]:
             (d / f"q3-pass-{it['hash']}.txt").write_text(it["text"] + "\n", encoding="utf-8")
             passed.append(row)
     (d / "judge.json").write_text(json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8")
     print()
     if passed:
-        print(f"判定: [合格] {'・'.join(r['id'] for r in passed)}  次：python3 operations/x-gate.py 本文ファイル --model <ID か 記録>")
+        print(f"判定: [合格・問3は本人] {'・'.join(r['id'] for r in passed)}  次：python3 operations/x-gate.py 本文ファイル --model <ID か 記録>")
+        print("      出力では問3の判定を本人に頼む（読者役のフォロー◯/3と理由を1行添える）。本人が「フォローしたいと思えない」なら出さない")
     else:
-        print("判定: [不合格] 合格0本。言い回しの手直しで通そうとしない。題材を選び直すか、今日は「出せる案なし」と書く。")
+        print("判定: [不合格] 問1・問2の合格0本。言い回しの手直しで通そうとしない。題材を選び直すか、今日は「出せる案なし」と書く。")
 
 
 def main():

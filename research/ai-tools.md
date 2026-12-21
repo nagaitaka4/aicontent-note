@@ -1,6 +1,14 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-21
+最終更新: 2026-12-22
+
+---
+
+## [2026-12-22] 調査結果（デイリー・火曜）
+
+- OpenAI（[openai.com/news](https://openai.com/news/)）：12/21に「[Introducing OpenAI Voyager](https://openai.com/index/voyager/)」（企業・研究機関向けの先行提供。最初のモデルはGPT-Ada）・「Introducing GPT-6.2 Cyber」・「GPT-Ada helps physicists make progress on decades-old problems」。個人が使えるものではない＝軸②に採らない
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：最新の日付は12/18。12/19〜12/21の日付の項目なし。12/18・12/17・12/15の見出しは読んだが、後足しの有無は記録と1件ずつ照合していない
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：2026.12.15より新しい項目なし
 
 ---
 

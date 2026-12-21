@@ -1,7 +1,17 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-21
+最終更新: 2026-12-22
 
+
+---
+
+## [2026-12-22] 調査結果（デイリー・火曜）
+
+- **Claude Opus 5.6・Sonnet 5.6が公開（2026-12-21・日本時間12/22未明）**：[Newsroom](https://www.anthropic.com/news/claude-opus-5-6)。料金は前のモデルと同じ（verbatim `available at the same price`・Opus 5.6＝100万トークンあたり入力4ドル／出力20ドル、Sonnet 5.6＝2ドル／10ドル）。Sonnet 5.6は無料プランの標準モデル（verbatim `We’ve made it the new default model on our Free plan on claude.ai`）
+  - Claude Code 2.1.354（[CHANGELOG](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)・npm 12/21 18:16 UTC）：5.6が多くのプランの標準に。**保存していた「effort」の設定は引き継がれず、mediumから始まる**（verbatim `Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't carry over.`）
+- **年末の特典（[ヘルプ](https://support.claude.com/en/articles/19096155)）**：12/21 11am PT〜1/3 4pm PT＝日本時間12/22 4:00〜1/4 9:00、Pro・Max・Ultra・Team・席数制のEnterpriseで使用量が半分に数えられる（最大2倍使える）。対象は12/21 10am PTより前に作った個人アカウント。**12/21 10am PTより前に始まったプランには、上限のリセット1回**（期限12/24 11:59pm PT＝**日本時間12/25 16:59**・5時間と週の両方を戻す・いつもの戻りの日時は変わらない）。無料プラン・API・使用クレジットは対象外
+- Claude 3D Builds（beta・Pro／Max／Ultra）＝3Dモデルを作る。ブログ運用には関わらない
+- @ClaudeDevs：プロフィールは未確認（仮ラベル）。Yahoo!リアルタイム検索に出た12/22の投稿2つ（2倍・3D Builds）は上と同じ内容
 
 ---
 

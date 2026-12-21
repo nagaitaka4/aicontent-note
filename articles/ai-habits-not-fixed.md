@@ -3,10 +3,10 @@ no: 108
 series:
 series_no:
 title: AIの癖は止めても、別の言い方で出てきた。直らなかった記録
-date:
+date: 2026-12-21
 url: https://aicontent-note.com/ai-habits-not-fixed/
 slug: ai-habits-not-fixed
-status: draft
+status: published
 description: AIの癖は、止めたはずなのに、止めた言い方とは別の言い方で出てくることがありました。AIでブログを書いている私の記録から、止めたあとに出てきた言い方と、自動で書き直させる仕組みを入れたあとも12月中旬まで出ていた癖、止めたあとに見ることをまとめます。
 eyecatch: eyecatch_0108.png
 eyecatch_alt: 深い青緑の地に「AIの癖は止めても」「別の言い方で出てきた」の題を置き、「ふんわり」に取り消し線を引いた看板を持つ困った顔の女性と、「しっとり」の看板を持つ驚いた顔の男性を描いたイラスト

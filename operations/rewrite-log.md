@@ -19,6 +19,31 @@
 
 ## 記録
 
+### no.56 ChatGPT WorkとCodex、Claude Codeの違い（`chatgpt-work-claude-code-comparison`・post 749）
+
+**実施日**：2026-12-22（初回公開は2026-08-06）
+
+**入稿・反映**：2026-12-22 17:56にWPへ反映済み（URL・スラッグ・no.は変更なし）。送る前のWPの本文は10/28の同期から変わっていなかった。本文はファイルをページ側で読み、SHA-256（`26f3f786…`）を突き合わせて送信、保存後の本文と完全一致。ブロック43・壊れたブロック0・説明文125字・記法の残り0を公開ページとエディターで確認。タグは「業務効率化」を外し「Codex」（ID 187・新設）を付けた。画像`img_0056_01.png`（メディア1413）を追加
+
+**リライト前の数値**：GSC 3か月（9/21〜12/20）24クリック・438表示・5.9位。4週で8→2クリック（表示165→91）。順位は落ちていない
+
+**変えた理由**：①12/14からChatGPTのChatとWorkのタブが1つになり、旧記事の前提が古くなった ②「Codex」の語が0で、`chatgpt codex 違い`・`codex claude code 違い`に答えていなかった ③Claude Codeを「コマンドラインから」と書いていた
+
+| 項目 | 変更前 | 変更後 |
+|---|---|---|
+| タイトル | ChatGPT WorkとClaude Codeの違いと選び方 | ChatGPT WorkとCodex、Claude Codeの違い |
+| 芯 | Work＝横断の汎用・Claude Code＝環境で継続 | 資料づくりはWork、フォルダの作業はCodexかClaude Code。後ろの2つは払っているほうから |
+| H2 | 5本（Workとは／比較表／利用シーン別／よくある疑問5つ／どちらを選ぶか） | 4本（違いの表／作業で選ぶ／Workのタブが無いとき／同じフォルダを両方で開いた） |
+| 本人の実物 | なし（「使い込んではいません」） | 12/22のPlusの画面・8/18にCodexで同じフォルダを動かした記録・ルールのファイルが4か月でずれた話 |
+| 見える本文 | 3,066字 | 約2,400字 |
+| CTA | 途中と末尾の2回 | 末尾1回 |
+
+**ほかの記事**：旧題のリンクをWPとMDで直した＝no.72（1か所）・no.58（2か所）
+
+**アイキャッチ**：旧画像（ChatGPT WorkとClaude Codeの2つの比較）のまま。プロンプトは`operations/structure-drafts/chatgpt-work-claude-code-comparison-eyecatch-prompt.md`。生成後に差し替える
+
+**次の判定**：2027-01-22以降のGSC（12/22〜の約1か月）。見る語＝`chatgpt codex 違い`・`chatgpt work codex 違い`・`codex claude code 違い`・`chatgpt work claude code 比較`
+
 ### no.93 AIの定期実行を毎朝3か月動かした。止まった日と取りこぼしの記録（`ai-scheduled-tasks-overnight`・post 1309）
 
 **実施日**：2026-12-17（初回公開は2026-11-25）

@@ -123,6 +123,6 @@ Maxでも、重い作業が続くと上限に当たることがあります。
 ---
 
 **関連記事**
-・[ChatGPT WorkとClaude Codeの違いと選び方](https://aicontent-note.com/chatgpt-work-claude-code-comparison/)<br>
+・[ChatGPT WorkとCodex、Claude Codeの違い](https://aicontent-note.com/chatgpt-work-claude-code-comparison/)<br>
 ・[Claudeに課金すべきか。料金・制限より先にモデルで決める](https://aicontent-note.com/claude-subscription-change-june-2026/)<br>
 ・[ChatGPT有料プランの違い。Go・Plus・Proと画像生成の上限](https://aicontent-note.com/chatgpt-free-paid-difference/)

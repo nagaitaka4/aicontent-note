@@ -54,7 +54,7 @@ Anthropicは2つの製品を正面から比較していません。
 Coworkは、承認したフォルダが範囲です。
 逆に、ChatGPT Workは接続したアプリで範囲が決まります。
 
-[ChatGPT WorkとClaude Codeの違いと選び方](https://aicontent-note.com/chatgpt-work-claude-code-comparison/)
+[ChatGPT WorkとCodex、Claude Codeの違い](https://aicontent-note.com/chatgpt-work-claude-code-comparison/)
 
 ## 公開された利用データを見ると、ソフトウェア開発は8.7%だった
 
@@ -202,4 +202,4 @@ Coworkに触れたら、分かったことをノートに残します。
 **関連記事**
 ・[職種じゃない、"業務"で決まる。Claude Code適性の見極め方](https://aicontent-note.com/claude-code-task-fit/)
 ・[Claude Codeと相性が良い職種・業種まとめ【業務効率化の視点で整理】](https://aicontent-note.com/claude-code-compatible-jobs/)
-・[ChatGPT WorkとClaude Codeの違いと選び方](https://aicontent-note.com/chatgpt-work-claude-code-comparison/)
+・[ChatGPT WorkとCodex、Claude Codeの違い](https://aicontent-note.com/chatgpt-work-claude-code-comparison/)

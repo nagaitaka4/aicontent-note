@@ -9,7 +9,7 @@ slug: ai-back-and-forth
 status: draft
 description: AIとのやりとりが1回で終わらないとき、AIの返事に、どの画面で何をすればいいかの手順が抜けていることがあります。Claude Codeとの作業で私が聞き返した返事を並べ、抜けていたものと、書き直してもらった返事の前後、AIへの指示に貼れる型をまとめます。
 eyecatch: eyecatch_0109.png
-eyecatch_alt: 
+eyecatch_alt: コーラルの枠に「AIの返事に抜けていたもの」の題を置き、「抜けていた」を中の空いた縁取りの字で見せ、右に、1か所が空欄になった吹き出しを出すロボットと「？」の吹き出しを描いたイラスト
 category: AIとコンテンツの実務
 tags: AI活用,プロンプト,Claude Code
 ---

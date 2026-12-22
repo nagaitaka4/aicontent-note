@@ -1,7 +1,20 @@
 # AI・Claude Code 最新情報・トレンド
 
-最終更新: 2026-12-22
+最終更新: 2026-12-23
 
+
+---
+
+## [2026-12-23] 調査結果（デイリー・水曜）
+
+#### 【デイリー】2026-12-23
+
+- **Projectsどうしでメッセージを送れるように（12/22・beta・Pro／Max／Ultra）**：[changelog](https://claude.com/changelog/projects-can-message-each-other)（verbatim `You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.`）。初回は許可の確認が出る（`Allow once`／`Always allow`）。⚠️ 本人の画面では未確認＝軸②に採らない
+- **Opus 5.6・Sonnet 5.6は、作業にかかる時間の見積もりが実際に近くなる（12/21・12/22朝の記録に無かった項目）**：[changelog](https://claude.com/changelog/better-time-estimates)（verbatim `The API now adds a short note to the system prompt that tells Claude Opus 5.6 and Claude Sonnet 5.6 about how fast they write`／対象は`It's on for the Claude API and cloud platforms.`＝アプリやClaude Codeでどうかは書かれていない）
+- Claude Duetでモデルとeffortを選べるように（12/21・Pro／Max／Ultra・組織が許可したTeam）：[changelog](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)（一覧の見出しと説明だけ読んだ）
+- Claude Code 2.1.355（12/22 05:44 UTC）・2.1.356（12/22 18:39 UTC）：どちらも`Bug fixes and reliability improvements`のみ
+- [anthropic.com/news](https://www.anthropic.com/news)：12/22付の新しい発表なし（一覧の最新は12/21。12/22朝の記録に無かったもの＝「Updating Claude’s constitution」「Sharing our current approach to aligning Claude」「Piloting a speed limit on AI self-improvement」＝使い方は変わらない）／[claude.com/blog](https://claude.com/blog)：12/21が最新
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
 
 ---
 

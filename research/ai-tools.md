@@ -1,6 +1,16 @@
 # 競合AIツール・新興ツール動向
 
-最終更新: 2026-12-22
+最終更新: 2026-12-23
+
+---
+
+## [2026-12-23] 調査結果（デイリー・水曜）
+
+#### 【デイリー】2026-12-23
+
+- ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）：12/22「Your dot can follow along in meetings」＝dotが会議を聞いて文字起こしし、やることの一覧を作る。対象はBusiness・EnterpriseのmacOSデスクトップアプリ（verbatim `We’re rolling this out to eligible ChatGPT Business, and Enterprise users globally`）＝個人プランは対象外なので軸②に採らない。12/18以前の後足しの有無は1件ずつ照合していない
+- OpenAI（[RSS](https://openai.com/news/rss.xml)）：12/22は「ChatGPT for Financial Services」の更新（GPT-6.3 Astra）・安全性の説明・カナダの拠点。個人の使い方は変わらない
+- Gemini（[リリースノート](https://gemini.google/release-notes/)）：2026.12.15より新しい項目なし
 
 ---
 

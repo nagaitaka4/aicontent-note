@@ -6,7 +6,7 @@
 
 ## 次のセッションでまず行うこと
 
-0. **▶ 次は：no.109のアイキャッチの画像待ち → 本人の公開待ち**（WPの下書き＝post 1409・https://aicontent-note.com/wp-admin/post.php?post=1409&action=edit ・本文＝`articles/ai-back-and-forth.md`）
+0. **▶ 次は：no.109のアイキャッチの画像待ち（2回目のプロンプトを12時台に提示済み・1回目はイラストが不自然で差し戻し） → 本人の公開待ち**（WPの下書き＝post 1409・https://aicontent-note.com/wp-admin/post.php?post=1409&action=edit ・本文＝`articles/ai-back-and-forth.md`）
    - 画像が届いたら（本人が「ダウンロードにある」）：1200×630に整えて`images/eyecatch_0109.png`→WPのアイキャッチに設定・alt（MDの`eyecatch_alt:`は空のまま＝画像を見て書く）。プロンプト＝`operations/structure-drafts/ai-back-and-forth-eyecatch-prompt.md`（`cb no109-eyecatch-prompt`・人物なし・参考画像「LINEミニアプリ アップデートまとめ」）
    - 「公開しました」の報告で、`rules/article-flow.md` 8章（WPとの比較→MD同期→TOP10の繰り上げ→Xのネタ→`index-check.py`）。そのあとは#2「取り違え」の材料シートと構成案
    - ✅ 2026-12-22 9時台後半：**no.109の本文とWPの下書き**。レビュー2回（必ず直す：読者役 1→0件・事実確認役 2→0件）。主な直し：リンク先に無い「開き方」を「場所」に／「公開のように外に出ることは任せず」は実際と違う（公開済みの記事の直しはAIが反映している）ので「記事の公開ボタンは私が押しています」に／12/14の聞き返しの文を削った（決まりにした12/17より前だった）／例の手順の「フォルダの場所」を実物の`~/.claude`に戻した。下書きの本文は送った版と一致・表2・コードの欄3・マーカー6・説明文128字・コメントとピンバックは閉じ済み

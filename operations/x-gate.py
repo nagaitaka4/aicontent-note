@@ -165,7 +165,9 @@ def main():
         print(f"11 書き出し: {'[NG] 直近5投稿と同じ入り「' + head + '」（' + '・'.join(same) + '）' if same else '[OK]'}")
         if same:
             ng.append("書き出し")
-        lazy = re.findall(r"サボ|怠惰|怠け|怠慢|手抜き|手を抜|ラクす|ラクし|楽す|楽し?たい", text)
+        # 2026-12-22：AIのセリフとして「」の中に出る「怠慢・怠惰」は本人の手抜きの話ではないので数えない（本人の指定）
+        lazy_text = re.sub(r"「[^」]*」", lambda m: re.sub(r"怠慢|怠惰", "", m.group(0)), text)
+        lazy = re.findall(r"サボ|怠惰|怠け|怠慢|手抜き|手を抜|ラクす|ラクし|楽す|楽し?たい", lazy_text)
         print(f"12 怠慢   : {'[NG] 「' + '・'.join(lazy) + '」＝怠けている印象・メディアの信用に関わる（2026-11-11 ユーザー指示）' if lazy else '[OK]'}")
         if lazy:
             ng.append("怠慢")

@@ -5,10 +5,10 @@
 拡大して測った値をプロンプトに書き、拡大した切り抜きも添付したら、狙いどおりのタッチで出た。
 
 使い方（座標は元画像のpx。x0,y0,x1,y1）
-  0) 候補を見る（まだ使っていない参考画像だけが並ぶ。ここから選ぶ）
+  0) 候補を見る（参考画像の全部と、過去に使った記事no.が並ぶ）
      python3 operations/eyecatch-refpack.py list
-     → operations/review-packs/eyecatch-unused-1.jpg 〜 をReadで全部開く
-     → 使った画像は operations/eyecatch-ref-usage.tsv に残り、一覧に出ない。make もほかの記事で使った画像を止める（2026-12-23・ユーザー指示）
+     → operations/review-packs/eyecatch-refs-1.jpg 〜 をReadで全部開き、記事にいちばん合う1枚を選ぶ
+     → 使った画像をまた選んでもよい。使用歴は、慣れで同じ画像に戻っていないかに気づくための目安（台帳：operations/eyecatch-ref-usage.tsv）
   1) 測る＋添付を作る
      python3 operations/eyecatch-refpack.py make 56 --art <絵の参考画像> --crop 540,145,760,515 --crop 985,205,1185,570 \\
          [--title <文字の参考画像。絵と同じ画像なら書かない>] [--title-crop 40,170,540,510] [--head 170,207 --body 170,507] [--line 728,395,740,405]
@@ -60,17 +60,15 @@ def find_ref(f):
     return next((x for x in refs() if np.abs(sig(os.path.join(REFS, x)) - s).mean() < 0.5), None)
 
 
-def guard(no, files):
-    """ほかの記事で使った参考画像なら、添付を作らずに止める"""
+def past_use(no, files):
+    """参考画像ごとに、過去に使った記事を知らせる（止めない）"""
     used, found = ledger(), []
     for role, f in files:
         r = find_ref(f)
         if r is None:
             print(f'注意：{f} は eyecatch-refs/ に無い画像（台帳には残さない）'); continue
         other = [n for n in used.get(r, []) if n != str(no)]
-        if other:
-            sys.exit(f'NG 使用済み：{r}（{"・".join("no." + n if n.isdigit() else n for n in other)}で使った）\n'
-                     '→ python3 operations/eyecatch-refpack.py list で、まだ使っていない画像から選び直す')
+        print(f'使用歴：{r}：' + ('・'.join('no.' + n if n.isdigit() else n for n in other) + 'で使った' if other else '初めて使う'))
         found.append((role, r))
     return found
 
@@ -85,23 +83,19 @@ def record(no, found):
 
 def listing():
     used, al = ledger(), refs()
-    un = [r for r in al if r not in used]
-    for f in glob.glob(os.path.join(PACK, 'eyecatch-unused-*.jpg')):
-        os.remove(f)
     W, H, C, N = 330, 200, 5, 40
-    for k in range(0, len(un), N):
-        part = un[k:k + N]
+    for k in range(0, len(al), N):
+        part = al[k:k + N]
         o = Image.new('RGB', (W * C, H * -(-len(part) // C)), 'white'); d = ImageDraw.Draw(o)
         for i, r in enumerate(part):
             im = Image.open(os.path.join(REFS, r)).convert('RGB'); im.thumbnail((W - 6, H - 20))
             x, y = i % C * W + 3, i // C * H
-            o.paste(im, (x, y + 16)); d.text((x, y + 2), str(k + i + 1), fill='red')
-        f = os.path.join(PACK, f'eyecatch-unused-{k // N + 1}.jpg'); o.save(f, quality=85); print(f)
-    for i, r in enumerate(un, 1):
-        print(i, r)
-    print(f'全{len(al)}枚／使用済み{len(al) - len(un)}枚／未使用{len(un)}枚')
-    if len(un) < 30:
-        print('⚠️ 未使用が30枚を切った：operations/eyecatch-sampler.py で新しく集め、ユーザーに間引いてもらう')
+            o.paste(im, (x, y + 16))
+            d.text((x, y + 2), f'{k + i + 1}' + ('  used: ' + ', '.join(used[r]) if r in used else ''), fill='red' if r in used else 'black')
+        f = os.path.join(PACK, f'eyecatch-refs-{k // N + 1}.jpg'); o.save(f, quality=85); print(f)
+    for i, r in enumerate(al, 1):
+        print(i, r, '（使用歴：' + '・'.join(used[r]) + '）' if r in used else '')
+    print(f'全{len(al)}枚／使ったことがある{sum(r in used for r in al)}枚')
 
 
 def box(s):
@@ -159,7 +153,7 @@ def sheet(im, crops, h=1400):
 
 
 def make(a):
-    found = guard(a.no, [('文字と組み方', a.title), ('絵', a.art)] if a.title else [('全部', a.art)])
+    found = past_use(a.no, [('文字と組み方', a.title), ('絵', a.art)] if a.title else [('全部', a.art)])
     art = Image.open(a.art).convert('RGB')
     print(f'絵の参考画像：{art.size}')
     measure(art, a.crop, a.head, a.body, a.line)

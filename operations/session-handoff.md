@@ -1,15 +1,18 @@
 # セッション引き継ぎ
 
-最終更新：2026-12-23 11:30
+最終更新：2026-12-23 12:00
 
 ---
 
 ## 次のセッションでまず行うこと
 
-0. **▶ 次は：新規no.110「ChatGPTの画像で文字がおかしいときの直し方」（TOP10 #1・仮題）の材料シートと構成案から**。構成案→レビュー→本文→レビュー→WPの下書きまで、カードも質問も出さずに同じセッションで続ける
-   - **最初に、文字が崩れた実例が記録に何件あるかを数える**（`operations/structure-drafts/*eyecatch-prompt.md`・`images/`・`~/Desktop/アイキャッチ添付/`・会話ログ・`operations/neta-stock.md`）。実例が無い崩れ方を「私もなった」と書かない。足りなければ題か中心を直してから書く
-   - 使える実物（12/23・no.56）：1回目の画像から絵だけを消し、文字と背景だけの土台を渡して「文字はこのまま使う」と頼んだら、文字は崩れなかった（1回の結果）。`neta-stock.md` N-118
-   - アイキャッチは新しい型（`operations/eyecatch-prompt-template.md`＋`operations/eyecatch-refpack.py`）を初回から使う。結果を見て型を直す
+0. **▶ 次は：新規no.110「ChatGPTの画像で文字がおかしいときの直し方。頼んだ文と前後の画像」のアイキャッチ待ち→設定→公開（本人）**
+   - ✅ 2026-12-23 12時：**WPの下書きまで完了**（post 1421・スラッグ`chatgpt-image-text-fix`・図3枚 media 1418〜1420・説明文132字・エディターで未保存なしを確認）。レビュー：構成案1回（必ず直す＝読者役4・事実確認役5〔うち材料シート2〕を反映）・本文2回（読者役3→0・事実確認役1→0）
+   - **アイキャッチの画像が届いたら**：1200×630に整えて`images/eyecatch_0110.png`→WPへ（alt・`featured_media`）→frontmatterの`eyecatch_alt`を埋める。プロンプト＝`operations/structure-drafts/chatgpt-image-text-fix-eyecatch-prompt.md`（`cb no110-eyecatch-prompt`・添付3枚は`~/Desktop/アイキャッチ添付/no110_1〜3枚目`）。**新しい型（`eyecatch-prompt-template.md`）を初回から使った1本目**＝結果を見て型を直す
+   - **本人の判断待ち：公開中のno.45（README）のアイキャッチの差し替え**。紙の小さな字（「簡潔」「手順」など）が崩れたまま公開中。直した画像＝`operations/structure-drafts/chatgpt-image-text-fix-readme-fixed.png`（1200×630・文字だけ打ち直し）。了承が出たらWPのno.45に設定し、`images/eyecatch_0045.png`も置き換える
+   - 実例の数え上げの結果：ChatGPT製で崩れていたのはno.45の1枚だけ。no.1はAdobe Firefly製・no.10はGemini製。指定した題やラベルの誤字は0件（材料シート1節）
+   - 確かめていないこと：①崩れた字をChatGPTに頼んで直ったか（試した記録が無い。本文もそう書いていない）②「コメント」「編集」のボタン名が実際の画面と同じか（OpenAIのヘルプの表記）
+   - 公開したら：TOP10の繰り上げ（次は#2 確定申告＝本人の確認待ち／#3 改稿no.42）・`article-md-workflow.md`・MDの`status: published`
    - ✅ 2026-12-22 17:56：**no.56の全面改稿をWPに反映**（post 749・URL維持・題「ChatGPT WorkとCodex、Claude Codeの違い」・画像1413）。レビューは構成案1回・本文2回で「必ず直す」0件。記録＝`operations/rewrite-log.md`。アイキャッチは12/23に差し替え済み
    - ✅ 2026-12-23：**no.56のアイキャッチを差し替え**（media 1417・2回目の生成で採用）。**初回からこの質を出す型を新設**＝`operations/eyecatch-prompt-template.md`を埋める＋`operations/eyecatch-refpack.py`（make／check／measure）。次の記事のアイキャッチが、この型の初回の試し（文字と絵を同時に作るのは未検証）
    - ✅ **立て直しの方針は12/22 17:41に本人が了承（「始めていい」）**。`rules/task-management.md`「テーマの出どころ」に反映済み（11/11の「製品名が無い題を優先」は外した）

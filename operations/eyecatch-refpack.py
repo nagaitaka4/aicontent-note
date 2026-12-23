@@ -5,6 +5,10 @@
 拡大して測った値をプロンプトに書き、拡大した切り抜きも添付したら、狙いどおりのタッチで出た。
 
 使い方（座標は元画像のpx。x0,y0,x1,y1）
+  0) 候補を見る（まだ使っていない参考画像だけが並ぶ。ここから選ぶ）
+     python3 operations/eyecatch-refpack.py list
+     → operations/review-packs/eyecatch-unused-1.jpg 〜 をReadで全部開く
+     → 使った画像は operations/eyecatch-ref-usage.tsv に残り、一覧に出ない。make もほかの記事で使った画像を止める（2026-12-23・ユーザー指示）
   1) 測る＋添付を作る
      python3 operations/eyecatch-refpack.py make 56 --art <絵の参考画像> --crop 540,145,760,515 --crop 985,205,1185,570 \\
          [--title <文字の参考画像。絵と同じ画像なら書かない>] [--title-crop 40,170,540,510] [--head 170,207 --body 170,507] [--line 728,395,740,405]
@@ -16,14 +20,88 @@
      python3 operations/eyecatch-refpack.py measure <画像> --crop ... [--head ... --body ...] [--line ...]
 型：operations/eyecatch-prompt-template.md
 """
-import argparse, os, re, sys
+import argparse, datetime, glob, os, re, sys
 from collections import Counter
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DESK = os.path.expanduser('~/Desktop/アイキャッチ添付')
 PACK = os.path.join(ROOT, 'operations', 'review-packs')
+REFS = os.path.join(ROOT, 'eyecatch-refs')
+LEDGER = os.path.join(ROOT, 'operations', 'eyecatch-ref-usage.tsv')
+
+
+def refs():
+    ok = ('.png', '.jpg', '.jpeg', '.webp')
+    return sorted(os.path.relpath(f, REFS) for f in glob.glob(REFS + '/*/*') if f.lower().endswith(ok))
+
+
+def ledger():
+    """{参考画像: [使った記事, …]}"""
+    d = {}
+    for l in open(LEDGER, encoding='utf-8').read().splitlines()[1:]:
+        c = l.split('\t')
+        d.setdefault(c[0], []).append(c[1])
+    return d
+
+
+def sig(f):
+    with Image.open(f) as im:
+        return np.asarray(im.convert('RGB').resize((32, 17))).astype(int)
+
+
+def find_ref(f):
+    """名前を変えたコピーでも、元の参考画像を見つける。eyecatch-refs/に無い画像ならNone"""
+    r = os.path.relpath(os.path.realpath(f), os.path.realpath(REFS))
+    if not r.startswith('..'):
+        return r
+    s = sig(f)
+    return next((x for x in refs() if np.abs(sig(os.path.join(REFS, x)) - s).mean() < 0.5), None)
+
+
+def guard(no, files):
+    """ほかの記事で使った参考画像なら、添付を作らずに止める"""
+    used, found = ledger(), []
+    for role, f in files:
+        r = find_ref(f)
+        if r is None:
+            print(f'注意：{f} は eyecatch-refs/ に無い画像（台帳には残さない）'); continue
+        other = [n for n in used.get(r, []) if n != str(no)]
+        if other:
+            sys.exit(f'NG 使用済み：{r}（{"・".join("no." + n if n.isdigit() else n for n in other)}で使った）\n'
+                     '→ python3 operations/eyecatch-refpack.py list で、まだ使っていない画像から選び直す')
+        found.append((role, r))
+    return found
+
+
+def record(no, found):
+    used = ledger()
+    with open(LEDGER, 'a', encoding='utf-8') as o:
+        for role, r in found:
+            if str(no) not in used.get(r, []):
+                o.write(f'{r}\t{no}\t{datetime.date.today()}\t{role}\n'); print('台帳に記録：' + r)
+
+
+def listing():
+    used, al = ledger(), refs()
+    un = [r for r in al if r not in used]
+    for f in glob.glob(os.path.join(PACK, 'eyecatch-unused-*.jpg')):
+        os.remove(f)
+    W, H, C, N = 330, 200, 5, 40
+    for k in range(0, len(un), N):
+        part = un[k:k + N]
+        o = Image.new('RGB', (W * C, H * -(-len(part) // C)), 'white'); d = ImageDraw.Draw(o)
+        for i, r in enumerate(part):
+            im = Image.open(os.path.join(REFS, r)).convert('RGB'); im.thumbnail((W - 6, H - 20))
+            x, y = i % C * W + 3, i // C * H
+            o.paste(im, (x, y + 16)); d.text((x, y + 2), str(k + i + 1), fill='red')
+        f = os.path.join(PACK, f'eyecatch-unused-{k // N + 1}.jpg'); o.save(f, quality=85); print(f)
+    for i, r in enumerate(un, 1):
+        print(i, r)
+    print(f'全{len(al)}枚／使用済み{len(al) - len(un)}枚／未使用{len(un)}枚')
+    if len(un) < 30:
+        print('⚠️ 未使用が30枚を切った：operations/eyecatch-sampler.py で新しく集め、ユーザーに間引いてもらう')
 
 
 def box(s):
@@ -81,6 +159,7 @@ def sheet(im, crops, h=1400):
 
 
 def make(a):
+    found = guard(a.no, [('文字と組み方', a.title), ('絵', a.art)] if a.title else [('全部', a.art)])
     art = Image.open(a.art).convert('RGB')
     print(f'絵の参考画像：{art.size}')
     measure(art, a.crop, a.head, a.body, a.line)
@@ -100,6 +179,7 @@ def make(a):
         im.save(os.path.join(DESK, f)); names.append(f); print('添付：' + os.path.join(DESK, f))
     with open(os.path.join(PACK, f'no{a.no}-eyecatch-prompt.to'), 'w') as o:
         o.write(f'新しいチャット（添付する画像は{len(names)}枚・この順に：' + '／'.join(names) + '）\n')
+    record(a.no, found)
 
 
 NEED = [
@@ -130,6 +210,7 @@ p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDes
 sp = p.add_subparsers(dest='cmd', required=True)
 m = sp.add_parser('make'); m.add_argument('no'); m.add_argument('--art', required=True); m.add_argument('--title')
 m.add_argument('--crop', type=box, action='append', required=True); m.add_argument('--title-crop', type=box, action='append')
+sp.add_parser('list')
 c = sp.add_parser('check'); c.add_argument('no', help='記事番号か、プロンプトのファイル')
 r = sp.add_parser('measure'); r.add_argument('image'); r.add_argument('--crop', type=box, action='append')
 for x in (m, r):
@@ -137,5 +218,6 @@ for x in (m, r):
     x.add_argument('--head', type=span, help='頭のてっぺんとあごのy（例：157,207）'); x.add_argument('--body', type=span, help='頭のてっぺんと足の裏のy')
 a = p.parse_args()
 if a.cmd == 'make': make(a)
+elif a.cmd == 'list': listing()
 elif a.cmd == 'check': check(a)
 else: measure(Image.open(a.image).convert('RGB'), a.crop, a.head, a.body, a.line)

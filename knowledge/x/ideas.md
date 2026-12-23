@@ -95,6 +95,8 @@ research/配下の更新時にX向きと判断したAI動向ネタ。
 
 > **📅 2026-10-22 06〜07時台（`x-morning-brief`・木曜）：追記1件（`research-20261022-01`＝Claude Duet）→ 下書き（自作の朝ブリーフ×Duet）は盲検不合格（「Claude Duet」「ブリーフ」が3人とも通じない）＝キュー投入なし。**`research-20261021-01`（ChatGPTのチャットのロック・本人の画面で未確認）は期限（〜10/23）内だが下書きなし
 
+> **📅 2026-12-24 06時台（`x-morning-brief`・木曜）：追記0件。**Claude Code 2.1.357は不具合の修正のみ・Claude Codeを作った人の使い方12個（12/24・製品の変更ではない）＝記録のみ。期限内の生存行は`research-20261222-01`（〜12/25）
+
 > **📅 2026-12-15 06〜07時台（`x-morning-brief`・火曜）：追記1件（`research-20261215-01`＝ChatGPTのChatとWorkのタブが1つに・12/14）＝本人の画面で未確認のため下書きなし。Claude Code 2.1.347（保存したメモリを読まずに上書きする不具合の修正など）・Claudeのチャットの新機能（プロジェクトへの移動・ホーム画面のウィジェット）・GeminiとSkydive＝記録のみ**
 
 > **📅 2026-12-04 06〜07時台（`x-morning-brief`・金曜）：追記1件（`research-20261204-01`＝Search Consoleの生成AIレポートにクリック数とCTR・12/1発表・金曜のフル版で拾った）。Claude Code 2.1.335・2.1.336（リモートMCPをコネクターに追加・Enterprise Admin Console向け中心）・Claude Appsの組織向け3件・claude.com/blogのIDC調査（企業向け・Anthropic出資）・ChatGPT／Gemini差分なし＝採用基準外で記録のみ。期限内の生存行は`research-20261202-01`（期限12/4＝今日まで・本人の画面で未確認）**

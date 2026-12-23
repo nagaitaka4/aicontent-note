@@ -40,7 +40,7 @@
 
 **ほかの記事**：旧題のリンクをWPとMDで直した＝no.72（1か所）・no.58（2か所）
 
-**アイキャッチ**：旧画像（ChatGPT WorkとClaude Codeの2つの比較）のまま。プロンプトは`operations/structure-drafts/chatgpt-work-claude-code-comparison-eyecatch-prompt.md`。生成後に差し替える
+**アイキャッチ**：2026-12-23に差し替え済み（media 1417・旧750・alt更新・公開ページとog:imageで確認）。2回目の生成で採用。経緯は`operations/structure-drafts/chatgpt-work-claude-code-comparison-eyecatch-prompt.md`
 
 **次の判定**：2027-01-22以降のGSC（12/22〜の約1か月）。見る語＝`chatgpt codex 違い`・`chatgpt work codex 違い`・`codex claude code 違い`・`chatgpt work claude code 比較`
 

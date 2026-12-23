@@ -9,7 +9,7 @@ url: https://aicontent-note.com/chatgpt-work-claude-code-comparison/
 slug: chatgpt-work-claude-code-comparison
 status: published
 description: 1回で仕上げる資料づくりはChatGPTのWork、同じフォルダで続ける作業はCodexかClaude Codeが向いています。3つの違いと作業別の選び方、12月からWorkのタブが無くなった後の使い方、同じフォルダを両方で開いた結果をまとめました。
-eyecatch_alt: ChatGPT Workと書かれた左側とClaude Codeと書かれた右側の間で、どちらを選ぶか考える人のイラスト
+eyecatch_alt: 3枚のカードが並ぶ大きな板を前に、資料を抱えた男性とフォルダを抱えた女性が、作業に合う道具を選んでいるイラスト
 eyecatch: eyecatch_0056.png
 category: AIとコンテンツの実務
 tags: ChatGPT Work,Codex,Claude Code,AIエージェント,比較

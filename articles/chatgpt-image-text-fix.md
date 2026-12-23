@@ -9,7 +9,7 @@ slug: chatgpt-image-text-fix
 status: draft
 description: ChatGPTの画像で文字がおかしいときは、直す場所と正しい文字だけを伝えて、出し直してもらいます。それでも直らない字は、消して上から打ち直せば、画像はそのまま使えます。言葉を替えたときに頼んだ文と、崩れた字を直した前後の画像、次から字を崩さない頼み方も載せます。
 eyecatch: eyecatch_0110.png
-eyecatch_alt:
+eyecatch_alt: 赤い地に「ChatGPTの画像で文字がおかしいときの直し方」の題を置き、左に、額の中の点線で囲んだ赤い「字」を、大きな鉛筆を持つ男性と消しゴムを抱えた女性が直しているイラスト
 category: 継続できる運用設計
 tags: ChatGPT,画像生成,アイキャッチ,プロンプト
 ---

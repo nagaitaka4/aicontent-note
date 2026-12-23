@@ -5,6 +5,17 @@
 
 ---
 
+## [2026-12-24] 調査結果（デイリー・木曜）
+
+#### 【デイリー】2026-12-24
+
+- **製品の新しい変更：差分なし**。Claude Code 2.1.357（npm 12/23 02:55 UTC）は`Bug fixes and reliability improvements`のみ／[changelog](https://claude.com/changelog)は12/22（Projectsどうしのメッセージ）が最新／[claude.com/blog](https://claude.com/blog)・[anthropic.com/news](https://www.anthropic.com/news)は12/21が最新
+- **Claude Codeを作ったBoris Chernyが、今の自分の使い方12個を公開（日本時間12/24 4:36・7時前で105.5万表示・いいね1.7万）**：[投稿](https://x.com/bcherny/status/2135821781680509089)。作業の95%はProjects・5%はTag／全部クラウドで動かす／確認はオートモード／AIに自分の仕事を確かめる手段を渡す（1年前と変わらず効くと書いている）／細かく指図しすぎない、など。⚠️ 各項目は冒頭だけ読んだ（続きは「さらに表示」の中）。製品の変更ではなく本人の使い方の紹介＝軸②に採らない。英語の元投稿なので写す元にも使っていない
+- Claudeのウィジェット（iPhone・Android）の追加機能：@claudeai 12/24（検索結果の冒頭だけ読んだ・公式のページでは未確認）＝ブログ運用に関わらない
+- @ClaudeDevs：プロフィールは未確認（仮ラベル）。検索に出た12/24の投稿は12/22のProjectsの件と同じ
+
+---
+
 ## [2026-12-23] 調査結果（デイリー・水曜）
 
 #### 【デイリー】2026-12-23

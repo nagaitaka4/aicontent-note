@@ -4,6 +4,14 @@
 
 ---
 
+## [2026-12-24] 調査結果（デイリー・木曜）
+
+#### 【デイリー】2026-12-24
+
+- 差分なし。ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）は12/22のdotの会議機能が最新（12/18・12/17の見出しは読んだが、後足しの有無は1件ずつ照合していない）／OpenAI（[RSS](https://openai.com/news/rss.xml)）は12/23「Animating worlds」（題だけ確認）／Gemini（[リリースノート](https://gemini.google/release-notes/)）は2026.12.15が最新
+
+---
+
 ## [2026-12-23] 調査結果（デイリー・水曜）
 
 #### 【デイリー】2026-12-23

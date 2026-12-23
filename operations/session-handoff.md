@@ -8,6 +8,7 @@
 
 0. **▶ 次は：①no.56の新しいアイキャッチの差し替え（本人が生成して「ダウンロードにある」と言ったら、1200×630に整えて`images/eyecatch_0056.png`を置き換え、post 749のfeatured_mediaとaltを変える） ②新TOP10 #1「ChatGPTの画像で文字がおかしいときの直し方」（新規）の材料シートと構成案から**
    - ✅ 2026-12-22 17:56：**no.56の全面改稿をWPに反映**（post 749・URL維持・題「ChatGPT WorkとCodex、Claude Codeの違い」・画像1413）。レビューは構成案1回・本文2回で「必ず直す」0件。記録＝`operations/rewrite-log.md`。アイキャッチは旧画像のまま
+   - ⏳ 2026-12-23：no.56のアイキャッチ1回目は不採用（絵のタッチが参考画像と違う＝CCが輪郭約3px・つなげると逆の指定をしていた）。**2回目のプロンプトを渡して生成待ち**（添付3枚＝`~/Desktop/アイキャッチ添付/no56_2回目_*`・`cb no56-eyecatch-prompt2`）。経緯＝`operations/structure-drafts/chatgpt-work-claude-code-comparison-eyecatch-prompt.md`。良ければ`knowledge/eyecatch-rules.md`の改善候補（拡大して測る）を型に入れるか聞く
    - ✅ **立て直しの方針は12/22 17:41に本人が了承（「始めていい」）**。`rules/task-management.md`「テーマの出どころ」に反映済み（11/11の「製品名が無い題を優先」は外した）
    - 気づき（未対応）：`AGENTS.md`は8/12から更新が無く、`CLAUDE.md`とずれている。Codexでこのリポジトリを触るなら先にそろえる
    - 本人（12/22 15:41）「AIに聞いてどうにでもなる話で、読む人はゼロ」「0の日が多くなっている」「これではメディアを続ける意味ない」→数字で確かめて事実だった（4週112→91クリック・0の日0→4）。詳細＝`operations/site-status.md` 2026-12-22

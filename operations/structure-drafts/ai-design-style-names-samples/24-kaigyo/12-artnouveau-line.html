@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 800px; overflow: hidden; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", "MS PMincho", serif;
+    color: #2f4a3a;
+    background: #efe4c8;
+  }
+  .page {
+    position: relative;
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 700px 420px at 600px 120px, rgba(255, 244, 214, 0.95), rgba(255, 244, 214, 0) 70%),
+      radial-gradient(ellipse 900px 500px at 600px 800px, rgba(196, 160, 98, 0.18), rgba(196, 160, 98, 0) 70%),
+      linear-gradient(#f4ead2, #ebdfc2);
+  }
+  .frame { position: absolute; inset: 0; width: 1200px; height: 800px; }
+  .halo { position: absolute; left: 340px; top: 18px; width: 520px; height: 200px; }
+
+  .shop {
+    position: absolute; left: 0; right: 0; top: 40px;
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 0.4em;
+    padding-left: 0.4em;
+    color: #8a6a2e;
+    white-space: nowrap;
+  }
+  h1 {
+    position: absolute; left: 0; right: 0; top: 76px;
+    text-align: center;
+    font-size: 60px;
+    line-height: 1;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    padding-left: 0.12em;
+    color: #2f4a3a;
+    white-space: nowrap;
+    text-shadow: 0 1px 0 #fff7e3;
+  }
+  .divider { position: absolute; left: 420px; top: 146px; width: 360px; height: 24px; }
+  .lead {
+    position: absolute; left: 0; right: 0; top: 178px;
+    text-align: center;
+    font-size: 20px;
+    letter-spacing: 0.08em;
+    color: #4a4030;
+    white-space: nowrap;
+  }
+
+  .menu {
+    position: absolute; left: 80px; top: 228px;
+    width: 1040px; height: 420px;
+    display: flex; gap: 40px;
+  }
+  .card {
+    position: relative;
+    width: 320px; height: 420px;
+    border: 2px solid #b8893a;
+    border-radius: 160px 160px 18px 18px;
+    background:
+      radial-gradient(circle 150px at 160px 150px, #fffaf0, rgba(255, 250, 240, 0) 100%),
+      #f7efdb;
+    box-shadow: 0 6px 18px rgba(80, 60, 20, 0.12);
+    text-align: center;
+  }
+  .card::before {
+    content: "";
+    position: absolute; inset: 8px;
+    border: 1px solid rgba(47, 74, 58, 0.55);
+    border-radius: 152px 152px 12px 12px;
+    pointer-events: none;
+  }
+  .card .art { display: block; margin: 52px auto 0; width: 200px; height: 150px; }
+  .card .orn { display: block; margin: 18px auto 0; width: 180px; height: 16px; }
+  .card .name {
+    margin-top: 14px;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+    color: #2f4a3a;
+    font-weight: 600;
+  }
+  .card .price {
+    margin-top: 10px;
+    font-size: 26px;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    color: #a5532f;
+  }
+
+  .cta {
+    position: absolute; left: 0; right: 0; top: 676px;
+    display: flex; justify-content: center; align-items: center; gap: 18px;
+  }
+  .cta svg { width: 150px; height: 30px; }
+  .btn {
+    display: inline-block;
+    width: 320px; height: 60px;
+    line-height: 56px;
+    border: 2px solid #c9a052;
+    border-radius: 30px;
+    background: linear-gradient(#3a5a47, #2a4234);
+    color: #f6ecd2;
+    font-family: inherit;
+    font-size: 22px;
+    letter-spacing: 0.3em;
+    padding-left: 0.3em;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    box-shadow: 0 0 0 4px #f1e6cb, 0 0 0 5px #b8893a, 0 6px 14px rgba(40, 50, 30, 0.25);
+    cursor: pointer;
+  }
+  .btn:hover { background: linear-gradient(#456a54, #304b3c); }
+  .btn:focus-visible { outline: 3px solid #a5532f; outline-offset: 6px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- 装飾フレーム -->
+  <svg class="frame" viewBox="0 0 1200 800" aria-hidden="true">
+    <defs>
+      <g id="corner">
+        <path d="M28 230 C28 130 64 66 136 46 C176 35 206 40 236 28" fill="none" stroke="#2f4a3a" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M28 170 C56 160 70 132 66 104 C62 80 78 64 100 66 C120 68 124 90 108 98 C96 104 86 94 92 86" fill="none" stroke="#b8893a" stroke-width="2" stroke-linecap="round"/>
+        <path d="M150 28 C140 52 118 60 96 54" fill="none" stroke="#b8893a" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M0 0 C8 -10 24 -10 32 0 C24 10 8 10 0 0Z" transform="translate(128 52) rotate(-24)" fill="#6b7d4f"/>
+        <path d="M0 0 C8 -9 22 -9 30 0 C22 9 8 9 0 0Z" transform="translate(40 150) rotate(-74)" fill="#6b7d4f"/>
+        <path d="M0 0 C7 -8 18 -8 24 0 C18 8 7 8 0 0Z" transform="translate(176 38) rotate(-12)" fill="#8a9a68"/>
+        <g transform="translate(52 52)">
+          <ellipse cx="0" cy="-10" rx="6" ry="10" fill="#c98a6a"/>
+          <ellipse cx="0" cy="-10" rx="6" ry="10" fill="#c98a6a" transform="rotate(72)"/>
+          <ellipse cx="0" cy="-10" rx="6" ry="10" fill="#c98a6a" transform="rotate(144)"/>
+          <ellipse cx="0" cy="-10" rx="6" ry="10" fill="#c98a6a" transform="rotate(216)"/>
+          <ellipse cx="0" cy="-10" rx="6" ry="10" fill="#c98a6a" transform="rotate(288)"/>
+          <circle r="5" fill="#d9b25a" stroke="#8a6a2e" stroke-width="1"/>
+        </g>
+      </g>
+      <g id="vine">
+        <path d="M0 0 C14 40 -14 80 0 120 C14 160 -14 200 0 240" fill="none" stroke="#6b7d4f" stroke-width="2" stroke-linecap="round"/>
+        <path d="M0 0 C7 -8 18 -8 24 0 C18 8 7 8 0 0Z" transform="translate(4 50) rotate(-30)" fill="#6b7d4f"/>
+        <path d="M0 0 C7 -8 18 -8 24 0 C18 8 7 8 0 0Z" transform="translate(-4 110) rotate(210)" fill="#8a9a68"/>
+        <path d="M0 0 C7 -8 18 -8 24 0 C18 8 7 8 0 0Z" transform="translate(4 170) rotate(-30)" fill="#6b7d4f"/>
+        <circle cx="0" cy="240" r="5" fill="#d9b25a" stroke="#8a6a2e" stroke-width="1"/>
+        <circle cx="0" cy="0" r="4" fill="#c98a6a"/>
+      </g>
+    </defs>
+    <rect x="16" y="16" width="1168" height="768" rx="10" fill="none" stroke="#b8893a" stroke-width="2"/>
+    <rect x="26" y="26" width="1148" height="748" rx="6" fill="none" stroke="#2f4a3a" stroke-width="1" opacity="0.6"/>
+    <use href="#corner"/>
+    <use href="#corner" transform="translate(1200 0) scale(-1 1)"/>
+    <use href="#corner" transform="translate(0 800) scale(1 -1)"/>
+    <use href="#corner" transform="translate(1200 800) scale(-1 -1)"/>
+    <use href="#vine" transform="translate(50 290)"/>
+    <use href="#vine" transform="translate(1150 290) scale(-1 1)"/>
+  </svg>
+
+  <!-- 見出し背後の光輪 -->
+  <svg class="halo" viewBox="0 0 520 200" aria-hidden="true">
+    <path d="M120 170 A140 140 0 0 1 400 170" fill="none" stroke="#d9b25a" stroke-width="44" stroke-dasharray="2 9" opacity="0.35"/>
+    <path d="M96 170 A164 164 0 0 1 424 170" fill="none" stroke="#b8893a" stroke-width="1.5" opacity="0.6"/>
+    <path d="M150 170 A110 110 0 0 1 370 170" fill="none" stroke="#b8893a" stroke-width="1" opacity="0.5"/>
+  </svg>
+
+  <div class="shop">カフェ ひだまり</div>
+  <h1>冬の新メニュー</h1>
+
+  <svg class="divider" viewBox="0 0 360 24" aria-hidden="true">
+    <path d="M20 12 C60 12 100 4 150 12" fill="none" stroke="#b8893a" stroke-width="1.6"/>
+    <path d="M340 12 C300 12 260 4 210 12" fill="none" stroke="#b8893a" stroke-width="1.6"/>
+    <path d="M20 12 C10 12 8 4 14 3 C20 2 20 9 16 9" fill="none" stroke="#b8893a" stroke-width="1.4"/>
+    <path d="M340 12 C350 12 352 4 346 3 C340 2 340 9 344 9" fill="none" stroke="#b8893a" stroke-width="1.4"/>
+    <path d="M180 2 L190 12 L180 22 L170 12Z" fill="#a5532f"/>
+    <circle cx="156" cy="12" r="3" fill="#6b7d4f"/>
+    <circle cx="204" cy="12" r="3" fill="#6b7d4f"/>
+  </svg>
+
+  <p class="lead">寒い日に、ゆっくり温まる3品です。</p>
+
+  <div class="menu">
+    <!-- 商品1 -->
+    <div class="card">
+      <svg class="art" viewBox="0 0 200 150" aria-hidden="true">
+        <path d="M84 46 C74 34 94 26 84 12" fill="none" stroke="#8a9a68" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        <path d="M104 44 C94 32 114 24 104 8" fill="none" stroke="#8a9a68" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        <ellipse cx="100" cy="130" rx="72" ry="12" fill="#e7d6b0" stroke="#b8893a" stroke-width="1.5"/>
+        <path d="M146 74 C174 70 174 108 140 106" fill="none" stroke="#2f4a3a" stroke-width="4" stroke-linecap="round"/>
+        <path d="M50 62 L150 62 C150 102 132 126 100 126 C68 126 50 102 50 62Z" fill="#fbf4e4" stroke="#2f4a3a" stroke-width="2"/>
+        <path d="M54 84 C80 92 120 92 147 84" fill="none" stroke="#b8893a" stroke-width="2"/>
+        <path d="M58 96 C70 90 78 104 90 98 C102 92 110 106 122 100 C132 95 138 102 143 98" fill="none" stroke="#6b7d4f" stroke-width="1.4"/>
+        <ellipse cx="100" cy="62" rx="50" ry="10" fill="#c9945c" stroke="#2f4a3a" stroke-width="2"/>
+        <path d="M100 68 C90 60 92 54 98 56 C100 57 100 58 100 59 C100 58 100 57 102 56 C108 54 110 60 100 68Z" fill="#f5e6c8"/>
+        <path d="M128 52 C128 40 156 40 156 52 C156 62 128 62 128 52Z" fill="#a5532f" stroke="#6e2f1a" stroke-width="1"/>
+        <path d="M132 52 C132 45 152 45 152 52 C152 57 132 57 132 52Z" fill="#f2dca8"/>
+        <circle cx="139" cy="51" r="1.4" fill="#5a3a20"/>
+        <circle cx="145" cy="51" r="1.4" fill="#5a3a20"/>
+        <path d="M142 42 C142 36 146 34 148 33" fill="none" stroke="#5a3a20" stroke-width="1.5"/>
+      </svg>
+      <svg class="orn" viewBox="0 0 180 16" aria-hidden="true">
+        <path d="M10 8 C40 8 60 2 84 8 M170 8 C140 8 120 2 96 8" fill="none" stroke="#b8893a" stroke-width="1.4"/>
+        <circle cx="90" cy="8" r="4" fill="#a5532f"/>
+      </svg>
+      <div class="name">焼きりんごのラテ</div>
+      <div class="price">620円</div>
+    </div>
+
+    <!-- 商品2 -->
+    <div class="card">
+      <svg class="art" viewBox="0 0 200 150" aria-hidden="true">
+        <ellipse cx="104" cy="128" rx="82" ry="14" fill="#e7d6b0" stroke="#b8893a" stroke-width="1.5"/>
+        <ellipse cx="104" cy="128" rx="66" ry="9" fill="none" stroke="#6b7d4f" stroke-width="1" opacity="0.6"/>
+        <polygon points="176,92 160,64 160,96 176,124" fill="#d8c193" stroke="#2f4a3a" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="36,96 176,92 176,124 36,126" fill="#f2e2bc" stroke="#2f4a3a" stroke-width="1.5" stroke-linejoin="round"/>
+        <polygon points="36,96 176,92 176,100 36,103" fill="#9c6b45"/>
+        <polygon points="36,117 176,115 176,124 36,126" fill="#8a5a3a"/>
+        <polygon points="36,96 160,64 176,92" fill="#a8744a" stroke="#2f4a3a" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M70 90 C90 80 120 76 150 74" fill="none" stroke="#c99a6e" stroke-width="1.2" opacity="0.8"/>
+        <ellipse cx="128" cy="76" rx="12" ry="6" fill="#fbf4e4" stroke="#b8893a" stroke-width="1"/>
+        <path d="M122 74 C126 66 132 66 134 74" fill="#fbf4e4" stroke="#b8893a" stroke-width="1"/>
+        <path d="M0 0 C6 -7 15 -7 20 0 C15 7 6 7 0 0Z" transform="translate(134 70) rotate(-40)" fill="#6b7d4f"/>
+      </svg>
+      <svg class="orn" viewBox="0 0 180 16" aria-hidden="true">
+        <path d="M10 8 C40 8 60 2 84 8 M170 8 C140 8 120 2 96 8" fill="none" stroke="#b8893a" stroke-width="1.4"/>
+        <circle cx="90" cy="8" r="4" fill="#a5532f"/>
+      </svg>
+      <div class="name">ほうじ茶のチーズケーキ</div>
+      <div class="price">540円</div>
+    </div>
+
+    <!-- 商品3 -->
+    <div class="card">
+      <svg class="art" viewBox="0 0 200 150" aria-hidden="true">
+        <path d="M82 46 C72 34 92 26 82 12" fill="none" stroke="#8a9a68" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        <path d="M112 44 C102 32 122 24 112 8" fill="none" stroke="#8a9a68" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+        <ellipse cx="100" cy="134" rx="74" ry="10" fill="#e7d6b0" stroke="#b8893a" stroke-width="1.5"/>
+        <path d="M34 68 L166 68 C166 108 138 130 100 130 C62 130 34 108 34 68Z" fill="#3a5a47" stroke="#2f4a3a" stroke-width="2"/>
+        <path d="M42 88 C60 98 70 82 86 92 C100 100 110 84 124 92 C138 100 148 86 158 90" fill="none" stroke="#d9b25a" stroke-width="1.6"/>
+        <path d="M56 108 C80 116 120 116 144 108" fill="none" stroke="#d9b25a" stroke-width="1"/>
+        <ellipse cx="100" cy="68" rx="66" ry="14" fill="#d9b57a" stroke="#b8893a" stroke-width="2"/>
+        <path d="M70 70 C80 62 96 76 108 68 C118 62 128 70 134 68" fill="none" stroke="#fbf4e4" stroke-width="2" stroke-linecap="round"/>
+        <g transform="translate(74 62)">
+          <path d="M0 4 C0 -6 20 -6 20 4Z" fill="#8a5a3a"/>
+          <rect x="7" y="3" width="6" height="7" rx="2" fill="#efe0c0"/>
+        </g>
+        <g transform="translate(112 64)">
+          <path d="M0 4 C0 -5 16 -5 16 4Z" fill="#a0704a"/>
+          <rect x="5.5" y="3" width="5" height="6" rx="2" fill="#efe0c0"/>
+        </g>
+        <circle cx="98" cy="64" r="1.8" fill="#6b7d4f"/>
+        <circle cx="104" cy="72" r="1.6" fill="#6b7d4f"/>
+        <circle cx="92" cy="73" r="1.4" fill="#6b7d4f"/>
+      </svg>
+      <svg class="orn" viewBox="0 0 180 16" aria-hidden="true">
+        <path d="M10 8 C40 8 60 2 84 8 M170 8 C140 8 120 2 96 8" fill="none" stroke="#b8893a" stroke-width="1.4"/>
+        <circle cx="90" cy="8" r="4" fill="#a5532f"/>
+      </svg>
+      <div class="name">きのこのポタージュ</div>
+      <div class="price">680円</div>
+    </div>
+  </div>
+
+  <div class="cta">
+    <svg viewBox="0 0 150 30" aria-hidden="true">
+      <path d="M4 15 C40 15 70 4 110 15 C124 19 136 15 146 15" fill="none" stroke="#b8893a" stroke-width="1.6"/>
+      <path d="M0 0 C6 -7 15 -7 20 0 C15 7 6 7 0 0Z" transform="translate(70 10) rotate(-20)" fill="#6b7d4f"/>
+      <circle cx="4" cy="15" r="3" fill="#a5532f"/>
+    </svg>
+    <a class="btn" href="#">席を予約する</a>
+    <svg viewBox="0 0 150 30" aria-hidden="true">
+      <g transform="translate(150 0) scale(-1 1)">
+        <path d="M4 15 C40 15 70 4 110 15 C124 19 136 15 146 15" fill="none" stroke="#b8893a" stroke-width="1.6"/>
+        <path d="M0 0 C6 -7 15 -7 20 0 C15 7 6 7 0 0Z" transform="translate(70 10) rotate(-20)" fill="#6b7d4f"/>
+        <circle cx="4" cy="15" r="3" fill="#a5532f"/>
+      </g>
+    </svg>
+  </div>
+
+</div>
+</body>
+</html>

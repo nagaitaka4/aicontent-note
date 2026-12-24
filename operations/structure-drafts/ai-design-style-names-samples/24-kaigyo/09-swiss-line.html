@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+    background: #f4f2ee;
+    color: #111;
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", Meiryo, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .nowrap { white-space: nowrap; word-break: keep-all; }
+
+  .page {
+    position: relative;
+    width: 1200px;
+    height: 800px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 24px;
+    padding: 56px 60px 60px;
+  }
+
+  /* 左カラム */
+  .main {
+    grid-column: 1 / 8;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+  .shop {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    padding-bottom: 14px;
+    border-bottom: 3px solid #111;
+  }
+  h1 {
+    margin-top: 64px;
+    font-size: 84px;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    margin-top: 24px;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+  }
+
+  .menu {
+    list-style: none;
+    margin-top: 48px;
+    border-top: 1px solid #111;
+  }
+  .menu li {
+    display: grid;
+    grid-template-columns: 24px 1fr auto;
+    align-items: center;
+    column-gap: 20px;
+    height: 72px;
+    border-bottom: 1px solid #111;
+  }
+  .menu .mark {
+    width: 14px;
+    height: 14px;
+    background: #d7261e;
+  }
+  .menu li:nth-child(2) .mark { background: #111; }
+  .menu li:nth-child(3) .mark { background: #111; border-radius: 50%; }
+  .menu .name {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+  }
+  .menu .price {
+    font-size: 26px;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .cta {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 320px;
+    height: 64px;
+    padding: 0 24px;
+    background: #d7261e;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .cta svg { flex: none; }
+  .cta:hover { background: #111; }
+
+  /* 右カラム：幾何学的なビジュアル */
+  .visual {
+    grid-column: 8 / 13;
+    position: relative;
+    height: 100%;
+    background: #d7261e;
+  }
+  .visual svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <section class="main">
+      <p class="shop nowrap">カフェ ひだまり</p>
+      <h1 class="nowrap">冬の新メニュー</h1>
+      <p class="lead nowrap">寒い日に、ゆっくり温まる3品です。</p>
+
+      <ul class="menu">
+        <li>
+          <span class="mark"></span>
+          <span class="name nowrap">焼きりんごのラテ</span>
+          <span class="price nowrap">620円</span>
+        </li>
+        <li>
+          <span class="mark"></span>
+          <span class="name nowrap">ほうじ茶のチーズケーキ</span>
+          <span class="price nowrap">540円</span>
+        </li>
+        <li>
+          <span class="mark"></span>
+          <span class="name nowrap">きのこのポタージュ</span>
+          <span class="price nowrap">680円</span>
+        </li>
+      </ul>
+
+      <button class="cta nowrap" type="button">
+        席を予約する
+        <svg width="28" height="16" viewBox="0 0 28 16" aria-hidden="true">
+          <path d="M0 8 H25 M18 1 L26 8 L18 15" fill="none" stroke="#fff" stroke-width="2.5"/>
+        </svg>
+      </button>
+    </section>
+
+    <aside class="visual" aria-hidden="true">
+      <svg viewBox="0 0 436 684" preserveAspectRatio="xMidYMid slice">
+        <!-- グリッド線 -->
+        <g stroke="#fff" stroke-opacity="0.35" stroke-width="1">
+          <line x1="0" y1="228" x2="436" y2="228"/>
+          <line x1="0" y1="456" x2="436" y2="456"/>
+          <line x1="218" y1="0" x2="218" y2="684"/>
+        </g>
+
+        <!-- 焼きりんごのラテ：カップと湯気 -->
+        <g transform="translate(60 52)">
+          <rect x="0" y="40" width="110" height="120" fill="#fff"/>
+          <path d="M110 70 h22 a22 22 0 0 1 0 44 h-22" fill="none" stroke="#fff" stroke-width="12"/>
+          <circle cx="55" cy="74" r="22" fill="#d7261e"/>
+          <rect x="53" y="44" width="4" height="12" fill="#111"/>
+          <path d="M30 0 v26 M55 -8 v26 M80 0 v26" stroke="#fff" stroke-width="4"/>
+        </g>
+
+        <!-- ほうじ茶のチーズケーキ：三角のピース -->
+        <g transform="translate(250 290)">
+          <polygon points="0,130 150,130 150,20" fill="#111"/>
+          <polygon points="0,130 150,20 150,40 18,130" fill="#f4f2ee"/>
+          <rect x="0" y="130" width="150" height="14" fill="#fff"/>
+        </g>
+
+        <!-- きのこのポタージュ：器ときのこ -->
+        <g transform="translate(40 500)">
+          <path d="M0 40 h170 a85 85 0 0 1 -170 0 z" fill="#fff"/>
+          <rect x="0" y="34" width="170" height="10" fill="#111"/>
+          <path d="M100 30 a26 22 0 0 1 52 0 z" fill="#111"/>
+          <rect x="120" y="30" width="12" height="18" fill="#111"/>
+        </g>
+
+        <!-- 太陽（ひだまり） -->
+        <circle cx="350" cy="120" r="56" fill="#fff"/>
+        <circle cx="350" cy="120" r="56" fill="none" stroke="#111" stroke-width="2" transform="translate(14 14)"/>
+
+        <!-- アクセント -->
+        <rect x="250" y="560" width="140" height="8" fill="#111"/>
+        <rect x="250" y="584" width="90" height="8" fill="#fff"/>
+        <circle cx="30" cy="330" r="10" fill="#111"/>
+      </svg>
+    </aside>
+  </div>
+</body>
+</html>

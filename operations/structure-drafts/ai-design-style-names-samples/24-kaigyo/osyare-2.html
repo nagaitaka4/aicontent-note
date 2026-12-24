@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 800px; overflow: hidden; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+    color: #3b2a22;
+    background: #f4ece1;
+    position: relative;
+  }
+
+  /* 背景の装飾 */
+  .bg-sun {
+    position: absolute;
+    left: -180px; top: -200px;
+    width: 620px; height: 620px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #f7d9a8 0%, #f4e2c4 45%, rgba(244,236,225,0) 70%);
+  }
+  .bg-panel {
+    position: absolute;
+    right: 0; top: 0;
+    width: 760px; height: 800px;
+    background: #6e3b2e;
+    border-top-left-radius: 380px 400px;
+  }
+  .bg-panel::after {
+    content: "";
+    position: absolute;
+    inset: 24px 24px 24px 24px;
+    border: 1px solid rgba(244,226,196,.25);
+    border-top-left-radius: 356px 376px;
+  }
+  .snow { position: absolute; opacity: .55; }
+
+  /* 店名 */
+  .brand {
+    position: absolute;
+    left: 80px; top: 64px;
+    display: flex; align-items: center; gap: 14px;
+    font-size: 20px;
+    letter-spacing: .3em;
+  }
+
+  /* 左のテキスト */
+  .intro {
+    position: absolute;
+    left: 80px; top: 250px;
+    width: 400px;
+  }
+  .intro .line {
+    width: 48px; height: 2px;
+    background: #c0703f;
+    margin-bottom: 28px;
+  }
+  .intro h1 {
+    font-size: 54px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    line-height: 1.3;
+  }
+  .intro p {
+    margin-top: 28px;
+    font-size: 18px;
+    line-height: 2;
+    letter-spacing: .08em;
+    color: #6a5246;
+  }
+  .reserve {
+    margin-top: 56px;
+    display: inline-flex; align-items: center; gap: 16px;
+    padding: 20px 40px;
+    font-family: inherit;
+    font-size: 18px;
+    letter-spacing: .2em;
+    color: #fbf4ea;
+    background: #c0703f;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(110,59,46,.28);
+  }
+  .reserve:hover { background: #a85d31; }
+  .reserve:focus-visible { outline: 3px solid #3b2a22; outline-offset: 4px; }
+  .reserve svg { display: block; }
+
+  /* 商品カード */
+  .menu {
+    position: absolute;
+    right: 72px; top: 170px;
+    display: flex; gap: 24px;
+    list-style: none;
+  }
+  .card {
+    width: 210px; height: 520px;
+    background: #fbf4ea;
+    border-radius: 105px 105px 16px 16px;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 28px 12px 36px;
+    box-shadow: 0 18px 36px rgba(30,12,6,.3);
+  }
+  .card:nth-child(2) { transform: translateY(40px); }
+  .art {
+    width: 186px; height: 186px;
+    border-radius: 50%;
+    background: #f1e2cc;
+    display: flex; align-items: center; justify-content: center;
+  }
+  .num {
+    margin-top: 34px;
+    width: 1px; height: 60px;
+    background: #d8bfa3;
+  }
+  .name {
+    margin-top: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-align: center;
+    line-height: 1.6;
+  }
+  .price {
+    margin-top: auto;
+    font-size: 24px;
+    letter-spacing: .06em;
+    color: #c0703f;
+  }
+</style>
+</head>
+<body>
+  <div class="bg-sun" aria-hidden="true"></div>
+  <div class="bg-panel" aria-hidden="true"></div>
+
+  <!-- 雪の結晶 -->
+  <svg class="snow" style="left:520px;top:90px" width="34" height="34" viewBox="-20 -20 40 40" aria-hidden="true">
+    <g stroke="#6e3b2e" stroke-width="2" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="16"/><line x1="-14" y1="-8" x2="14" y2="8"/><line x1="-14" y1="8" x2="14" y2="-8"/>
+    </g>
+  </svg>
+  <svg class="snow" style="left:430px;top:640px" width="24" height="24" viewBox="-20 -20 40 40" aria-hidden="true">
+    <g stroke="#c0703f" stroke-width="2.5" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="16"/><line x1="-14" y1="-8" x2="14" y2="8"/><line x1="-14" y1="8" x2="14" y2="-8"/>
+    </g>
+  </svg>
+  <svg class="snow" style="right:90px;top:70px" width="30" height="30" viewBox="-20 -20 40 40" aria-hidden="true">
+    <g stroke="#f4e2c4" stroke-width="2" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="16"/><line x1="-14" y1="-8" x2="14" y2="8"/><line x1="-14" y1="8" x2="14" y2="-8"/>
+    </g>
+  </svg>
+  <svg class="snow" style="right:330px;top:110px" width="18" height="18" viewBox="-20 -20 40 40" aria-hidden="true">
+    <g stroke="#f4e2c4" stroke-width="3" stroke-linecap="round">
+      <line x1="0" y1="-16" x2="0" y2="16"/><line x1="-14" y1="-8" x2="14" y2="8"/><line x1="-14" y1="8" x2="14" y2="-8"/>
+    </g>
+  </svg>
+
+  <header class="brand">
+    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+      <circle cx="15" cy="15" r="7" fill="#c0703f"/>
+      <g stroke="#c0703f" stroke-width="2" stroke-linecap="round">
+        <line x1="15" y1="2" x2="15" y2="5"/><line x1="15" y1="25" x2="15" y2="28"/>
+        <line x1="2" y1="15" x2="5" y2="15"/><line x1="25" y1="15" x2="28" y2="15"/>
+        <line x1="5.8" y1="5.8" x2="7.9" y2="7.9"/><line x1="22.1" y1="22.1" x2="24.2" y2="24.2"/>
+        <line x1="5.8" y1="24.2" x2="7.9" y2="22.1"/><line x1="22.1" y1="7.9" x2="24.2" y2="5.8"/>
+      </g>
+    </svg>
+    カフェ ひだまり
+  </header>
+
+  <main>
+    <section class="intro">
+      <div class="line" aria-hidden="true"></div>
+      <h1>冬の新メニュー</h1>
+      <p>寒い日に、ゆっくり温まる3品です。</p>
+      <button class="reserve" type="button">
+        席を予約する
+        <svg width="22" height="12" viewBox="0 0 22 12" aria-hidden="true">
+          <path d="M0 6 H20 M15 1 L20 6 L15 11" fill="none" stroke="#fbf4ea" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </section>
+
+    <ul class="menu">
+      <!-- 焼きりんごのラテ -->
+      <li class="card">
+        <div class="art">
+          <svg width="140" height="140" viewBox="0 0 140 140" aria-hidden="true">
+            <path d="M58 34 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#c9a98a" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M76 36 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#c9a98a" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="68" cy="116" rx="52" ry="9" fill="#d9c2a5"/>
+            <path d="M30 50 H106 L98 108 Q97 114 90 114 H46 Q39 114 38 108 Z" fill="#fbf4ea" stroke="#6e3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M104 62 q20 0 18 18 q-2 16 -22 16" fill="none" stroke="#6e3b2e" stroke-width="2.5"/>
+            <ellipse cx="68" cy="50" rx="38" ry="7" fill="#d9a873" stroke="#6e3b2e" stroke-width="2.5"/>
+            <path d="M60 50 q8 -6 16 0 q-8 5 -16 0z" fill="#fbf4ea"/>
+            <!-- りんごの輪切り -->
+            <circle cx="68" cy="84" r="16" fill="#c0503a"/>
+            <circle cx="68" cy="84" r="12.5" fill="#f6dca8"/>
+            <path d="M68 76 l3 6 -3 6 -3 -6z" fill="#8a4a2a"/>
+            <path d="M68 66 q4 -6 10 -4 q-4 5 -10 4z" fill="#7b8a4a"/>
+          </svg>
+        </div>
+        <div class="num" aria-hidden="true"></div>
+        <p class="name">焼きりんごのラテ</p>
+        <p class="price">620円</p>
+      </li>
+
+      <!-- ほうじ茶のチーズケーキ -->
+      <li class="card">
+        <div class="art">
+          <svg width="140" height="140" viewBox="0 0 140 140" aria-hidden="true">
+            <ellipse cx="70" cy="112" rx="56" ry="10" fill="#d9c2a5"/>
+            <!-- 上面 -->
+            <path d="M26 66 L96 46 L120 62 L50 82 Z" fill="#8a5636" stroke="#6e3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+            <!-- 側面（右） -->
+            <path d="M50 82 L120 62 L120 92 L50 112 Z" fill="#e9cfa4" stroke="#6e3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M50 102 L120 82 L120 92 L50 112 Z" fill="#b07a4f"/>
+            <!-- 断面（左） -->
+            <path d="M26 66 L50 82 L50 112 L26 96 Z" fill="#f1dcb5" stroke="#6e3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M26 86 L50 102 L50 112 L26 96 Z" fill="#b07a4f"/>
+            <path d="M50 82 L120 62 L120 92 L50 112 Z" fill="none" stroke="#6e3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M26 66 L96 46 L120 62 L50 82 Z" fill="none" stroke="#6e3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+            <!-- 茶葉 -->
+            <path d="M80 50 q8 -10 16 -6 q-6 10 -16 6z" fill="#7b8a4a" stroke="#6e3b2e" stroke-width="1.5"/>
+            <circle cx="66" cy="64" r="2" fill="#5a3322"/>
+            <circle cx="82" cy="60" r="1.6" fill="#5a3322"/>
+            <circle cx="54" cy="70" r="1.6" fill="#5a3322"/>
+          </svg>
+        </div>
+        <div class="num" aria-hidden="true"></div>
+        <p class="name">ほうじ茶のチーズケーキ</p>
+        <p class="price">540円</p>
+      </li>
+
+      <!-- きのこのポタージュ -->
+      <li class="card">
+        <div class="art">
+          <svg width="140" height="140" viewBox="0 0 140 140" aria-hidden="true">
+            <path d="M54 40 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#c9a98a" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M82 40 q-6 -8 0 -16 q6 -8 0 -16" fill="none" stroke="#c9a98a" stroke-width="2.5" stroke-linecap="round"/>
+            <ellipse cx="70" cy="114" rx="50" ry="8" fill="#d9c2a5"/>
+            <path d="M18 64 H122 Q120 104 84 110 H56 Q20 104 18 64 Z" fill="#c0703f" stroke="#6e3b2e" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M26 80 Q70 92 114 80" fill="none" stroke="#fbf4ea" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+            <ellipse cx="70" cy="64" rx="52" ry="11" fill="#e8cf9f" stroke="#6e3b2e" stroke-width="2.5"/>
+            <path d="M44 64 q14 -6 28 0" fill="none" stroke="#fbf4ea" stroke-width="2" stroke-linecap="round"/>
+            <!-- きのこ -->
+            <rect x="80" y="50" width="8" height="12" rx="3" fill="#fbf4ea" stroke="#6e3b2e" stroke-width="2"/>
+            <path d="M72 52 Q84 34 96 52 Z" fill="#8a5636" stroke="#6e3b2e" stroke-width="2" stroke-linejoin="round"/>
+            <rect x="54" y="56" width="6" height="8" rx="2" fill="#fbf4ea" stroke="#6e3b2e" stroke-width="1.8"/>
+            <path d="M48 58 Q57 46 66 58 Z" fill="#b07a4f" stroke="#6e3b2e" stroke-width="1.8" stroke-linejoin="round"/>
+            <circle cx="98" cy="62" r="1.8" fill="#7b8a4a"/>
+            <circle cx="40" cy="66" r="1.8" fill="#7b8a4a"/>
+          </svg>
+        </div>
+        <div class="num" aria-hidden="true"></div>
+        <p class="name">きのこのポタージュ</p>
+        <p class="price">680円</p>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+    background: #f3f1ec;
+  }
+  body {
+    font-family: "Helvetica Neue", Helvetica, Arial, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    color: #111;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    width: 1200px;
+    height: 800px;
+    padding: 48px 56px;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-rows: auto 1fr auto;
+    column-gap: 24px;
+    position: relative;
+  }
+
+  /* Header */
+  .header {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding-bottom: 14px;
+    border-bottom: 3px solid #111;
+  }
+  .shop {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+  .header-mark {
+    width: 14px;
+    height: 14px;
+    background: #e30613;
+  }
+
+  /* Hero */
+  .hero {
+    grid-column: 1 / 8;
+    padding-top: 44px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  h1 {
+    font-size: 116px;
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+  }
+  h1 span { display: block; }
+  .lead {
+    margin-top: 28px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    padding-left: 16px;
+    border-left: 3px solid #e30613;
+  }
+  .btn {
+    margin-top: 32px;
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    background: #e30613;
+    color: #fff;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    padding: 20px 32px 20px 36px;
+    border: none;
+    cursor: pointer;
+  }
+  .btn:hover { background: #111; }
+  .btn svg { display: block; }
+
+  /* Visual */
+  .visual {
+    grid-column: 8 / 13;
+    position: relative;
+    padding-top: 44px;
+  }
+  .visual svg {
+    display: block;
+    width: 100%;
+    height: 400px;
+  }
+
+  /* Menu */
+  .item {
+    grid-column: span 4;
+    border-top: 3px solid #111;
+    padding-top: 18px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+  }
+  .item svg {
+    flex: 0 0 auto;
+    display: block;
+  }
+  .item-body {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .item-name {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+  }
+  .item-price {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: #e30613;
+    line-height: 1;
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="header">
+    <div class="shop">カフェ ひだまり</div>
+    <div class="header-mark" aria-hidden="true"></div>
+  </header>
+
+  <section class="hero">
+    <h1><span>冬の</span><span>新メニュー</span></h1>
+    <p class="lead">寒い日に、ゆっくり温まる3品です。</p>
+    <a class="btn" href="#">
+      席を予約する
+      <svg width="28" height="14" viewBox="0 0 28 14" aria-hidden="true">
+        <path d="M0 7 H25 M19 1 L26 7 L19 13" fill="none" stroke="#fff" stroke-width="2.5"/>
+      </svg>
+    </a>
+  </section>
+
+  <div class="visual" aria-hidden="true">
+    <svg viewBox="0 0 440 400" preserveAspectRatio="xMaxYMin meet">
+      <!-- grid lines -->
+      <line x1="0" y1="80" x2="440" y2="80" stroke="#111" stroke-width="1"/>
+      <line x1="0" y1="320" x2="440" y2="320" stroke="#111" stroke-width="1"/>
+      <line x1="120" y1="0" x2="120" y2="400" stroke="#111" stroke-width="1"/>
+      <!-- winter sun -->
+      <circle cx="290" cy="200" r="140" fill="#e30613"/>
+      <!-- black block -->
+      <rect x="60" y="260" width="120" height="120" fill="#111"/>
+      <!-- steam lines -->
+      <path d="M250 150 C 235 130, 265 110, 250 90" fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linecap="square"/>
+      <path d="M290 150 C 275 130, 305 110, 290 90" fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linecap="square"/>
+      <path d="M330 150 C 315 130, 345 110, 330 90" fill="none" stroke="#f3f1ec" stroke-width="6" stroke-linecap="square"/>
+      <!-- cup -->
+      <rect x="230" y="175" width="120" height="90" fill="#f3f1ec"/>
+      <path d="M350 192 h18 a22 22 0 0 1 0 44 h-18" fill="none" stroke="#f3f1ec" stroke-width="10"/>
+      <rect x="210" y="275" width="160" height="10" fill="#f3f1ec"/>
+      <!-- small squares -->
+      <rect x="20" y="20" width="40" height="40" fill="#e30613"/>
+      <rect x="400" y="350" width="24" height="24" fill="#111"/>
+    </svg>
+  </div>
+
+  <article class="item">
+    <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+      <rect x="14" y="22" width="36" height="42" fill="#111"/>
+      <path d="M50 30 h6 a9 9 0 0 1 0 18 h-6" fill="none" stroke="#111" stroke-width="5"/>
+      <circle cx="32" cy="14" r="10" fill="#e30613"/>
+      <rect x="31" y="0" width="3" height="6" fill="#111"/>
+    </svg>
+    <div class="item-body">
+      <h2 class="item-name">焼きりんごのラテ</h2>
+      <p class="item-price">620円</p>
+    </div>
+  </article>
+
+  <article class="item">
+    <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+      <polygon points="6,62 66,62 66,22" fill="#111"/>
+      <polygon points="6,62 66,22 66,30 6,66" fill="#e30613"/>
+      <rect x="6" y="62" width="60" height="6" fill="#e30613"/>
+    </svg>
+    <div class="item-body">
+      <h2 class="item-name">ほうじ茶のチーズケーキ</h2>
+      <p class="item-price">540円</p>
+    </div>
+  </article>
+
+  <article class="item">
+    <svg width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+      <path d="M6 36 H66 A30 30 0 0 1 6 36 Z" fill="#111"/>
+      <path d="M22 30 A14 14 0 0 1 50 30 Z" fill="#e30613"/>
+      <rect x="32" y="30" width="8" height="6" fill="#e30613"/>
+      <rect x="2" y="34" width="68" height="4" fill="#111"/>
+    </svg>
+    <div class="item-body">
+      <h2 class="item-name">きのこのポタージュ</h2>
+      <p class="item-price">680円</p>
+    </div>
+  </article>
+
+</div>
+</body>
+</html>

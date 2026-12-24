@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+  }
+
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    color: #3d2a22;
+    background: linear-gradient(135deg, #f6d9c4 0%, #e9b9a6 35%, #b9a3c9 70%, #8fa6cf 100%);
+    position: relative;
+  }
+
+  /* 背景の色の玉（静止） */
+  .orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(8px);
+  }
+  .orb.sun {
+    width: 380px; height: 380px;
+    top: -90px; left: -70px;
+    background: radial-gradient(circle at 40% 40%, #ffe7a8, #f8a96b 70%);
+    opacity: .9;
+  }
+  .orb.berry {
+    width: 300px; height: 300px;
+    bottom: -80px; left: 330px;
+    background: radial-gradient(circle at 40% 40%, #f7a3a0, #d96a74 75%);
+    opacity: .75;
+  }
+  .orb.sky {
+    width: 420px; height: 420px;
+    top: 120px; right: -120px;
+    background: radial-gradient(circle at 40% 40%, #c8d8ff, #7a86c8 75%);
+    opacity: .8;
+  }
+  .orb.small {
+    width: 140px; height: 140px;
+    top: 60px; left: 640px;
+    background: radial-gradient(circle at 40% 40%, #fff3d6, #f2c48a 80%);
+    opacity: .8;
+  }
+
+  /* 雪の粒 */
+  .snow {
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle, rgba(255,255,255,.9) 0 2px, transparent 3px),
+      radial-gradient(circle, rgba(255,255,255,.7) 0 1.5px, transparent 2.5px),
+      radial-gradient(circle, rgba(255,255,255,.6) 0 1px, transparent 2px);
+    background-size: 140px 140px, 90px 90px, 60px 60px;
+    background-position: 10px 20px, 40px 70px, 25px 5px;
+    opacity: .55;
+    pointer-events: none;
+  }
+
+  /* メインのガラス板 */
+  .panel {
+    position: absolute;
+    top: 50px; left: 60px;
+    width: 1080px; height: 700px;
+    padding: 48px 56px;
+    border-radius: 36px;
+    background: rgba(255, 255, 255, .22);
+    border: 1px solid rgba(255, 255, 255, .55);
+    box-shadow:
+      0 24px 60px rgba(80, 50, 70, .22),
+      inset 0 1px 0 rgba(255, 255, 255, .7);
+    backdrop-filter: blur(22px) saturate(140%);
+    -webkit-backdrop-filter: blur(22px) saturate(140%);
+    display: flex;
+    flex-direction: column;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 20px 10px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .35);
+    border: 1px solid rgba(255, 255, 255, .6);
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    width: fit-content;
+  }
+
+  .heading {
+    margin-top: 28px;
+    font-size: 54px;
+    font-weight: 800;
+    letter-spacing: .08em;
+    color: #3a2420;
+    text-shadow: 0 2px 12px rgba(255, 255, 255, .5);
+  }
+
+  .lead {
+    margin-top: 14px;
+    font-size: 19px;
+    letter-spacing: .06em;
+    color: #5a4038;
+  }
+
+  /* 商品カード */
+  .menu {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    flex: 1;
+  }
+
+  .card {
+    position: relative;
+    border-radius: 28px;
+    padding: 26px 26px 28px;
+    background: linear-gradient(160deg, rgba(255,255,255,.5), rgba(255,255,255,.18));
+    border: 1px solid rgba(255, 255, 255, .65);
+    box-shadow:
+      0 14px 34px rgba(80, 50, 70, .16),
+      inset 0 1px 0 rgba(255, 255, 255, .8);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .card::before {
+    content: "";
+    position: absolute;
+    top: -60px; left: -40px;
+    width: 180px; height: 120px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .35);
+    filter: blur(20px);
+  }
+
+  .illust {
+    position: relative;
+    width: 190px;
+    height: 170px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+  }
+  .illust svg { width: 170px; height: 150px; }
+
+  .card h2 {
+    position: relative;
+    margin-top: 16px;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-align: center;
+  }
+
+  .price {
+    position: relative;
+    margin-top: 14px;
+    padding: 6px 22px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .55);
+    border: 1px solid rgba(255, 255, 255, .8);
+    font-size: 20px;
+    font-weight: 700;
+    color: #a2483a;
+    letter-spacing: .04em;
+  }
+
+  footer {
+    margin-top: 36px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .reserve {
+    font-family: inherit;
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: .14em;
+    color: #fff;
+    padding: 18px 64px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, .7);
+    background: linear-gradient(135deg, rgba(214, 112, 86, .85), rgba(170, 90, 120, .85));
+    box-shadow:
+      0 12px 28px rgba(150, 70, 70, .32),
+      inset 0 1px 0 rgba(255, 255, 255, .5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    cursor: pointer;
+  }
+  .reserve:hover {
+    background: linear-gradient(135deg, rgba(200, 98, 74, .92), rgba(156, 78, 110, .92));
+  }
+  .reserve:focus-visible {
+    outline: 3px solid rgba(255, 255, 255, .95);
+    outline-offset: 4px;
+  }
+</style>
+</head>
+<body>
+  <div class="orb sun"></div>
+  <div class="orb small"></div>
+  <div class="orb sky"></div>
+  <div class="orb berry"></div>
+  <div class="snow"></div>
+
+  <main class="panel">
+    <header>
+      <div>
+        <div class="brand">
+          <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <circle cx="15" cy="15" r="7" fill="#f6a65a"/>
+            <g stroke="#f6a65a" stroke-width="2.2" stroke-linecap="round">
+              <line x1="15" y1="2" x2="15" y2="5"/>
+              <line x1="15" y1="25" x2="15" y2="28"/>
+              <line x1="2" y1="15" x2="5" y2="15"/>
+              <line x1="25" y1="15" x2="28" y2="15"/>
+              <line x1="5.8" y1="5.8" x2="7.9" y2="7.9"/>
+              <line x1="22.1" y1="22.1" x2="24.2" y2="24.2"/>
+              <line x1="5.8" y1="24.2" x2="7.9" y2="22.1"/>
+              <line x1="22.1" y1="7.9" x2="24.2" y2="5.8"/>
+            </g>
+          </svg>
+          カフェ ひだまり
+        </div>
+        <h1 class="heading">冬の新メニュー</h1>
+        <p class="lead">寒い日に、ゆっくり温まる3品です。</p>
+      </div>
+    </header>
+
+    <section class="menu">
+      <!-- 商品1 -->
+      <article class="card">
+        <div class="illust" style="background: radial-gradient(circle, rgba(255,220,180,.7), rgba(255,220,180,0) 70%);">
+          <svg viewBox="0 0 170 150" aria-hidden="true">
+            <path d="M70 30 q-8 -10 0 -20 M88 28 q-8 -10 0 -20" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round"/>
+            <ellipse cx="80" cy="130" rx="62" ry="10" fill="rgba(120,70,60,.18)"/>
+            <path d="M40 48 h80 l-8 74 a10 10 0 0 1 -10 9 h-44 a10 10 0 0 1 -10 -9 z" fill="#fff7ef" stroke="#e7c9b2" stroke-width="2"/>
+            <path d="M118 62 q24 0 24 22 q0 22 -28 22" fill="none" stroke="#fff7ef" stroke-width="9" stroke-linecap="round"/>
+            <path d="M118 62 q24 0 24 22 q0 22 -28 22" fill="none" stroke="#e7c9b2" stroke-width="2" stroke-linecap="round"/>
+            <ellipse cx="80" cy="50" rx="38" ry="8" fill="#c98b5e"/>
+            <path d="M58 50 q22 -10 44 0 q-22 8 -44 0" fill="#f3dcc2"/>
+            <circle cx="80" cy="88" r="15" fill="#d9534f"/>
+            <path d="M80 73 q-2 -6 2 -9" stroke="#6b4a2f" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M83 70 q8 -6 12 0 q-6 4 -12 0" fill="#7cb26a"/>
+            <circle cx="74" cy="84" r="3" fill="rgba(255,255,255,.6)"/>
+          </svg>
+        </div>
+        <h2>焼きりんごのラテ</h2>
+        <p class="price">620円</p>
+      </article>
+
+      <!-- 商品2 -->
+      <article class="card">
+        <div class="illust" style="background: radial-gradient(circle, rgba(230,200,160,.7), rgba(230,200,160,0) 70%);">
+          <svg viewBox="0 0 170 150" aria-hidden="true">
+            <ellipse cx="85" cy="122" rx="70" ry="14" fill="#fffaf3" stroke="#e8d4bf" stroke-width="2"/>
+            <ellipse cx="85" cy="128" rx="58" ry="6" fill="rgba(120,70,60,.12)"/>
+            <path d="M30 70 L120 46 L140 72 L140 112 L30 112 Z" fill="#f2deb8"/>
+            <path d="M30 70 L120 46 L140 72 L50 96 Z" fill="#9c6a45"/>
+            <path d="M50 96 L140 72 L140 112 L50 112 Z" fill="#f6e6c6"/>
+            <path d="M30 70 L50 96 L50 112 L30 112 Z" fill="#ead2a6"/>
+            <path d="M50 104 L140 82 L140 90 L50 112 Z" fill="#c99a6b" opacity=".55"/>
+            <path d="M44 106 L140 104 L140 112 L50 112 Z" fill="#b8865a"/>
+            <path d="M30 108 L50 112 L30 112 Z" fill="#a8794f"/>
+            <g fill="#6f8f4e">
+              <ellipse cx="96" cy="62" rx="7" ry="3.5" transform="rotate(-20 96 62)"/>
+              <ellipse cx="108" cy="60" rx="7" ry="3.5" transform="rotate(25 108 60)"/>
+            </g>
+            <circle cx="72" cy="72" r="2" fill="#6b4630"/>
+            <circle cx="86" cy="76" r="1.6" fill="#6b4630"/>
+            <circle cx="62" cy="80" r="1.6" fill="#6b4630"/>
+          </svg>
+        </div>
+        <h2>ほうじ茶のチーズケーキ</h2>
+        <p class="price">540円</p>
+      </article>
+
+      <!-- 商品3 -->
+      <article class="card">
+        <div class="illust" style="background: radial-gradient(circle, rgba(250,225,160,.7), rgba(250,225,160,0) 70%);">
+          <svg viewBox="0 0 170 150" aria-hidden="true">
+            <path d="M68 32 q-8 -10 0 -20 M86 30 q-8 -10 0 -20 M104 32 q-8 -10 0 -20" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="3" stroke-linecap="round"/>
+            <ellipse cx="85" cy="132" rx="60" ry="8" fill="rgba(120,70,60,.16)"/>
+            <path d="M22 62 h126 q-4 58 -63 64 q-59 -6 -63 -64 z" fill="#fff7ef" stroke="#e7c9b2" stroke-width="2"/>
+            <ellipse cx="85" cy="62" rx="63" ry="14" fill="#fff7ef" stroke="#e7c9b2" stroke-width="2"/>
+            <ellipse cx="85" cy="63" rx="54" ry="10" fill="#e9b56a"/>
+            <path d="M52 63 q14 -6 28 0 q14 6 30 -2" fill="none" stroke="#fff3dc" stroke-width="2.5" stroke-linecap="round"/>
+            <g>
+              <path d="M62 62 q0 -10 10 -10 q10 0 10 10 z" fill="#8a5a3a"/>
+              <rect x="69" y="61" width="6" height="5" rx="2" fill="#f2e1c6"/>
+            </g>
+            <g>
+              <path d="M94 60 q0 -8 8 -8 q8 0 8 8 z" fill="#a8754e"/>
+              <rect x="99.5" y="59" width="5" height="5" rx="2" fill="#f2e1c6"/>
+            </g>
+            <circle cx="88" cy="68" r="2" fill="#6f8f4e"/>
+            <circle cx="114" cy="66" r="1.6" fill="#6f8f4e"/>
+            <circle cx="58" cy="68" r="1.6" fill="#6f8f4e"/>
+          </svg>
+        </div>
+        <h2>きのこのポタージュ</h2>
+        <p class="price">680円</p>
+      </article>
+    </section>
+
+    <footer>
+      <button class="reserve" type="button">席を予約する</button>
+    </footer>
+  </main>
+</body>
+</html>

@@ -4,6 +4,20 @@
 
 ---
 
+## [2026-12-25] 調査結果（フル版・金曜）
+
+**③の注目：OpenAIが、ChatGPTの検索が結果をどう選び、並べるかの説明ページを公開（12/23の夜・米国時間）。**
+
+- **ChatGPTの検索の並べ方（公式）**：[ヘルプ](https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization)。要因は3つ＝関連性（Relevance・質問の主題にどれだけ合うか）／新しさ（Recency）／目的（Intent・やりたいことに答えているか）。verbatim `if you ask how to renew your passport, a step-by-step guide may rank higher`＝やり方の質問には手順のページが上に来ることがある。1つの質問を複数の検索語に分けることがある・場所とメモリの好みも検索語に影響する・ほかの検索サービスの並べ方が「情報源」の順番に影響することがある、とも書いている。公開日は[Search Engine Roundtable 12/24](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html)による（ヘルプの更新表示は取得した時刻のもの）
+- **Search ConsoleのMCP（Googleは未発表）**：`searchconsole.googleapis.com/mcp` が動いているという報告を[Search Engine Roundtable](https://www.seroundtable.com/google-search-console-mcp-42834.html)が紹介。クリック・表示・順位と、AI Overviews／AIモードの数字も取れるという。⚠️ 公式の案内は無い＝試していない。使えればGSCの定点観測をChromeなしで回せる可能性がある（Google CloudでのOAuthの設定は本人の作業）
+- ランキングの履歴（[Search Status Dashboard](https://status.search.google.com/products/rGHU1u87FJnkP6W2GwMi/history)）：12/21の記録から変化なし（January 2027 core updateは12/16の予告のまま）
+- Search Centralのドキュメント更新：最新は12/11（UGC Fresh Data Program）＝このサイトに関係なし
+
+### 記事側への影響
+- 「AIに引用されるには」系の記事（ai-search-homepage-check・blog-owakon-ai-searchなど）を次に改稿するとき、ChatGPT側の一次情報として上のヘルプを使える
+
+---
+
 ## [2026-12-21] 調査結果（フル版・月曜）
 
 **③の注目：Search Status Dashboardの履歴では「December 2026 core update」が終わった扱い（`24 Nov 2026`・`23 days, 19 hours`＝12/18ごろまで）。**

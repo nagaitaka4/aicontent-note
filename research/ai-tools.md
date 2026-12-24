@@ -4,6 +4,16 @@
 
 ---
 
+## [2026-12-25] 調査結果（デイリー・金曜）
+
+#### 【デイリー】2026-12-25
+
+- **ChatGPTのWorkとCodexで、効果音・環境音・歌なしの音楽・話し声を文章で作れるように（12/23）**：[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)（verbatim `Sound generation is rolling out globally to all paid ChatGPT plans on web and desktop. In ChatGPT, higher reasoning is required.`）。有料の全プランに順次。ブログ運用の使い方は変わらない＝軸②に採らない。12/24朝の記録には無かった項目（12/22が最新と書いていた）
+- ChatGPTのデスクトップアプリ・Codexの、IntelのMacのサポートが2027/1/15に終了（12/18の項目・verbatim `On January 15, 2027, OpenAI will end official support`。入っているアプリは止まらない）
+- OpenAI（[RSS](https://openai.com/news/rss.xml)）：12/23の2件（「Animating worlds」「A Sonnet for Another Machine」）は題だけ確認／Gemini（[リリースノート](https://gemini.google/release-notes/)）は2026.12.15が最新
+
+---
+
 ## [2026-12-24] 調査結果（デイリー・木曜）
 
 #### 【デイリー】2026-12-24

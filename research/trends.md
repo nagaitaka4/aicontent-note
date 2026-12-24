@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-25] 調査結果（デイリー・金曜）
+
+#### 【デイリー】2026-12-25
+
+- **差分なし**。Claude Code 2.1.358（npm 12/24 03:45 UTC）は、Windowsのオートモードで`rm`の対象を確かめる改善だけ（[CHANGELOG](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)）＝本人のMacの使い方は変わらない／[changelog](https://claude.com/changelog)は12/22（Projectsどうしのメッセージ）が最新／[claude.com/blog](https://claude.com/blog)は12/21が最新／[anthropic.com/news](https://www.anthropic.com/news)は12/22以降の新しい発表なし（一覧の見出しだけ読んだ）
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+
+---
+
 ## [2026-12-24] 調査結果（デイリー・木曜）
 
 #### 【デイリー】2026-12-24

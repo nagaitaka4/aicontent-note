@@ -9,7 +9,7 @@ slug: ai-design-prompt-styles
 status: draft
 description: AIにWebページのデザインを頼むときは、「グラスモーフィズム」「昭和レトロ」のようなスタイルの名前を1つ入れます。同じカフェの画面を、名前だけ変えて24種類作って並べました。頼んだプロンプトの全文と、雰囲気からの選び方、名前だけでは直らない所も載せます。
 eyecatch: eyecatch_0111.png
-eyecatch_alt:
+eyecatch_alt: ベージュの地に「AIデザインのプロンプト24種類」の題を置き、右に、同じカフェのメニュー画面を24種類のスタイルで作った見本を並べた画像
 category: AIとデザイン
 tags: プロンプト,デザイン,Claude Code,AI
 ---

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>冬の新メニュー｜カフェ ひだまり</title>
+<style>
+  :root {
+    --bg: #f4e7dc;
+    --surface: #fbf1e8;
+    --text: #5a3d31;
+    --text-sub: #7a5b4d;
+    --accent: #b5562f;
+    --clay-out: 14px 14px 30px rgba(170, 118, 86, 0.32), -10px -10px 24px rgba(255, 255, 255, 0.85);
+    --clay-in: inset -8px -8px 16px rgba(176, 116, 84, 0.16), inset 8px 8px 16px rgba(255, 255, 255, 0.75);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "BIZ UDPGothic", "Yu Gothic", "Meiryo", sans-serif;
+  }
+
+  .page {
+    width: 1200px;
+    height: 800px;
+    padding: 36px 56px 44px;
+    display: grid;
+    grid-template-rows: auto 254px 1fr;
+    row-gap: 26px;
+  }
+
+  /* 店名 */
+  .shop {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    height: 60px;
+    padding: 0 28px 0 12px;
+    border-radius: 30px;
+    background: var(--surface);
+    box-shadow: var(--clay-out), var(--clay-in);
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    justify-self: start;
+  }
+  .shop svg { width: 40px; height: 40px; display: block; }
+
+  /* ヒーロー */
+  .hero {
+    display: grid;
+    grid-template-columns: 1fr 440px;
+    align-items: center;
+    column-gap: 32px;
+  }
+  .hero h1 {
+    margin: 0;
+    font-size: 64px;
+    line-height: 1.2;
+    letter-spacing: 0.06em;
+    font-weight: 800;
+  }
+  .hero p {
+    margin: 18px 0 0;
+    font-size: 21px;
+    line-height: 1.7;
+    color: var(--text-sub);
+  }
+
+  .reserve {
+    margin-top: 28px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    height: 68px;
+    padding: 0 40px 0 32px;
+    border: none;
+    border-radius: 34px;
+    background: var(--accent);
+    color: #fff;
+    font: inherit;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    cursor: pointer;
+    box-shadow:
+      12px 12px 26px rgba(150, 70, 36, 0.38),
+      -8px -8px 20px rgba(255, 255, 255, 0.85),
+      inset -6px -6px 14px rgba(110, 42, 16, 0.35),
+      inset 6px 6px 14px rgba(255, 190, 160, 0.45);
+  }
+  .reserve svg { width: 26px; height: 26px; display: block; }
+  .reserve:hover { background: #a94d28; }
+  .reserve:active {
+    box-shadow:
+      4px 4px 10px rgba(150, 70, 36, 0.3),
+      inset -4px -4px 10px rgba(110, 42, 16, 0.3),
+      inset 8px 8px 16px rgba(110, 42, 16, 0.35);
+  }
+  .reserve:focus-visible {
+    outline: 4px solid #5a3d31;
+    outline-offset: 5px;
+  }
+
+  .hero-art { width: 440px; height: 254px; display: block; }
+
+  /* メニュー */
+  .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 34px;
+  }
+  .card {
+    background: var(--surface);
+    border-radius: 36px;
+    padding: 20px 20px 22px;
+    box-shadow: var(--clay-out), var(--clay-in);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .illust {
+    width: 100%;
+    height: 164px;
+    border-radius: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow:
+      inset -8px -8px 16px rgba(0, 0, 0, 0.07),
+      inset 8px 8px 16px rgba(255, 255, 255, 0.6);
+  }
+  .illust svg { width: 200px; height: 150px; display: block; }
+  .c1 .illust { background: #f6d3cc; }
+  .c2 .illust { background: #ecd8c2; }
+  .c3 .illust { background: #f4e1b4; }
+
+  .card h2 {
+    margin: 18px 0 0;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .price {
+    margin-top: 12px;
+    padding: 6px 22px;
+    border-radius: 20px;
+    background: var(--bg);
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--accent);
+    box-shadow:
+      inset 4px 4px 8px rgba(170, 118, 86, 0.22),
+      inset -4px -4px 8px rgba(255, 255, 255, 0.9);
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="shop">
+    <svg viewBox="0 0 40 40" aria-hidden="true">
+      <defs>
+        <radialGradient id="logoSun" cx="38%" cy="34%" r="70%">
+          <stop offset="0" stop-color="#ffe3a3"/>
+          <stop offset="1" stop-color="#f0a95a"/>
+        </radialGradient>
+      </defs>
+      <circle cx="20" cy="20" r="17" fill="url(#logoSun)"/>
+      <ellipse cx="15" cy="13" rx="5" ry="3" fill="#fff" opacity="0.55"/>
+    </svg>
+    カフェ ひだまり
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>冬の新メニュー</h1>
+      <p>寒い日に、ゆっくり温まる3品です。</p>
+      <button type="button" class="reserve">
+        <svg viewBox="0 0 26 26" aria-hidden="true">
+          <rect x="3" y="5" width="20" height="18" rx="5" fill="none" stroke="#fff" stroke-width="2.4"/>
+          <line x1="3" y1="11" x2="23" y2="11" stroke="#fff" stroke-width="2.4"/>
+          <line x1="9" y1="2.5" x2="9" y2="7" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+          <line x1="17" y1="2.5" x2="17" y2="7" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+        席を予約する
+      </button>
+    </div>
+
+    <svg class="hero-art" viewBox="0 0 440 254" aria-hidden="true">
+      <defs>
+        <radialGradient id="sun" cx="36%" cy="32%" r="72%">
+          <stop offset="0" stop-color="#ffe6ad"/>
+          <stop offset="0.6" stop-color="#f7bd6c"/>
+          <stop offset="1" stop-color="#e99a50"/>
+        </radialGradient>
+        <radialGradient id="cloud" cx="40%" cy="30%" r="80%">
+          <stop offset="0" stop-color="#ffffff"/>
+          <stop offset="1" stop-color="#ead9cc"/>
+        </radialGradient>
+        <radialGradient id="snow" cx="35%" cy="30%" r="70%">
+          <stop offset="0" stop-color="#ffffff"/>
+          <stop offset="1" stop-color="#e3d3c6"/>
+        </radialGradient>
+        <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+          <feDropShadow dx="8" dy="10" stdDeviation="9" flood-color="#a8755a" flood-opacity="0.3"/>
+        </filter>
+      </defs>
+      <circle cx="262" cy="112" r="92" fill="url(#sun)" filter="url(#soft)"/>
+      <ellipse cx="232" cy="66" rx="30" ry="16" fill="#fff" opacity="0.45"/>
+      <g filter="url(#soft)">
+        <path d="M96 222 a40 40 0 0 1 22 -74 a56 56 0 0 1 104 -8 a44 44 0 0 1 72 34 a36 36 0 0 1 -4 48 z" fill="url(#cloud)"/>
+      </g>
+      <ellipse cx="170" cy="168" rx="26" ry="11" fill="#fff" opacity="0.7"/>
+      <circle cx="74" cy="72" r="14" fill="url(#snow)" filter="url(#soft)"/>
+      <circle cx="388" cy="48" r="11" fill="url(#snow)" filter="url(#soft)"/>
+      <circle cx="404" cy="196" r="16" fill="url(#snow)" filter="url(#soft)"/>
+      <circle cx="128" cy="30" r="8" fill="url(#snow)" filter="url(#soft)"/>
+      <circle cx="356" cy="232" r="8" fill="url(#snow)" filter="url(#soft)"/>
+    </svg>
+  </section>
+
+  <ul class="menu">
+    <li class="card c1">
+      <div class="illust">
+        <svg viewBox="0 0 200 150" aria-hidden="true">
+          <defs>
+            <linearGradient id="mug" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffffff"/>
+              <stop offset="1" stop-color="#f1dfd2"/>
+            </linearGradient>
+            <radialGradient id="apple" cx="35%" cy="30%" r="75%">
+              <stop offset="0" stop-color="#f59a86"/>
+              <stop offset="1" stop-color="#cf4f3f"/>
+            </radialGradient>
+          </defs>
+          <path d="M92 30 q-8 -8 0 -16 M108 32 q-8 -9 0 -18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+          <ellipse cx="104" cy="133" rx="64" ry="9" fill="#e7bfb5"/>
+          <path d="M140 66 q30 0 30 24 q0 24 -30 24" fill="none" stroke="#f1dfd2" stroke-width="13" stroke-linecap="round"/>
+          <rect x="62" y="46" width="82" height="84" rx="24" fill="url(#mug)"/>
+          <ellipse cx="103" cy="50" rx="38" ry="9" fill="#d29a6c"/>
+          <path d="M97 48 q6 -6 6 0 q0 -6 6 0 q0 5 -6 8 q-6 -3 -6 -8 z" fill="#f6dfc8"/>
+          <ellipse cx="82" cy="72" rx="8" ry="16" fill="#fff" opacity="0.7"/>
+          <circle cx="40" cy="112" r="19" fill="url(#apple)"/>
+          <path d="M40 94 q2 -8 7 -10" fill="none" stroke="#7a4a32" stroke-width="3" stroke-linecap="round"/>
+          <path d="M44 90 q10 -10 18 -4 q-8 10 -18 4 z" fill="#8bb46b"/>
+          <ellipse cx="33" cy="104" rx="5" ry="3" fill="#fff" opacity="0.55"/>
+        </svg>
+      </div>
+      <h2>焼きりんごのラテ</h2>
+      <div class="price">620円</div>
+    </li>
+
+    <li class="card c2">
+      <div class="illust">
+        <svg viewBox="0 0 200 150" aria-hidden="true">
+          <defs>
+            <linearGradient id="cake" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#fff6e6"/>
+              <stop offset="1" stop-color="#f2dcbd"/>
+            </linearGradient>
+            <linearGradient id="hoji" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#c38a5e"/>
+              <stop offset="1" stop-color="#9a6139"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="102" cy="130" rx="80" ry="12" fill="#d9bda1"/>
+          <polygon points="26,78 176,60 176,114 26,124" fill="url(#cake)"/>
+          <polygon points="26,112 176,102 176,114 26,124" fill="#c99a6a"/>
+          <polygon points="26,78 148,36 176,60" fill="url(#hoji)"/>
+          <polygon points="26,78 176,60 176,67 26,85" fill="#b4794d"/>
+          <ellipse cx="128" cy="46" rx="14" ry="8" fill="#fffaf2"/>
+          <ellipse cx="124" cy="43" rx="5" ry="2.5" fill="#fff"/>
+          <path d="M134 36 q8 -12 18 -8 q-6 12 -18 8 z" fill="#8bb46b"/>
+          <ellipse cx="66" cy="96" rx="22" ry="5" fill="#fff" opacity="0.6"/>
+        </svg>
+      </div>
+      <h2>ほうじ茶のチーズケーキ</h2>
+      <div class="price">540円</div>
+    </li>
+
+    <li class="card c3">
+      <div class="illust">
+        <svg viewBox="0 0 200 150" aria-hidden="true">
+          <defs>
+            <linearGradient id="bowl" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffffff"/>
+              <stop offset="1" stop-color="#ecdccb"/>
+            </linearGradient>
+            <radialGradient id="soup" cx="45%" cy="40%" r="70%">
+              <stop offset="0" stop-color="#f6d08a"/>
+              <stop offset="1" stop-color="#dca35a"/>
+            </radialGradient>
+            <radialGradient id="cap" cx="35%" cy="30%" r="80%">
+              <stop offset="0" stop-color="#c9906a"/>
+              <stop offset="1" stop-color="#8e5638"/>
+            </radialGradient>
+          </defs>
+          <path d="M88 34 q-8 -8 0 -16 M106 36 q-8 -9 0 -18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity="0.85"/>
+          <ellipse cx="100" cy="134" rx="56" ry="8" fill="#dcc08a"/>
+          <path d="M36 66 h128 a64 62 0 0 1 -128 0 z" fill="url(#bowl)"/>
+          <ellipse cx="100" cy="66" rx="64" ry="14" fill="#f4e7da"/>
+          <ellipse cx="100" cy="67" rx="56" ry="10" fill="url(#soup)"/>
+          <path d="M74 62 q20 -6 40 0" fill="none" stroke="#fff3dc" stroke-width="3" stroke-linecap="round"/>
+          <rect x="120" y="52" width="10" height="14" rx="5" fill="#f3e3cc"/>
+          <path d="M108 56 q17 -24 34 0 z" fill="url(#cap)"/>
+          <circle cx="86" cy="68" r="3" fill="#7fa65a"/>
+          <circle cx="96" cy="71" r="2.4" fill="#7fa65a"/>
+          <circle cx="78" cy="72" r="2" fill="#7fa65a"/>
+          <ellipse cx="62" cy="90" rx="7" ry="13" fill="#fff" opacity="0.75"/>
+        </svg>
+      </div>
+      <h2>きのこのポタージュ</h2>
+      <div class="price">680円</div>
+    </li>
+  </ul>
+
+</div>
+</body>
+</html>

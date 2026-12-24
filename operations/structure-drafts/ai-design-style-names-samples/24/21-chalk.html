@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+    background: #3b2a1e;
+  }
+  body {
+    font-family: "Klee", "Hiragino Maru Gothic ProN", "Hiragino Maru Gothic Pro", "Yu Gothic", "Meiryo", sans-serif;
+    color: #f4f1e8;
+  }
+
+  /* 木の額縁 */
+  .frame {
+    position: absolute;
+    inset: 0;
+    padding: 22px;
+    background:
+      repeating-linear-gradient(90deg, rgba(0,0,0,0.08) 0 2px, transparent 2px 9px, rgba(255,255,255,0.04) 9px 11px, transparent 11px 17px),
+      linear-gradient(135deg, #8a5a36, #6b4226 45%, #7d5131 70%, #5a361f);
+    box-shadow: inset 0 0 0 2px rgba(0,0,0,0.35), inset 0 0 18px rgba(0,0,0,0.5);
+  }
+
+  /* 黒板 */
+  .board {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse at 20% 15%, rgba(255,255,255,0.06), transparent 45%),
+      radial-gradient(ellipse at 80% 70%, rgba(255,255,255,0.05), transparent 50%),
+      radial-gradient(ellipse at 50% 100%, rgba(255,255,255,0.04), transparent 60%),
+      linear-gradient(160deg, #2c3a33, #24302a 50%, #1f2a25);
+    box-shadow: inset 0 0 40px rgba(0,0,0,0.6), inset 0 0 0 3px rgba(0,0,0,0.3);
+  }
+  /* 消し跡 */
+  .board::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 260px 60px at 15% 30%, rgba(255,255,255,0.035), transparent 70%),
+      radial-gradient(ellipse 320px 70px at 75% 22%, rgba(255,255,255,0.03), transparent 70%),
+      radial-gradient(ellipse 280px 50px at 40% 85%, rgba(255,255,255,0.03), transparent 70%);
+    pointer-events: none;
+  }
+  /* チョークの粉 */
+  .dust {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.5;
+  }
+
+  .chalk {
+    filter: url(#chalk);
+    text-shadow: 0 0 1px rgba(255,255,255,0.6), 0 0 6px rgba(255,255,255,0.12);
+  }
+
+  /* ヘッダー */
+  header {
+    position: relative;
+    text-align: center;
+    padding-top: 34px;
+  }
+  .shop {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    font-size: 24px;
+    letter-spacing: 0.3em;
+    color: #f7e6a8;
+  }
+  .shop svg { display: block; }
+  h1 {
+    margin-top: 10px;
+    font-size: 74px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #fbfaf5;
+    line-height: 1.15;
+  }
+  .lead {
+    margin-top: 10px;
+    font-size: 24px;
+    letter-spacing: 0.08em;
+    color: #e3efe9;
+  }
+  .rule {
+    display: block;
+    margin: 14px auto 0;
+  }
+
+  /* メニュー */
+  .menu {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 18px;
+  }
+  .item {
+    width: 300px;
+    text-align: center;
+  }
+  .item .pic {
+    width: 300px;
+    height: 200px;
+    display: block;
+  }
+  .item h2 {
+    margin-top: 6px;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.3;
+  }
+  .item .price {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 0 18px 2px;
+    border-bottom: 3px solid currentColor;
+    border-radius: 0 0 40% 60% / 0 0 12px 8px;
+  }
+  .item:nth-child(1) .price { color: #f5a7a0; }
+  .item:nth-child(2) .price { color: #f7e09a; }
+  .item:nth-child(3) .price { color: #b9e3c9; }
+
+  /* 予約ボタン */
+  .cta {
+    position: absolute;
+    left: 0; right: 0;
+    bottom: 40px;
+    text-align: center;
+  }
+  .cta button {
+    font-family: inherit;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    color: #2a2418;
+    background:
+      radial-gradient(circle at 30% 30%, rgba(255,255,255,0.35), transparent 60%),
+      #f7d77a;
+    border: none;
+    padding: 18px 64px 18px 72px;
+    border-radius: 48px 40px 46px 38px / 38px 46px 40px 48px;
+    cursor: pointer;
+    box-shadow:
+      0 0 0 3px #2a352f,
+      0 0 0 6px rgba(247,215,122,0.55),
+      0 8px 0 rgba(0,0,0,0.25);
+  }
+  .cta button:hover { background-color: #fbe39a; }
+  .cta button:focus-visible {
+    outline: 3px dashed #fbfaf5;
+    outline-offset: 10px;
+  }
+
+  /* 飾り */
+  .deco { position: absolute; pointer-events: none; }
+</style>
+</head>
+<body>
+
+<!-- チョークのかすれフィルター -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.6" xChannelSelector="R" yChannelSelector="G" result="disp"/>
+      <feTurbulence type="fractalNoise" baseFrequency="1.6" numOctaves="1" seed="8" result="grain"/>
+      <feColorMatrix in="grain" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.25" result="mask"/>
+      <feComposite in="disp" in2="mask" operator="in"/>
+    </filter>
+    <filter id="chalkLine" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency="2" numOctaves="1" seed="2" result="g"/>
+      <feColorMatrix in="g" type="matrix"
+        values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.3" result="m"/>
+      <feComposite in="d" in2="m" operator="in"/>
+    </filter>
+  </defs>
+</svg>
+
+<div class="frame">
+  <main class="board">
+
+    <!-- 粉 -->
+    <svg class="dust" width="1156" height="756" aria-hidden="true">
+      <filter id="dustf">
+        <feTurbulence type="fractalNoise" baseFrequency="0.6" numOctaves="3" seed="11"/>
+        <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 -2.2 1.05"/>
+      </filter>
+      <rect width="100%" height="100%" filter="url(#dustf)" opacity="0.12"/>
+    </svg>
+
+    <!-- 雪の結晶（左上） -->
+    <svg class="deco" style="left:54px; top:44px" width="120" height="120" viewBox="0 0 120 120" aria-hidden="true" filter="url(#chalkLine)">
+      <g stroke="#dfeef5" stroke-width="3" stroke-linecap="round" fill="none">
+        <g transform="translate(60 60)">
+          <g id="arm">
+            <line x1="0" y1="0" x2="0" y2="-44"/>
+            <line x1="0" y1="-26" x2="-10" y2="-36"/>
+            <line x1="0" y1="-26" x2="10" y2="-36"/>
+            <line x1="0" y1="-12" x2="-8" y2="-20"/>
+            <line x1="0" y1="-12" x2="8" y2="-20"/>
+          </g>
+          <use href="#arm" transform="rotate(60)"/>
+          <use href="#arm" transform="rotate(120)"/>
+          <use href="#arm" transform="rotate(180)"/>
+          <use href="#arm" transform="rotate(240)"/>
+          <use href="#arm" transform="rotate(300)"/>
+        </g>
+      </g>
+    </svg>
+    <svg class="deco" style="left:170px; top:150px" width="50" height="50" viewBox="0 0 120 120" aria-hidden="true" filter="url(#chalkLine)" opacity="0.8">
+      <g stroke="#dfeef5" stroke-width="6" stroke-linecap="round" fill="none" transform="translate(60 60)">
+        <use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/>
+        <use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/>
+      </g>
+    </svg>
+
+    <!-- 雪の結晶（右上） -->
+    <svg class="deco" style="right:70px; top:60px" width="90" height="90" viewBox="0 0 120 120" aria-hidden="true" filter="url(#chalkLine)">
+      <g stroke="#dfeef5" stroke-width="4" stroke-linecap="round" fill="none" transform="translate(60 60)">
+        <use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/>
+        <use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/>
+      </g>
+    </svg>
+    <svg class="deco" style="right:180px; top:30px" width="40" height="40" viewBox="0 0 120 120" aria-hidden="true" filter="url(#chalkLine)" opacity="0.7">
+      <g stroke="#dfeef5" stroke-width="7" stroke-linecap="round" fill="none" transform="translate(60 60)">
+        <use href="#arm"/><use href="#arm" transform="rotate(60)"/><use href="#arm" transform="rotate(120)"/>
+        <use href="#arm" transform="rotate(180)"/><use href="#arm" transform="rotate(240)"/><use href="#arm" transform="rotate(300)"/>
+      </g>
+    </svg>
+
+    <!-- 小さな点の雪 -->
+    <svg class="deco" style="left:0; top:0" width="1156" height="756" aria-hidden="true" filter="url(#chalkLine)">
+      <g fill="#eef5f2" opacity="0.7">
+        <circle cx="260" cy="70" r="3"/><circle cx="300" cy="190" r="2.5"/>
+        <circle cx="880" cy="160" r="3"/><circle cx="960" cy="200" r="2"/>
+        <circle cx="1060" cy="190" r="3"/><circle cx="90" cy="230" r="2.5"/>
+        <circle cx="40" cy="420" r="3"/><circle cx="1110" cy="430" r="3"/>
+        <circle cx="70" cy="640" r="2.5"/><circle cx="1090" cy="660" r="2.5"/>
+        <circle cx="220" cy="690" r="2"/><circle cx="940" cy="700" r="2"/>
+      </g>
+    </svg>
+
+    <!-- ヒイラギ（左下） -->
+    <svg class="deco" style="left:40px; bottom:28px" width="170" height="110" viewBox="0 0 170 110" aria-hidden="true" filter="url(#chalkLine)">
+      <g fill="none" stroke="#9fd3a8" stroke-width="3" stroke-linejoin="round">
+        <path d="M80 70 C60 40, 30 38, 10 52 L22 56 L18 68 L32 66 L34 80 L46 72 L54 82 L60 72 Z" fill="rgba(159,211,168,0.25)"/>
+        <path d="M88 70 C110 40, 140 38, 160 52 L148 56 L152 68 L138 66 L136 80 L124 72 L116 82 L110 72 Z" fill="rgba(159,211,168,0.25)"/>
+        <path d="M80 70 L40 58" opacity="0.7"/><path d="M88 70 L130 58" opacity="0.7"/>
+      </g>
+      <g fill="#f08d86" stroke="#f6b8b2" stroke-width="2">
+        <circle cx="76" cy="80" r="10"/><circle cx="94" cy="82" r="10"/><circle cx="85" cy="66" r="10"/>
+      </g>
+    </svg>
+
+    <!-- ヒイラギ（右下） -->
+    <svg class="deco" style="right:40px; bottom:28px; transform:scaleX(-1)" width="170" height="110" viewBox="0 0 170 110" aria-hidden="true" filter="url(#chalkLine)">
+      <g fill="none" stroke="#9fd3a8" stroke-width="3" stroke-linejoin="round">
+        <path d="M80 70 C60 40, 30 38, 10 52 L22 56 L18 68 L32 66 L34 80 L46 72 L54 82 L60 72 Z" fill="rgba(159,211,168,0.25)"/>
+        <path d="M88 70 C110 40, 140 38, 160 52 L148 56 L152 68 L138 66 L136 80 L124 72 L116 82 L110 72 Z" fill="rgba(159,211,168,0.25)"/>
+        <path d="M80 70 L40 58" opacity="0.7"/><path d="M88 70 L130 58" opacity="0.7"/>
+      </g>
+      <g fill="#f08d86" stroke="#f6b8b2" stroke-width="2">
+        <circle cx="76" cy="80" r="10"/><circle cx="94" cy="82" r="10"/><circle cx="85" cy="66" r="10"/>
+      </g>
+    </svg>
+
+    <header>
+      <p class="shop chalk">
+        <svg width="70" height="14" viewBox="0 0 70 14" aria-hidden="true"><path d="M2 7 Q 18 1 34 7 T 68 7" stroke="#f7e6a8" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+        カフェ ひだまり
+        <svg width="70" height="14" viewBox="0 0 70 14" aria-hidden="true"><path d="M2 7 Q 18 13 34 7 T 68 7" stroke="#f7e6a8" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+      </p>
+      <h1 class="chalk">冬の新メニュー</h1>
+      <p class="lead chalk">寒い日に、ゆっくり温まる3品です。</p>
+      <svg class="rule" width="520" height="16" viewBox="0 0 520 16" aria-hidden="true" filter="url(#chalkLine)">
+        <path d="M4 9 C 90 3, 170 13, 260 8 S 430 3, 516 9" stroke="#e8e4d8" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-dasharray="14 8"/>
+      </svg>
+    </header>
+
+    <section class="menu">
+      <!-- 焼きりんごのラテ -->
+      <article class="item">
+        <svg class="pic" viewBox="0 0 300 200" aria-hidden="true" filter="url(#chalkLine)">
+          <!-- 湯気 -->
+          <g stroke="#f4f1e8" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85">
+            <path d="M120 52 C 110 40, 130 30, 120 14"/>
+            <path d="M145 50 C 135 36, 158 26, 146 8"/>
+            <path d="M170 52 C 160 40, 180 30, 170 16"/>
+          </g>
+          <!-- カップ -->
+          <path d="M88 66 L 202 66 L 192 160 Q 190 172 176 172 L 114 172 Q 100 172 98 160 Z" fill="rgba(244,241,232,0.18)" stroke="#f4f1e8" stroke-width="3.5" stroke-linejoin="round"/>
+          <path d="M202 86 C 236 86, 236 136, 196 136" fill="none" stroke="#f4f1e8" stroke-width="3.5" stroke-linecap="round"/>
+          <ellipse cx="145" cy="66" rx="57" ry="9" fill="#d9b48a" stroke="#f4f1e8" stroke-width="3"/>
+          <!-- ラテアート（ハート） -->
+          <path d="M145 72 C 132 60, 128 68, 138 70 C 142 70, 145 66, 145 66 C 145 66, 148 70, 152 70 C 162 68, 158 60, 145 72 Z" fill="#f8efe2"/>
+          <!-- ソーサー -->
+          <ellipse cx="145" cy="176" rx="92" ry="12" fill="none" stroke="#f4f1e8" stroke-width="3"/>
+          <!-- カップの柄 -->
+          <path d="M110 110 L 180 110" stroke="#f5a7a0" stroke-width="3" stroke-dasharray="8 7"/>
+          <!-- りんご -->
+          <g transform="translate(236 140)">
+            <path d="M0 -24 C -22 -34, -36 -12, -28 6 C -22 22, -8 26, 0 20 C 8 26, 22 22, 28 6 C 36 -12, 22 -34, 0 -24 Z" fill="#e8786e" stroke="#f6b8b2" stroke-width="3"/>
+            <path d="M0 -24 C 0 -32, 4 -38, 8 -42" stroke="#c9a77b" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M4 -34 C 14 -44, 26 -40, 26 -32 C 18 -30, 10 -30, 4 -34 Z" fill="#9fd3a8"/>
+            <path d="M-16 -10 C -18 -4, -16 2, -12 6" stroke="#fde3de" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <h2 class="chalk">焼きりんごのラテ</h2>
+        <p class="price chalk">620円</p>
+      </article>
+
+      <!-- ほうじ茶のチーズケーキ -->
+      <article class="item">
+        <svg class="pic" viewBox="0 0 300 200" aria-hidden="true" filter="url(#chalkLine)">
+          <!-- 皿 -->
+          <ellipse cx="150" cy="166" rx="118" ry="18" fill="none" stroke="#f4f1e8" stroke-width="3"/>
+          <ellipse cx="150" cy="164" rx="90" ry="11" fill="none" stroke="#f4f1e8" stroke-width="2" opacity="0.55"/>
+          <!-- ケーキ側面 -->
+          <path d="M70 92 L 214 70 L 230 82 L 230 150 L 70 158 Z" fill="rgba(247,224,154,0.22)" stroke="#f4f1e8" stroke-width="3.5" stroke-linejoin="round"/>
+          <!-- 上面（ほうじ茶色） -->
+          <path d="M70 92 L 214 70 L 230 82 L 86 102 Z" fill="#b07a4f" stroke="#f4f1e8" stroke-width="3" stroke-linejoin="round"/>
+          <!-- 上面と側面の境 -->
+          <path d="M86 102 L 86 157" stroke="#f4f1e8" stroke-width="3"/>
+          <!-- 土台（クッキー） -->
+          <path d="M70 140 L 230 132" stroke="#c9a77b" stroke-width="3"/>
+          <path d="M74 150 L 226 142" stroke="#c9a77b" stroke-width="2" stroke-dasharray="5 6"/>
+          <!-- 断面の気泡 -->
+          <g fill="#f4f1e8" opacity="0.6">
+            <circle cx="120" cy="118" r="2.5"/><circle cx="160" cy="112" r="2"/><circle cx="196" cy="108" r="2.5"/>
+            <circle cx="140" cy="126" r="2"/><circle cx="180" cy="122" r="2"/>
+          </g>
+          <!-- 茶葉の飾り -->
+          <g transform="translate(150 50)">
+            <path d="M0 0 C -26 -6, -36 -26, -30 -36 C -12 -32, -2 -18, 0 0 Z" fill="#9fd3a8" stroke="#cfead3" stroke-width="2.5"/>
+            <path d="M0 0 C 24 -10, 30 -30, 22 -40 C 6 -34, -2 -18, 0 0 Z" fill="#9fd3a8" stroke="#cfead3" stroke-width="2.5"/>
+            <path d="M0 0 L -22 -28 M0 0 L 16 -32" stroke="#e7f5ea" stroke-width="1.8"/>
+          </g>
+          <!-- 湯呑み -->
+          <g transform="translate(46 108)">
+            <path d="M-20 0 L 20 0 L 16 40 Q 15 46 8 46 L -8 46 Q -15 46 -16 40 Z" fill="rgba(244,241,232,0.15)" stroke="#f4f1e8" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M-6 -6 C -12 -14, 0 -20, -6 -28" stroke="#f4f1e8" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+            <path d="M-14 18 L 14 18" stroke="#f7e09a" stroke-width="2.5" stroke-dasharray="5 5"/>
+          </g>
+        </svg>
+        <h2 class="chalk">ほうじ茶のチーズケーキ</h2>
+        <p class="price chalk">540円</p>
+      </article>
+
+      <!-- きのこのポタージュ -->
+      <article class="item">
+        <svg class="pic" viewBox="0 0 300 200" aria-hidden="true" filter="url(#chalkLine)">
+          <!-- 湯気 -->
+          <g stroke="#f4f1e8" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.85">
+            <path d="M118 56 C 108 44, 128 34, 118 18"/>
+            <path d="M150 52 C 140 38, 162 28, 150 10"/>
+            <path d="M182 56 C 172 44, 192 34, 182 20"/>
+          </g>
+          <!-- スープの表面 -->
+          <ellipse cx="150" cy="84" rx="92" ry="16" fill="#e0c69a" stroke="#f4f1e8" stroke-width="3"/>
+          <!-- クリームの渦 -->
+          <path d="M120 84 C 130 76, 160 76, 168 84 C 172 90, 150 92, 146 86" fill="none" stroke="#fbf6ea" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- パセリ -->
+          <g fill="#9fd3a8"><circle cx="186" cy="80" r="3"/><circle cx="194" cy="86" r="2.5"/><circle cx="106" cy="88" r="2.5"/></g>
+          <!-- 器 -->
+          <path d="M58 84 C 60 140, 100 168, 150 168 C 200 168, 240 140, 242 84" fill="rgba(185,227,201,0.18)" stroke="#f4f1e8" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M118 168 L 112 180 L 188 180 L 182 168" fill="none" stroke="#f4f1e8" stroke-width="3" stroke-linejoin="round"/>
+          <!-- 器の柄 -->
+          <path d="M78 118 C 110 128, 190 128, 222 118" fill="none" stroke="#b9e3c9" stroke-width="3" stroke-dasharray="9 7"/>
+          <!-- きのこ -->
+          <g transform="translate(250 150)">
+            <path d="M-6 0 L -5 -18 L 5 -18 L 6 0 Z" fill="#f4efe2" stroke="#f4f1e8" stroke-width="2.5"/>
+            <path d="M-22 -18 C -22 -38, 22 -38, 22 -18 Z" fill="#b07a4f" stroke="#f4f1e8" stroke-width="2.5" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(36 158) scale(0.8)">
+            <path d="M-6 0 L -5 -18 L 5 -18 L 6 0 Z" fill="#f4efe2" stroke="#f4f1e8" stroke-width="2.5"/>
+            <path d="M-22 -18 C -22 -38, 22 -38, 22 -18 Z" fill="#b07a4f" stroke="#f4f1e8" stroke-width="2.5" stroke-linejoin="round"/>
+          </g>
+          <!-- スプーン -->
+          <path d="M214 60 L 262 30" stroke="#f4f1e8" stroke-width="4" stroke-linecap="round"/>
+          <ellipse cx="206" cy="66" rx="10" ry="6" transform="rotate(-32 206 66)" fill="none" stroke="#f4f1e8" stroke-width="3"/>
+        </svg>
+        <h2 class="chalk">きのこのポタージュ</h2>
+        <p class="price chalk">680円</p>
+      </article>
+    </section>
+
+    <div class="cta">
+      <button type="button">席を予約する</button>
+    </div>
+
+  </main>
+</div>
+
+</body>
+</html>

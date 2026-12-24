@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  :root{
+    --cream:#f4e7c9;
+    --paper:#fbf3df;
+    --brown:#5a3320;
+    --choco:#7a4527;
+    --orange:#d9662b;
+    --mustard:#e2a93b;
+    --red:#b8382a;
+    --teal:#3f7f78;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1200px;height:800px;overflow:hidden}
+  body{
+    background-color:var(--cream);
+    background-image:radial-gradient(rgba(122,69,39,.10) 1.4px, transparent 1.6px);
+    background-size:14px 14px;
+    color:var(--brown);
+    font-family:"Hiragino Maru Gothic ProN","Hiragino Maru Gothic Pro","BIZ UDPGothic","Yu Gothic","Meiryo",sans-serif;
+    position:relative;
+  }
+
+  /* 昭和の三本線 */
+  .stripes{
+    position:absolute;left:0;right:0;height:30px;
+    background:linear-gradient(to bottom,
+      var(--brown) 0 8px, var(--cream) 8px 11px,
+      var(--orange) 11px 19px, var(--cream) 19px 22px,
+      var(--mustard) 22px 30px);
+  }
+  .stripes.top{top:0}
+  .stripes.bottom{bottom:0;transform:scaleY(-1)}
+
+  .page{
+    position:absolute;top:30px;bottom:30px;left:0;right:0;
+    padding:22px 60px 0;
+    display:flex;flex-direction:column;align-items:center;
+  }
+
+  /* 店名の看板 */
+  .sign{
+    display:flex;align-items:center;gap:18px;
+  }
+  .sign .line{width:120px;height:6px;border-top:2px solid var(--brown);border-bottom:2px solid var(--brown)}
+  .shop{
+    background:var(--brown);color:var(--paper);
+    padding:8px 34px;border-radius:999px;
+    font-size:22px;letter-spacing:.3em;font-weight:bold;
+    border:3px solid var(--brown);
+    box-shadow:0 0 0 3px var(--paper),0 0 0 6px var(--brown);
+  }
+
+  /* 見出しまわり */
+  .hero{
+    position:relative;margin-top:22px;width:100%;height:190px;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+  }
+  .sunburst{
+    position:absolute;left:50%;top:50%;width:720px;height:720px;
+    transform:translate(-50%,-50%);
+    background:repeating-conic-gradient(rgba(226,169,59,.30) 0 7.5deg, transparent 7.5deg 15deg);
+    -webkit-mask:radial-gradient(circle,#000 0 40%,transparent 62%);
+            mask:radial-gradient(circle,#000 0 40%,transparent 62%);
+    z-index:0;
+  }
+  .sun{
+    position:absolute;left:50%;top:50%;width:260px;height:260px;border-radius:50%;
+    transform:translate(-50%,-50%);
+    background:radial-gradient(circle,#f7d58b 0 55%,rgba(247,213,139,0) 72%);
+    z-index:0;
+  }
+  h1{
+    position:relative;z-index:1;
+    font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho","HGS明朝E",serif;
+    font-size:84px;font-weight:900;letter-spacing:.12em;line-height:1;
+    color:var(--red);
+    text-shadow:4px 4px 0 var(--paper),8px 8px 0 var(--brown);
+  }
+  .lead{
+    position:relative;z-index:1;margin-top:22px;
+    font-size:20px;letter-spacing:.12em;
+    background:var(--paper);
+    padding:6px 26px;border:2px solid var(--brown);border-radius:6px;
+  }
+
+  /* 商品 */
+  .menu{
+    margin-top:24px;width:100%;
+    display:flex;justify-content:center;gap:34px;
+  }
+  .item{
+    width:330px;height:290px;
+    background:var(--paper);
+    border:3px solid var(--brown);
+    border-radius:18px;
+    box-shadow:6px 6px 0 var(--choco);
+    position:relative;
+    display:flex;flex-direction:column;align-items:center;
+    padding:18px 16px 16px;
+  }
+  .item::before{
+    content:"";position:absolute;inset:7px;
+    border:1.5px dashed rgba(90,51,32,.45);border-radius:12px;pointer-events:none;
+  }
+  .item .art{
+    width:150px;height:150px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    border:3px solid var(--brown);
+  }
+  .item:nth-child(1) .art{background:#f2c9a0}
+  .item:nth-child(2) .art{background:#cfe0c8}
+  .item:nth-child(3) .art{background:#f3d98c}
+  .item .name{
+    margin-top:16px;font-size:21px;font-weight:bold;letter-spacing:.06em;
+  }
+  .item .price{
+    margin-top:12px;
+    background:var(--red);color:var(--paper);
+    font-family:"Hiragino Mincho ProN","Yu Mincho","YuMincho",serif;
+    font-size:22px;font-weight:bold;letter-spacing:.05em;
+    padding:3px 20px;border-radius:999px;
+    border:2px solid var(--brown);
+  }
+
+  /* ボタン */
+  .cta{
+    margin-top:30px;
+    appearance:none;cursor:pointer;
+    background:var(--orange);color:var(--paper);
+    font-family:inherit;font-size:24px;font-weight:bold;letter-spacing:.25em;
+    padding:16px 64px 16px 72px;
+    border:3px solid var(--brown);border-radius:999px;
+    box-shadow:0 6px 0 var(--brown);
+    position:relative;
+  }
+  .cta:hover{background:#e3743a}
+  .cta:active{transform:translateY(4px);box-shadow:0 2px 0 var(--brown)}
+  .cta:focus-visible{outline:4px solid var(--teal);outline-offset:4px}
+
+  /* 角の飾り */
+  .corner{position:absolute;width:70px;height:70px;z-index:0}
+  .corner.l{left:24px;top:46px}
+  .corner.r{right:24px;top:46px;transform:scaleX(-1)}
+</style>
+</head>
+<body>
+  <div class="stripes top"></div>
+
+  <svg class="corner l" viewBox="0 0 70 70" aria-hidden="true">
+    <circle cx="35" cy="35" r="30" fill="none" stroke="#5a3320" stroke-width="3"/>
+    <circle cx="35" cy="35" r="20" fill="#e2a93b" stroke="#5a3320" stroke-width="3"/>
+    <circle cx="35" cy="35" r="8" fill="#d9662b"/>
+  </svg>
+  <svg class="corner r" viewBox="0 0 70 70" aria-hidden="true">
+    <circle cx="35" cy="35" r="30" fill="none" stroke="#5a3320" stroke-width="3"/>
+    <circle cx="35" cy="35" r="20" fill="#e2a93b" stroke="#5a3320" stroke-width="3"/>
+    <circle cx="35" cy="35" r="8" fill="#d9662b"/>
+  </svg>
+
+  <main class="page">
+    <div class="sign">
+      <span class="line"></span>
+      <p class="shop">カフェ ひだまり</p>
+      <span class="line"></span>
+    </div>
+
+    <section class="hero">
+      <div class="sunburst"></div>
+      <div class="sun"></div>
+      <h1>冬の新メニュー</h1>
+      <p class="lead">寒い日に、ゆっくり温まる3品です。</p>
+    </section>
+
+    <section class="menu">
+      <article class="item">
+        <div class="art">
+          <svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+            <path d="M42 22 q-6 -8 0 -14 M55 22 q-6 -8 0 -14 M68 22 q-6 -8 0 -14" fill="none" stroke="#5a3320" stroke-width="3" stroke-linecap="round"/>
+            <ellipse cx="55" cy="92" rx="40" ry="9" fill="#fbf3df" stroke="#5a3320" stroke-width="3"/>
+            <path d="M24 34 h62 l-6 48 q-2 8 -10 8 h-30 q-8 0 -10 -8 z" fill="#fbf3df" stroke="#5a3320" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M85 44 q16 0 14 14 q-2 12 -17 12" fill="none" stroke="#5a3320" stroke-width="3"/>
+            <ellipse cx="55" cy="34" rx="31" ry="6" fill="#c98a55" stroke="#5a3320" stroke-width="3"/>
+            <path d="M44 34 q11 -10 22 0 q-11 5 -22 0z" fill="#b8382a" stroke="#5a3320" stroke-width="2"/>
+            <path d="M55 27 v-5" stroke="#5a3320" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M24 56 h61" stroke="#d9662b" stroke-width="5"/>
+          </svg>
+        </div>
+        <h2 class="name">焼きりんごのラテ</h2>
+        <p class="price">620円</p>
+      </article>
+
+      <article class="item">
+        <div class="art">
+          <svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+            <ellipse cx="55" cy="88" rx="44" ry="9" fill="#fbf3df" stroke="#5a3320" stroke-width="3"/>
+            <path d="M16 62 L84 36 L96 52 L96 80 L16 86 z" fill="#f3e2b3" stroke="#5a3320" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M16 62 L84 36 L96 52 L28 70 z" fill="#a8683d" stroke="#5a3320" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M28 70 L96 52" stroke="#5a3320" stroke-width="3"/>
+            <path d="M28 70 L28 85" stroke="#5a3320" stroke-width="3"/>
+            <path d="M16 80 L96 74" stroke="#7a4527" stroke-width="5"/>
+            <circle cx="60" cy="50" r="3" fill="#fbf3df"/>
+            <circle cx="72" cy="47" r="2.5" fill="#fbf3df"/>
+          </svg>
+        </div>
+        <h2 class="name">ほうじ茶のチーズケーキ</h2>
+        <p class="price">540円</p>
+      </article>
+
+      <article class="item">
+        <div class="art">
+          <svg width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+            <path d="M38 26 q-6 -8 0 -14 M55 24 q-6 -8 0 -14 M72 26 q-6 -8 0 -14" fill="none" stroke="#5a3320" stroke-width="3" stroke-linecap="round"/>
+            <path d="M12 46 h86 q-2 34 -30 42 h-26 q-28 -8 -30 -42z" fill="#3f7f78" stroke="#5a3320" stroke-width="3" stroke-linejoin="round"/>
+            <path d="M14 60 h82" stroke="#fbf3df" stroke-width="4"/>
+            <rect x="40" y="88" width="30" height="8" rx="3" fill="#3f7f78" stroke="#5a3320" stroke-width="3"/>
+            <ellipse cx="55" cy="46" rx="43" ry="9" fill="#e9c98e" stroke="#5a3320" stroke-width="3"/>
+            <path d="M36 46 q0 -9 9 -9 q9 0 9 9z" fill="#a8683d" stroke="#5a3320" stroke-width="2"/>
+            <rect x="42" y="45" width="6" height="5" fill="#fbf3df" stroke="#5a3320" stroke-width="1.5"/>
+            <path d="M58 47 q0 -7 7 -7 q7 0 7 7z" fill="#7a4527" stroke="#5a3320" stroke-width="2"/>
+            <circle cx="78" cy="45" r="2" fill="#5a3320"/>
+            <circle cx="30" cy="47" r="1.8" fill="#5a3320"/>
+          </svg>
+        </div>
+        <h2 class="name">きのこのポタージュ</h2>
+        <p class="price">680円</p>
+      </article>
+    </section>
+
+    <button class="cta" type="button">席を予約する</button>
+  </main>
+
+  <div class="stripes bottom"></div>
+</body>
+</html>

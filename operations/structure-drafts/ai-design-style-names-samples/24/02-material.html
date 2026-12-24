@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200, initial-scale=1">
+<title>カフェ ひだまり｜冬の新メニュー</title>
+<style>
+  :root {
+    --md-primary: #8F4C2E;
+    --md-on-primary: #FFFFFF;
+    --md-primary-container: #FFDBCC;
+    --md-on-primary-container: #3A0B00;
+    --md-secondary-container: #F6E0C4;
+    --md-tertiary-container: #E4E6C3;
+    --md-surface: #FFF8F5;
+    --md-surface-container-low: #FDF1EC;
+    --md-surface-container: #F8EAE4;
+    --md-on-surface: #231A16;
+    --md-on-surface-variant: #53433D;
+    --md-outline-variant: #D8C2BA;
+    --md-elev-1: 0 1px 2px rgba(0,0,0,.18), 0 1px 3px 1px rgba(0,0,0,.08);
+    --md-elev-3: 0 1px 3px rgba(0,0,0,.2), 0 4px 8px 3px rgba(0,0,0,.1);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #EDE3DE;
+  }
+
+  body {
+    font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+    color: var(--md-on-surface);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .screen {
+    width: 1200px;
+    height: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    background: var(--md-surface);
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Top app bar */
+  .top-app-bar {
+    height: 64px;
+    flex: none;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0 32px;
+    background: var(--md-surface-container);
+  }
+
+  .brand-mark {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--md-primary-container);
+    display: grid;
+    place-items: center;
+  }
+
+  .brand-name {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 500;
+    letter-spacing: .02em;
+    color: var(--md-on-surface);
+  }
+
+  /* Main */
+  main {
+    flex: 1;
+    padding: 36px 48px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .hero {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 32px;
+  }
+
+  .headline {
+    margin: 0 0 12px;
+    font-size: 45px;
+    line-height: 52px;
+    font-weight: 600;
+    letter-spacing: .02em;
+    color: var(--md-on-surface);
+  }
+
+  .supporting {
+    margin: 0;
+    font-size: 18px;
+    line-height: 28px;
+    color: var(--md-on-surface-variant);
+    letter-spacing: .03em;
+  }
+
+  /* Extended FAB style button */
+  .reserve-btn {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    height: 64px;
+    padding: 0 32px 0 24px;
+    border: none;
+    border-radius: 18px;
+    background: var(--md-primary);
+    color: var(--md-on-primary);
+    font: inherit;
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    box-shadow: var(--md-elev-3);
+    cursor: pointer;
+  }
+
+  .reserve-btn:hover {
+    background: #9E5838;
+  }
+
+  .reserve-btn:focus-visible {
+    outline: 3px solid var(--md-on-primary-container);
+    outline-offset: 3px;
+  }
+
+  /* Cards */
+  .menu-list {
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    background: var(--md-surface-container-low);
+    border-radius: 16px;
+    box-shadow: var(--md-elev-1);
+    overflow: hidden;
+  }
+
+  .card-media {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    margin: 12px 12px 0;
+    border-radius: 12px;
+  }
+
+  .card-media svg {
+    width: 240px;
+    height: 192px;
+    display: block;
+  }
+
+  .media-1 { background: var(--md-primary-container); }
+  .media-2 { background: var(--md-secondary-container); }
+  .media-3 { background: var(--md-tertiary-container); }
+
+  .card-content {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 20px 24px 22px;
+  }
+
+  .item-name {
+    margin: 0;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    color: var(--md-on-surface);
+  }
+
+  .item-price {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    height: 32px;
+    padding: 0 14px;
+    border: 1px solid var(--md-outline-variant);
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--md-primary);
+    background: var(--md-surface);
+  }
+</style>
+</head>
+<body>
+<div class="screen">
+
+  <header class="top-app-bar">
+    <span class="brand-mark" aria-hidden="true">
+      <svg width="24" height="24" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="5" fill="#8F4C2E"/>
+        <g stroke="#8F4C2E" stroke-width="2" stroke-linecap="round">
+          <line x1="12" y1="2" x2="12" y2="4.5"/>
+          <line x1="12" y1="19.5" x2="12" y2="22"/>
+          <line x1="2" y1="12" x2="4.5" y2="12"/>
+          <line x1="19.5" y1="12" x2="22" y2="12"/>
+          <line x1="4.9" y1="4.9" x2="6.7" y2="6.7"/>
+          <line x1="17.3" y1="17.3" x2="19.1" y2="19.1"/>
+          <line x1="4.9" y1="19.1" x2="6.7" y2="17.3"/>
+          <line x1="17.3" y1="6.7" x2="19.1" y2="4.9"/>
+        </g>
+      </svg>
+    </span>
+    <p class="brand-name">カフェ ひだまり</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1 class="headline">冬の新メニュー</h1>
+        <p class="supporting">寒い日に、ゆっくり温まる3品です。</p>
+      </div>
+      <button class="reserve-btn" type="button">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="16" rx="2.5" fill="none" stroke="#fff" stroke-width="2"/>
+          <line x1="3" y1="10" x2="21" y2="10" stroke="#fff" stroke-width="2"/>
+          <line x1="8" y1="3" x2="8" y2="7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <line x1="16" y1="3" x2="16" y2="7" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <path d="M8.5 15.2l2.3 2.3 4.7-4.7" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        席を予約する
+      </button>
+    </section>
+
+    <ul class="menu-list">
+      <!-- 商品1 -->
+      <li class="card">
+        <div class="card-media media-1">
+          <svg viewBox="0 0 200 160" aria-hidden="true">
+            <!-- steam -->
+            <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".85">
+              <path d="M82 38c-8-8 8-14 0-24"/>
+              <path d="M100 34c-8-8 8-14 0-24"/>
+              <path d="M118 38c-8-8 8-14 0-24"/>
+            </g>
+            <!-- saucer -->
+            <ellipse cx="100" cy="140" rx="76" ry="11" fill="#C9A493"/>
+            <ellipse cx="100" cy="137" rx="66" ry="8" fill="#E8D3C8"/>
+            <!-- handle -->
+            <path d="M148 70a20 20 0 0 1 0 40" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+            <!-- cup -->
+            <path d="M48 58h104v34a52 44 0 0 1-104 0z" fill="#FFFFFF"/>
+            <path d="M48 92a52 44 0 0 0 104 0" fill="none" stroke="#F0DED5" stroke-width="3"/>
+            <!-- latte surface -->
+            <ellipse cx="100" cy="58" rx="52" ry="11" fill="#C68A5E"/>
+            <ellipse cx="100" cy="58" rx="38" ry="7" fill="#EBCBA9"/>
+            <!-- apple slice -->
+            <path d="M84 58a14 9 0 0 1 28 0z" fill="#C8463A"/>
+            <path d="M87 58a11 6.5 0 0 1 22 0z" fill="#FBE7C2"/>
+            <circle cx="96" cy="55.5" r="1.4" fill="#5B2E1E"/>
+            <circle cx="101" cy="55.5" r="1.4" fill="#5B2E1E"/>
+            <!-- cinnamon -->
+            <rect x="114" y="52" width="22" height="5" rx="2.5" fill="#8A4B2A" transform="rotate(-14 125 54)"/>
+          </svg>
+        </div>
+        <div class="card-content">
+          <h2 class="item-name">焼きりんごのラテ</h2>
+          <span class="item-price">620円</span>
+        </div>
+      </li>
+
+      <!-- 商品2 -->
+      <li class="card">
+        <div class="card-media media-2">
+          <svg viewBox="0 0 200 160" aria-hidden="true">
+            <!-- plate -->
+            <ellipse cx="100" cy="132" rx="84" ry="14" fill="#D2B48F"/>
+            <ellipse cx="100" cy="129" rx="74" ry="10" fill="#FFFFFF"/>
+            <!-- back right side -->
+            <polygon points="150,64 176,84 176,122 150,104" fill="#E7CFA6"/>
+            <!-- front side -->
+            <polygon points="32,98 176,84 176,122 32,128" fill="#F7E7C6"/>
+            <!-- crust -->
+            <polygon points="32,118 176,110 176,122 32,128" fill="#B9844F"/>
+            <!-- hojicha layer edge -->
+            <polygon points="32,98 176,84 176,92 32,105" fill="#A26A43"/>
+            <!-- top face -->
+            <polygon points="32,98 150,64 176,84" fill="#B37A4F"/>
+            <!-- cream & leaf -->
+            <ellipse cx="138" cy="76" rx="13" ry="7" fill="#FFFFFF"/>
+            <ellipse cx="138" cy="72" rx="8" ry="5" fill="#FFFFFF"/>
+            <circle cx="138" cy="66" r="3.5" fill="#FFFFFF"/>
+            <path d="M144 66c8-8 16-6 18-2-6 6-12 6-18 2z" fill="#6E8B4E"/>
+          </svg>
+        </div>
+        <div class="card-content">
+          <h2 class="item-name">ほうじ茶のチーズケーキ</h2>
+          <span class="item-price">540円</span>
+        </div>
+      </li>
+
+      <!-- 商品3 -->
+      <li class="card">
+        <div class="card-media media-3">
+          <svg viewBox="0 0 200 160" aria-hidden="true">
+            <!-- steam -->
+            <g fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity=".85">
+              <path d="M84 46c-8-8 8-14 0-24"/>
+              <path d="M110 42c-8-8 8-14 0-24"/>
+            </g>
+            <!-- saucer -->
+            <ellipse cx="100" cy="140" rx="80" ry="11" fill="#B9B88E"/>
+            <!-- bowl -->
+            <path d="M34 72h132a66 60 0 0 1-132 0z" fill="#FFFFFF"/>
+            <rect x="80" y="128" width="40" height="8" rx="3" fill="#E9E4D4"/>
+            <!-- soup -->
+            <ellipse cx="100" cy="72" rx="66" ry="13" fill="#E1C08F"/>
+            <ellipse cx="100" cy="72" rx="58" ry="10" fill="#E8CC9F"/>
+            <!-- cream swirl -->
+            <path d="M70 72c10-6 24 6 36 0s20-6 28 0" fill="none" stroke="#FFF6E6" stroke-width="3.5" stroke-linecap="round"/>
+            <!-- mushrooms -->
+            <path d="M74 66a9 6 0 0 1 18 0z" fill="#8C5A35"/>
+            <rect x="81" y="65" width="4" height="5" rx="1.5" fill="#F3E2C6"/>
+            <path d="M112 70a8 5 0 0 1 16 0z" fill="#A36B41"/>
+            <rect x="118" y="69" width="4" height="4" rx="1.5" fill="#F3E2C6"/>
+            <!-- parsley -->
+            <circle cx="100" cy="76" r="2" fill="#5E7F3A"/>
+            <circle cx="104" cy="74" r="1.6" fill="#5E7F3A"/>
+            <circle cx="96" cy="74" r="1.6" fill="#5E7F3A"/>
+            <!-- spoon -->
+            <rect x="150" y="38" width="7" height="44" rx="3.5" fill="#C9C6B3" transform="rotate(28 153 60)"/>
+          </svg>
+        </div>
+        <div class="card-content">
+          <h2 class="item-name">きのこのポタージュ</h2>
+          <span class="item-price">680円</span>
+        </div>
+      </li>
+    </ul>
+  </main>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1200">
+<title>カフェ ひだまり</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1200px;
+    height: 800px;
+    overflow: hidden;
+  }
+  body {
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+    color: #3b2a1e;
+    /* 明るい白木のテーブル */
+    background-color: #f1e9db;
+    background-image:
+      repeating-linear-gradient(90deg, rgba(0,0,0,0) 0 148px, rgba(150,120,80,.18) 148px 150px, rgba(255,255,255,.5) 150px 152px),
+      repeating-linear-gradient(90deg, rgba(255,255,255,.25) 0 3px, rgba(160,130,90,.04) 3px 7px, rgba(255,255,255,0) 7px 13px),
+      repeating-linear-gradient(88deg, rgba(170,135,90,.08) 0 1px, rgba(0,0,0,0) 1px 23px),
+      radial-gradient(ellipse 60% 40% at 30% 30%, rgba(255,255,255,.6), rgba(255,255,255,0) 70%),
+      radial-gradient(ellipse 50% 60% at 80% 75%, rgba(220,195,160,.35), rgba(0,0,0,0) 70%),
+      linear-gradient(180deg, #f6f0e4, #ebe0cd);
+    position: relative;
+  }
+  body::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at center, rgba(0,0,0,0) 60%, rgba(140,110,70,.18) 100%);
+    pointer-events: none;
+  }
+
+  /* リネンのメニューフォルダー */
+  .folder {
+    position: absolute;
+    left: 50px; top: 30px;
+    width: 1100px; height: 740px;
+    border-radius: 18px;
+    background:
+      radial-gradient(circle at 20% 15%, rgba(255,255,255,.45), rgba(255,255,255,0) 40%),
+      repeating-linear-gradient(0deg, rgba(110,130,100,.06) 0 1px, rgba(0,0,0,0) 1px 3px),
+      repeating-linear-gradient(90deg, rgba(110,130,100,.06) 0 1px, rgba(0,0,0,0) 1px 3px),
+      linear-gradient(160deg, #dfe6d6, #cfd9c4 60%, #c3cfb7);
+    box-shadow:
+      0 24px 40px rgba(110,90,60,.25),
+      0 6px 12px rgba(110,90,60,.18),
+      inset 0 2px 1px rgba(255,255,255,.7),
+      inset 0 -3px 6px rgba(90,110,80,.2);
+    z-index: 1;
+  }
+  .folder::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border-radius: 12px;
+    border: 2px dashed rgba(255,255,255,.85);
+    box-shadow: 0 1px 0 rgba(90,110,80,.2);
+  }
+
+  /* 紙 */
+  .paper {
+    position: absolute;
+    left: 34px; top: 30px; right: 34px; bottom: 30px;
+    border-radius: 4px;
+    background-color: #fbf6ea;
+    background-image:
+      radial-gradient(circle at 15% 20%, rgba(190,150,90,.08), rgba(0,0,0,0) 30%),
+      radial-gradient(circle at 85% 80%, rgba(170,120,60,.09), rgba(0,0,0,0) 35%),
+      repeating-linear-gradient(0deg, rgba(120,90,50,.025) 0 1px, rgba(0,0,0,0) 1px 4px),
+      linear-gradient(180deg, #fffaf0, #f7eedb);
+    box-shadow:
+      0 2px 0 #e6dcc6,
+      0 4px 0 #ddd0b4,
+      0 8px 16px rgba(110,90,60,.22),
+      inset 0 0 40px rgba(190,160,110,.15);
+    padding: 26px 46px 0;
+  }
+
+  /* ヘッダー */
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 150px;
+    border-bottom: 1px solid rgba(150,120,80,.25);
+    box-shadow: 0 1px 0 rgba(255,255,255,.8);
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .sun {
+    width: 92px; height: 92px;
+    flex: none;
+  }
+  .plate {
+    padding: 12px 28px 14px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, #fbeab0 0%, #ecc65e 45%, #dcb043 55%, #f3d683 100%);
+    box-shadow:
+      0 3px 6px rgba(120,90,30,.25),
+      inset 0 1px 1px rgba(255,255,240,.9),
+      inset 0 -2px 2px rgba(150,110,20,.35);
+    border: 1px solid #c4972e;
+    position: relative;
+  }
+  .plate::before, .plate::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 8px; height: 8px;
+    margin-top: -4px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #fffbe6, #b38a2e 70%);
+    box-shadow: 0 1px 1px rgba(0,0,0,.25);
+  }
+  .plate::before { left: 9px; }
+  .plate::after { right: 9px; }
+  .shop {
+    font-size: 30px;
+    letter-spacing: .18em;
+    font-weight: 700;
+    color: #5e420e;
+    text-shadow: 0 1px 0 rgba(255,250,215,.9), 0 -1px 0 rgba(120,80,10,.3);
+  }
+  .titles { text-align: right; }
+  h1 {
+    font-size: 52px;
+    letter-spacing: .14em;
+    color: #b2321f;
+    text-shadow:
+      0 1px 0 rgba(255,255,255,.9),
+      0 -1px 0 rgba(120,30,10,.2);
+    font-weight: 700;
+  }
+  .lead {
+    margin-top: 10px;
+    font-size: 19px;
+    letter-spacing: .08em;
+    color: #4f5a3e;
+    text-shadow: 0 1px 0 rgba(255,255,255,.7);
+  }
+
+  /* 商品 */
+  .items {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 28px;
+  }
+  .item {
+    width: 300px;
+    height: 350px;
+    position: relative;
+    border-radius: 6px;
+    background: linear-gradient(180deg, #ffffff, #faf5ea);
+    box-shadow:
+      0 1px 0 rgba(255,255,255,.95) inset,
+      0 10px 18px rgba(120,95,60,.18),
+      0 2px 4px rgba(120,95,60,.15);
+    padding: 16px 16px 0;
+  }
+  .item:nth-child(1) { transform: rotate(-1.6deg); }
+  .item:nth-child(2) { transform: rotate(0.8deg); }
+  .item:nth-child(3) { transform: rotate(-0.6deg); }
+
+  /* マスキングテープ */
+  .item::before {
+    content: "";
+    position: absolute;
+    top: -12px; left: 50%;
+    width: 96px; height: 26px;
+    margin-left: -48px;
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.3) 0 6px, rgba(255,255,255,0) 6px 12px),
+      rgba(240,150,140,.7);
+    box-shadow: 0 1px 2px rgba(0,0,0,.12);
+    transform: rotate(-3deg);
+  }
+  .item:nth-child(2)::before {
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.3) 0 6px, rgba(255,255,255,0) 6px 12px),
+      rgba(160,200,130,.7);
+  }
+  .item:nth-child(3)::before {
+    background:
+      repeating-linear-gradient(90deg, rgba(255,255,255,.3) 0 6px, rgba(255,255,255,0) 6px 12px),
+      rgba(245,210,120,.7);
+  }
+  .photo {
+    height: 220px;
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow:
+      inset 0 2px 6px rgba(0,0,0,.2),
+      0 1px 0 rgba(255,255,255,.9);
+  }
+  .photo svg { display: block; width: 100%; height: 100%; }
+  .name {
+    margin-top: 18px;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-align: center;
+    color: #3b2a1e;
+    text-shadow: 0 1px 0 rgba(255,255,255,.8);
+  }
+  .price {
+    margin: 12px auto 0;
+    width: 120px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: .05em;
+    color: #fffaf2;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #e0503a, #b72d1c);
+    box-shadow:
+      inset 0 1px 1px rgba(255,220,200,.6),
+      inset 0 -2px 3px rgba(100,10,0,.3),
+      0 2px 3px rgba(120,40,20,.25);
+    text-shadow: 0 -1px 0 rgba(100,10,0,.45);
+  }
+  .item:nth-child(2) .price {
+    background: linear-gradient(180deg, #74a046, #557f2e);
+    box-shadow:
+      inset 0 1px 1px rgba(230,255,200,.55),
+      inset 0 -2px 3px rgba(30,60,10,.3),
+      0 2px 3px rgba(50,80,20,.25);
+    text-shadow: 0 -1px 0 rgba(30,60,10,.45);
+  }
+  .item:nth-child(3) .price {
+    color: #5a3f17;
+    background: linear-gradient(180deg, #fff6dc, #f1dfae);
+    border: 1px solid #d9bd7a;
+    line-height: 38px;
+    box-shadow:
+      inset 0 1px 1px rgba(255,255,255,.9),
+      inset 0 -2px 3px rgba(170,130,50,.25),
+      0 2px 3px rgba(140,110,50,.2);
+    text-shadow: 0 1px 0 rgba(255,255,255,.8);
+  }
+
+  /* ボタン */
+  .actions {
+    position: absolute;
+    left: 0; right: 0; bottom: 30px;
+    text-align: center;
+  }
+  .reserve {
+    display: inline-block;
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: .2em;
+    color: #fffaf0;
+    padding: 0 64px;
+    height: 64px;
+    line-height: 60px;
+    border-radius: 32px;
+    border: 2px solid #8e2414;
+    cursor: pointer;
+    position: relative;
+    background:
+      repeating-radial-gradient(circle at 40% 60%, rgba(0,0,0,.04) 0 1px, rgba(0,0,0,0) 1px 3px),
+      linear-gradient(180deg, #ec6a4f 0%, #d2402a 50%, #c23522 51%, #d34a30 100%);
+    box-shadow:
+      inset 0 2px 1px rgba(255,220,200,.55),
+      inset 0 -3px 4px rgba(110,20,5,.35),
+      0 6px 0 #8e2414,
+      0 10px 16px rgba(140,50,30,.3);
+    text-shadow: 0 -1px 0 rgba(110,20,5,.55), 0 1px 0 rgba(255,220,200,.15);
+  }
+  .reserve::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border-radius: 26px;
+    border: 1.5px dashed rgba(255,235,220,.75);
+    pointer-events: none;
+  }
+  .reserve:hover {
+    background:
+      repeating-radial-gradient(circle at 40% 60%, rgba(0,0,0,.04) 0 1px, rgba(0,0,0,0) 1px 3px),
+      linear-gradient(180deg, #f27a5f 0%, #da4b34 50%, #ca3f2b 51%, #dc5639 100%);
+  }
+  .reserve:active {
+    transform: translateY(4px);
+    box-shadow:
+      inset 0 2px 1px rgba(255,220,200,.45),
+      inset 0 -2px 4px rgba(110,20,5,.35),
+      0 2px 0 #8e2414,
+      0 4px 8px rgba(140,50,30,.3);
+  }
+  .reserve:focus-visible {
+    outline: 3px solid #74a046;
+    outline-offset: 6px;
+  }
+</style>
+</head>
+<body>
+  <div class="folder">
+    <div class="paper">
+      <header class="header">
+        <div class="brand">
+          <svg class="sun" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <radialGradient id="sunG" cx="40%" cy="35%" r="65%">
+                <stop offset="0" stop-color="#fff6c8"/>
+                <stop offset=".55" stop-color="#f7c14a"/>
+                <stop offset="1" stop-color="#e2931f"/>
+              </radialGradient>
+            </defs>
+            <g stroke="#f0aa35" stroke-width="5" stroke-linecap="round">
+              <line x1="50" y1="6" x2="50" y2="17"/>
+              <line x1="50" y1="83" x2="50" y2="94"/>
+              <line x1="6" y1="50" x2="17" y2="50"/>
+              <line x1="83" y1="50" x2="94" y2="50"/>
+              <line x1="19" y1="19" x2="27" y2="27"/>
+              <line x1="73" y1="73" x2="81" y2="81"/>
+              <line x1="19" y1="81" x2="27" y2="73"/>
+              <line x1="73" y1="27" x2="81" y2="19"/>
+            </g>
+            <circle cx="50" cy="52" r="26" fill="rgba(180,110,0,.18)"/>
+            <circle cx="50" cy="50" r="26" fill="url(#sunG)"/>
+            <ellipse cx="42" cy="40" rx="10" ry="6" fill="rgba(255,255,255,.6)"/>
+          </svg>
+          <div class="plate"><span class="shop">カフェ ひだまり</span></div>
+        </div>
+        <div class="titles">
+          <h1>冬の新メニュー</h1>
+          <p class="lead">寒い日に、ゆっくり温まる3品です。</p>
+        </div>
+      </header>
+
+      <section class="items">
+        <article class="item">
+          <div class="photo">
+            <svg viewBox="0 0 268 220" aria-hidden="true">
+              <defs>
+                <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fbf4ea"/>
+                  <stop offset="1" stop-color="#eedfcf"/>
+                </linearGradient>
+                <linearGradient id="cup1" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#e4e6ea"/>
+                  <stop offset=".35" stop-color="#ffffff"/>
+                  <stop offset="1" stop-color="#cfd3da"/>
+                </linearGradient>
+                <radialGradient id="foam" cx="45%" cy="40%" r="60%">
+                  <stop offset="0" stop-color="#fbeedb"/>
+                  <stop offset="1" stop-color="#d9a777"/>
+                </radialGradient>
+                <radialGradient id="apple" cx="35%" cy="30%" r="70%">
+                  <stop offset="0" stop-color="#ff7a5c"/>
+                  <stop offset=".65" stop-color="#d8261a"/>
+                  <stop offset="1" stop-color="#9a140c"/>
+                </radialGradient>
+              </defs>
+              <rect width="268" height="220" fill="url(#bg1)"/>
+              <rect y="150" width="268" height="70" fill="#f6ccc2" opacity=".55"/>
+              <ellipse cx="120" cy="180" rx="88" ry="20" fill="rgba(140,90,70,.18)"/>
+              <ellipse cx="120" cy="172" rx="86" ry="20" fill="url(#cup1)"/>
+              <ellipse cx="120" cy="170" rx="58" ry="11" fill="#e3e5ea"/>
+              <path d="M70 92 L78 160 Q120 178 162 160 L170 92 Z" fill="url(#cup1)"/>
+              <path d="M168 104 q34 4 28 30 q-6 22 -32 18" fill="none" stroke="#eef0f3" stroke-width="10" stroke-linecap="round"/>
+              <path d="M168 104 q34 4 28 30 q-6 22 -32 18" fill="none" stroke="rgba(0,0,0,.08)" stroke-width="2"/>
+              <ellipse cx="120" cy="92" rx="50" ry="13" fill="#f6f7f9"/>
+              <ellipse cx="120" cy="93" rx="45" ry="10" fill="url(#foam)"/>
+              <path d="M104 94 q16 -12 32 0 q-16 8 -32 0z" fill="#fff7ea" opacity=".95"/>
+              <line x1="106" y1="94" x2="134" y2="94" stroke="#d9a777" stroke-width="1"/>
+              <path d="M108 62 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="rgba(190,170,160,.55)" stroke-width="3" stroke-linecap="round"/>
+              <path d="M130 66 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="rgba(190,170,160,.4)" stroke-width="3" stroke-linecap="round"/>
+              <ellipse cx="226" cy="186" rx="30" ry="8" fill="rgba(150,60,40,.2)"/>
+              <path d="M226 140 c-26 -10 -38 14 -30 32 c6 14 22 16 30 10 c8 6 24 4 30 -10 c8 -18 -4 -42 -30 -32z" fill="url(#apple)"/>
+              <path d="M226 142 q2 -14 8 -18" stroke="#6b4420" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <path d="M232 128 q14 -8 20 2 q-12 6 -20 -2z" fill="#6fae3a"/>
+              <ellipse cx="212" cy="152" rx="6" ry="4" fill="rgba(255,255,255,.6)"/>
+              <path d="M82 104 L88 152" stroke="rgba(255,255,255,.9)" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h2 class="name">焼きりんごのラテ</h2>
+          <p class="price">620円</p>
+        </article>
+
+        <article class="item">
+          <div class="photo">
+            <svg viewBox="0 0 268 220" aria-hidden="true">
+              <defs>
+                <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f4f8ee"/>
+                  <stop offset="1" stop-color="#dde9cf"/>
+                </linearGradient>
+                <radialGradient id="plate2" cx="45%" cy="35%" r="65%">
+                  <stop offset="0" stop-color="#ffffff"/>
+                  <stop offset=".8" stop-color="#eef0ea"/>
+                  <stop offset="1" stop-color="#cfd5c8"/>
+                </radialGradient>
+                <linearGradient id="cake" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fbefd4"/>
+                  <stop offset="1" stop-color="#eed8aa"/>
+                </linearGradient>
+                <linearGradient id="caketop" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#9fb65a"/>
+                  <stop offset="1" stop-color="#6f8a35"/>
+                </linearGradient>
+              </defs>
+              <rect width="268" height="220" fill="url(#bg2)"/>
+              <rect y="150" width="268" height="70" fill="#c8dcb2" opacity=".5"/>
+              <ellipse cx="134" cy="170" rx="112" ry="36" fill="rgba(80,100,60,.18)"/>
+              <ellipse cx="134" cy="162" rx="110" ry="36" fill="url(#plate2)"/>
+              <ellipse cx="134" cy="160" rx="80" ry="24" fill="none" stroke="rgba(150,170,130,.35)" stroke-width="2"/>
+              <path d="M70 150 L198 172 L198 132 L70 112 Z" fill="url(#cake)"/>
+              <path d="M70 150 L70 112 L46 120 L46 142 Z" fill="#ecd2a0"/>
+              <path d="M198 172 L198 160 L70 140 L70 150 Z" fill="#b98a56"/>
+              <path d="M70 150 L46 142 L46 134 L70 141 Z" fill="#a8794a"/>
+              <path d="M46 120 L70 112 L198 132 L180 136 Z" fill="url(#caketop)"/>
+              <path d="M70 112 L198 132" stroke="rgba(240,255,210,.5)" stroke-width="1.5"/>
+              <g fill="rgba(160,130,80,.22)">
+                <circle cx="100" cy="134" r="1.6"/><circle cx="130" cy="142" r="1.4"/>
+                <circle cx="160" cy="148" r="1.6"/><circle cx="118" cy="128" r="1.2"/>
+                <circle cx="176" cy="142" r="1.3"/>
+              </g>
+              <ellipse cx="150" cy="126" rx="14" ry="6" fill="#fffdf6"/>
+              <ellipse cx="148" cy="123" rx="9" ry="4" fill="#ffffff"/>
+              <path d="M156 118 q8 -6 14 -2 q-6 6 -14 2z" fill="#4f9a2e"/>
+              <g fill="rgba(110,140,60,.75)">
+                <circle cx="212" cy="176" r="2"/><circle cx="222" cy="182" r="1.5"/>
+                <circle cx="56" cy="172" r="1.8"/><circle cx="64" cy="180" r="1.3"/>
+              </g>
+              <ellipse cx="104" cy="150" rx="34" ry="8" fill="rgba(255,255,255,.4)"/>
+            </svg>
+          </div>
+          <h2 class="name">ほうじ茶のチーズケーキ</h2>
+          <p class="price">540円</p>
+        </article>
+
+        <article class="item">
+          <div class="photo">
+            <svg viewBox="0 0 268 220" aria-hidden="true">
+              <defs>
+                <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#eef3f6"/>
+                  <stop offset="1" stop-color="#d6e2ea"/>
+                </linearGradient>
+                <linearGradient id="bowl" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#9bb3c6"/>
+                  <stop offset=".4" stop-color="#d4e2ec"/>
+                  <stop offset="1" stop-color="#8aa3b8"/>
+                </linearGradient>
+                <radialGradient id="soup" cx="45%" cy="40%" r="60%">
+                  <stop offset="0" stop-color="#fff8e4"/>
+                  <stop offset="1" stop-color="#f0d9a6"/>
+                </radialGradient>
+              </defs>
+              <rect width="268" height="220" fill="url(#bg3)"/>
+              <rect y="150" width="268" height="70" fill="#f3e7cc" opacity=".6"/>
+              <ellipse cx="134" cy="186" rx="100" ry="18" fill="rgba(70,90,110,.2)"/>
+              <path d="M38 104 Q44 182 134 184 Q224 182 230 104 Z" fill="url(#bowl)"/>
+              <path d="M58 120 Q70 166 120 174" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="5" stroke-linecap="round"/>
+              <ellipse cx="134" cy="104" rx="96" ry="26" fill="#f4f7fa"/>
+              <ellipse cx="134" cy="106" rx="88" ry="21" fill="url(#soup)"/>
+              <path d="M96 104 q20 -10 40 0 q20 10 40 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".95"/>
+              <g>
+                <path d="M100 98 q8 -14 20 -6 q-4 6 -20 6z" fill="#a8703f"/>
+                <rect x="108" y="96" width="5" height="10" rx="2" fill="#f3e2c0"/>
+                <path d="M150 100 q10 -16 24 -6 q-6 8 -24 6z" fill="#956134"/>
+                <rect x="160" y="98" width="5" height="10" rx="2" fill="#f3e2c0"/>
+                <path d="M128 112 q6 -10 15 -4 q-3 5 -15 4z" fill="#b88250"/>
+              </g>
+              <g fill="#4f9a2e">
+                <circle cx="140" cy="98" r="2"/><circle cx="146" cy="102" r="1.6"/>
+                <circle cx="120" cy="110" r="1.6"/><circle cx="178" cy="108" r="1.8"/>
+              </g>
+              <path d="M110 70 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="rgba(160,175,190,.55)" stroke-width="3" stroke-linecap="round"/>
+              <path d="M150 72 q-8 -10 0 -20 q8 -10 0 -20" fill="none" stroke="rgba(160,175,190,.4)" stroke-width="3" stroke-linecap="round"/>
+              <path d="M226 60 L248 196" stroke="#b9c1c9" stroke-width="7" stroke-linecap="round"/>
+              <path d="M226 60 L248 196" stroke="rgba(255,255,255,.8)" stroke-width="2"/>
+              <ellipse cx="222" cy="52" rx="11" ry="16" transform="rotate(-10 222 52)" fill="#cdd4db"/>
+            </svg>
+          </div>
+          <h2 class="name">きのこのポタージュ</h2>
+          <p class="price">680円</p>
+        </article>
+      </section>
+
+      <div class="actions">
+        <button class="reserve" type="button">席を予約する</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

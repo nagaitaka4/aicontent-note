@@ -5,6 +5,15 @@
 
 ---
 
+## [2026-12-26] 調査結果（デイリー・土曜）
+
+#### 【デイリー】2026-12-26
+
+- **差分なし**。Claude Code 2.1.358（npm 12/24 03:45 UTC）が最新のまま／[changelog](https://claude.com/changelog)は12/22（Projectsどうしのメッセージ）が最新（サポートのリリースノートのURLは、ここへ転送される）／[claude.com/blog](https://claude.com/blog)・[anthropic.com/news](https://www.anthropic.com/news)は12/21が最新
+- @ClaudeDevs：Xの閲覧停止中（仮ラベル）のため未確認
+
+---
+
 ## [2026-12-25] 調査結果（デイリー・金曜）
 
 #### 【デイリー】2026-12-25

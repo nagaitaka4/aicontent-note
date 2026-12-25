@@ -3,10 +3,10 @@ no: 111
 series:
 series_no:
 title: AIデザインのプロンプト24種類。スタイル名だけ変えたWeb画面を比較
-date: 2026-12-24
+date: 2026-12-25
 url: https://aicontent-note.com/ai-design-prompt-styles/
 slug: ai-design-prompt-styles
-status: draft
+status: published
 description: AIにWebページのデザインを頼んでも、思っていた見た目にならないことがあります。「グラスモーフィズム」「昭和レトロ」などスタイルの名前を入れて、同じカフェの画面を24種類作ってみました。頼んだプロンプトの全文と、思いどおりにならなかった所も載せます。
 eyecatch: eyecatch_0111.png
 eyecatch_alt: ベージュの地に「AIデザインのプロンプト24種類」の題を置き、右の赤い面に、同じカフェのメニュー画面を違うデザインで作ったカードを斜めに並べた画像

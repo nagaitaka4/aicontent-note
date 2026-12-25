@@ -1,0 +1,5 @@
+{"core": "AIで大量生産した中身の薄い仕事（ワークスロップ）は受け取る側の手間を増やすので、最後は人が中身を見極めて相手に価値のある形に仕上げよう。", "subject": "ワークスロップ（AIで作った、見た目はそれっぽいが中身が薄い仕事）", "replies": {
+"A": {"on_core": true, "same_subject": true, "unknown": ["「受け取って直す側も私」は、作る側も受け取る側も自分という意味だと分かるまで少し考える"], "lecture": false, "template": false, "glad": 4, "profile": false, "comment": "「受け取って直す側」という親投稿の要点に自分の立場で返していて、4割減っても中身が同じというオチも分かりやすい。1文目がもう少しすっと読めるとさらに良い。"},
+"B": {"on_core": true, "same_subject": true, "unknown": ["「長い報告書のやつ、ブログでやってました」は、報告書をブログでやるとはどういうことか一瞬迷う"], "lecture": false, "template": false, "glad": 4, "profile": false, "comment": "直してもらうたびに長くなるのはあるあるで、失敗談として親しみやすい。ただ受け取る側の手間には触れておらず、書き出しが少し雑に見える。"},
+"C": {"on_core": true, "same_subject": true, "unknown": [], "lecture": false, "template": false, "glad": 4, "profile": true, "comment": "「間違ってないのに何が言いたいのか分からない」がワークスロップの言い換えとして一番しっくりきて共感する。1文目と2文目のつながりが少し飛ぶので、直すのにかかった手間が一言あるとなお良い。"}
+}}

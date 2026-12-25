@@ -23,14 +23,13 @@ S=[('「被写体を選択」だけ','1auto'),('＋「髪の毛を調整」','9h
 row('img_0112_02.png',[(t,cut('A',m,K)) for t,m in S],(.72,.27,.14),392)
 row('img_0112_03.png',[(t,cut('C',m,G)) for t,m in S],(.52,.52,.20),392)
 row('img_0112_04.png',[('元の写真',src('B'))]+[(t,cut('B',m,K)) for t,m in S],(.44,.02,.36),340)
-row('img_0112_05.png',[('A を3つの操作で切り抜き',cut('A','10hairbtndecon',G)),('D を3つの操作で切り抜き',cut('L','10hairbtndecon',G))],(.62,.25,.26),480)
 row('img_0112_06.png',[('Photoshop（「髪の毛を調整」まで）',cut('C','9hairbtn',G)),('BiRefNet（推奨の半分の大きさ）',cut('C','4brn',G))],(.52,.52,.20),480)
 def gpt(k,bg):
     im=Image.open(P+'hair-gpt/%s.png'%k).convert('RGBA'); b=Image.new('RGBA',im.size,bg+(255,)); b.alpha_composite(im); return b.convert('RGB')
 row('img_0112_07.png',[('元の写真',src('B')),('Photoshop（「被写体を選択」だけ）',cut('B','1auto',K)),('ChatGPT',gpt('B',K))],(.44,.02,.36),392)
 row('img_0112_08.png',[('元の写真（画質が低い）',src('L')),('Photoshop（3つの操作）',cut('L','10hairbtndecon',G)),('ChatGPT',gpt('L',G))],(.62,.25,.26),392)
 row('img_0112_09.png',[('元の写真',src('B')),('ChatGPT（「画像」で頼んだ）',gpt('B',K)),('ChatGPT（普通のチャットで頼んだ）',gpt('Bchat',K))],(.12,.25,.12),392)
-row('img_0112_10.png',[('A：Photoshop',cut('A','10hairbtndecon',G)),('A：ChatGPT',gpt('A',G)),('C：Photoshop',cut('C','9hairbtn',G)),('C：ChatGPT',gpt('C',G))],[(.72,.27,.14)]*2+[(.52,.52,.20)]*2,291)
+row('img_0112_10.png',[('Photoshop（「髪の毛を調整」まで）',cut('C','9hairbtn',G)),('ChatGPT',gpt('C',G))],(.52,.52,.20),480)
 f=['img_0112_07.png','img_0112_08.png','img_0112_09.png','img_0112_10.png']; ims=[Image.open(O+x) for x in f]; v=Image.new('RGB',(1200,sum(i.height for i in ims)+40),'red'); y=0
 for i in ims: v.paste(i,(0,y)); y+=i.height+12
 v.save(O+'_all.png')

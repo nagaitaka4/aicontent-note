@@ -6,21 +6,15 @@
 
 ## 次のセッションでまず行うこと
 
-0. **✅ no.111「AIデザインのプロンプト24種類。スタイル名だけ変えたWeb画面を比較」を公開**（12/25 14:38・post 1451・https://aicontent-note.com/ai-design-prompt-styles/ ・本文はMDと一致・index-check NG 0件・本人がURL検査からリクエスト済み）。末尾で「直した前後の画像は、別の記事で紹介します」と予告＝TOP10 #3
+0. **✅ no.111「AIデザインのプロンプト24種類。スタイル名だけ変えたWeb画面を比較」を公開**（12/25 14:38・post 1451・https://aicontent-note.com/ai-design-prompt-styles/ ・本文はMDと一致・index-check NG 0件・本人がURL検査からリクエスト済み）。末尾で「直した前後の画像は、別の記事で紹介します」と予告＝TOP10 #2
 0. **▶ 新規no.112「髪の毛の切り抜きはAIでどこまで楽？Photoshopで4枚試した」＝WPの下書きまで完了（post 1463・https://aicontent-note.com/?p=1463&preview=true ・12/25 14:40）**。手作業との比較はしない（本人 12/25）
    - **待ち：GPTで切り抜いた結果を記事に足す（本人 12/25 14:31「GPTに切り抜きを任せたらどうなるかも入れて」）**。写真4枚＝デスクトップ「GPT切り抜き」・頼む文＝`cb no112-gpt-cutout`（ChatGPTの「画像」で、写真1枚ごとに新しく始めて4回。普通のチャットは写真Bだけ1回試し、違いがあれば残り3枚も。公式に違いの説明は見つからず）。本人がChatGPTで出して「ダウンロードにある」と言ったら：4枚を黒／明るい灰色の上に置いて`hair-cutout-test/figs.py`と同じ切り出しで比べ、図07を作る→H2を1つ足す→題を見直す→レビュー2人→WPを更新
    - アイキャッチのプロンプトは用意済み（`review-packs/no112-eyecatch-prompt.txt`・参考画像171番・添付3枚はデスクトップ「アイキャッチ添付」）。**GPTの結果で題が変わるかもしれないので、題が決まってから渡す**
    - 材料＝`operations/structure-drafts/hair-cutout-ai-facts.md`。⚠️BiRefNetを2048pxで動かすとMacが固まる（1024px・1枚ずつ）
-0. **▶ その次：2本目（直し方）＝感想を頼み方に変えた前後4組が主役**。1本目（12/25公開）の最後で予告済み・TOP10 #3。素材＝`operations/structure-drafts/ai-design-style-names-samples/24/naoshi-4.png`と材料シート6節の表・「気になる所→どう変えるか→残す所」の3行。最初の1問（AIに聞いて同じ答えが出るか・探す人がいるか）をかけてから書く
+0. **▶ その次：2本目（直し方）＝感想を頼み方に変えた前後4組が主役**。1本目（12/25公開）の最後で予告済み・TOP10 #2。素材＝`operations/structure-drafts/ai-design-style-names-samples/24/naoshi-4.png`と材料シート6節の表・「気になる所→どう変えるか→残す所」の3行。最初の1問（AIに聞いて同じ答えが出るか・探す人がいるか）をかけてから書く
    - 方針（12/24 本人了承）：新しい記事はデザイン寄り。題は困りごと、用語は本文で「先に見た目、あとから名前」。出来の採点はしない
-0. **▶ 並行：新規no.110「ChatGPTの画像で文字がおかしいときの直し方。頼んだ文と前後の画像」の公開（本人がボタンを押す）→公開後の更新**
-   - ✅ 2026-12-23 15時：**アイキャッチを設定**（`images/eyecatch_0110.png`・media 1423・alt入り・エディターで未保存なし・プレビューで表示を確認）。残りは公開だけ
-   - ✅ 2026-12-23 12時：**WPの下書きまで完了**（post 1421・スラッグ`chatgpt-image-text-fix`・図3枚 media 1418〜1420・説明文132字・エディターで未保存なしを確認）。レビュー：構成案1回（必ず直す＝読者役4・事実確認役5〔うち材料シート2〕を反映）・本文2回（読者役3→0・事実確認役1→0）
-   - （済）**アイキャッチの画像が届いたら**：1200×630に整えて`images/eyecatch_0110.png`→WPへ（alt・`featured_media`）→frontmatterの`eyecatch_alt`を埋める。プロンプト＝`operations/structure-drafts/chatgpt-image-text-fix-eyecatch-prompt.md`（`cb no110-eyecatch-prompt`・添付3枚は`~/Desktop/アイキャッチ添付/no110_1〜3枚目`）。**新しい型（`eyecatch-prompt-template.md`）を初回から使った1本目**＝結果を見て型を直す
+0. **✅ no.110「ChatGPTの画像で文字がおかしいときの直し方。頼んだ文と前後の画像」を公開**（12/25 14:42・post 1421・https://aicontent-note.com/chatgpt-image-text-fix/ ・本文はMDと一致・index-check NG 0件・本人がURL検査からリクエスト済み）
    - **本人の判断待ち：公開中のno.45（README）のアイキャッチの差し替え**。紙の小さな字（「簡潔」「手順」など）が崩れたまま公開中。直した画像＝`operations/structure-drafts/chatgpt-image-text-fix-readme-fixed.png`（1200×630・文字だけ打ち直し）。了承が出たらWPのno.45に設定し、`images/eyecatch_0045.png`も置き換える
-   - 実例の数え上げの結果：ChatGPT製で崩れていたのはno.45の1枚だけ。no.1はAdobe Firefly製・no.10はGemini製。指定した題やラベルの誤字は0件（材料シート1節）
-   - 確かめていないこと：①崩れた字をChatGPTに頼んで直ったか（試した記録が無い。本文もそう書いていない）②「コメント」「編集」のボタン名が実際の画面と同じか（OpenAIのヘルプの表記）
-   - 公開したら：TOP10の繰り上げ（次は#2 確定申告＝本人の確認待ち／#3 改稿no.42）・`article-md-workflow.md`・MDの`status: published`
    - ✅ 2026-12-22 17:56：**no.56の全面改稿をWPに反映**（post 749・URL維持・題「ChatGPT WorkとCodex、Claude Codeの違い」・画像1413）。レビューは構成案1回・本文2回で「必ず直す」0件。記録＝`operations/rewrite-log.md`。アイキャッチは12/23に差し替え済み
    - ✅ 2026-12-23：**no.56のアイキャッチを差し替え**（media 1417・2回目の生成で採用）。**初回からこの質を出す型を新設**＝`operations/eyecatch-prompt-template.md`を埋める＋`operations/eyecatch-refpack.py`（make／check／measure）。次の記事のアイキャッチが、この型の初回の試し（文字と絵を同時に作るのは未検証）
    - ✅ **立て直しの方針は12/22 17:41に本人が了承（「始めていい」）**。`rules/task-management.md`「テーマの出どころ」に反映済み（11/11の「製品名が無い題を優先」は外した）

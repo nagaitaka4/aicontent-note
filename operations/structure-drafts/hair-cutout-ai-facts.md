@@ -47,3 +47,11 @@
 
 ## 8. 写真の出どころ（Unsplash・無料で商用可・加工可・表記は任意）
 - A Katsiaryna Endruszkiewicz https://unsplash.com/photos/yZviQtYoP08 ／B Erika Fletcher https://unsplash.com/photos/5u4Fc3uXhKI ／C Wilhelm Gunkel https://unsplash.com/photos/5U0zALMKnwk
+
+## ChatGPTで切り抜いた結果（12/25 14:44・本人がChatGPTで出した5枚）
+- 頼み方：「画像」で写真A〜Dを1枚ずつ、毎回新しく始めて4回。普通のチャットで写真Bだけ1回。文は5回とも同じ（`operations/review-packs/no112-gpt-cutout.txt`・「描き直さない」を入れてある）。各1回
+- 画像：`operations/review-packs/hair-gpt/`のA・B・C・L（＝D）・Bchat。5枚とも背景は透明。大きさ＝A 2400×2400→1254×1254／B 2400×1602→1535×1025（普通のチャットは1535×1024）／C 2400×1600→1536×1024／D 600×600→1254×1254
+- 元の写真と重ねた一致（細かい模様・1が同じ）：Photoshop（写真A・「被写体を選択」だけ）0.999／ChatGPT A 0.50・B 0.59・C 0.54・D 0.45・B普通のチャット 0.67＝位置は近いが、毛の1本ずつは描き直し
+- 目で見た結果（CCの見立て）：A 毛先まできれい・縁の色なし／B ビルの前の細い毛と顔の横の巻き毛が残り、縁に背景の色が見えない／C 毛先が少しぼやける・Photoshopの方が毛先ははっきり／D 元では見えない毛が1本ずつくっきり描かれ、つぶれていた顔の肌もはっきりした
+- 「画像」と普通のチャット：どちらも透明で、どちらも描き直し。毛の形は2枚で違う。公式の説明に2つの違いは見つからなかった（OpenAIヘルプ 11084440・背景を透明にできることは記載あり）
+- 図：`operations/review-packs/no112/img_0112_07〜10.png`（10は記事では使っていない）

@@ -8,8 +8,8 @@ url: https://aicontent-note.com/photoshop-hair-cutout-ai/
 slug: photoshop-hair-cutout-ai
 status: draft
 description: 髪の毛の切り抜きは、背景や画質によって調整に時間がかかっていました。Photoshop・ChatGPT・無料のBiRefNetの3つで、条件の違う写真4枚を切り抜いた結果です。毛先を拡大して見比べ、縁が白くなるときの手順と、ChatGPTに頼んだ文も載せます。
-eyecatch:
-eyecatch_alt:
+eyecatch: eyecatch_0112.png
+eyecatch_alt: 紺色の地に「髪の毛の切り抜きはAIでどこまで楽になる？」の題を置き、右に、風になびく長い黒髪の女性が写真の背景から点線で切り抜かれているイラスト
 category: AIとデザイン
 tags: ChatGPT,デザイン,Claude Code,AI
 ---

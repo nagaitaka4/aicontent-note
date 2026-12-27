@@ -4,6 +4,14 @@
 
 ---
 
+## [2026-12-28] 調査結果（デイリー・月曜）
+
+#### 【デイリー】2026-12-28
+
+- 差分なし。ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）は12/23の音の生成が最新（上から12/23・12/22・12/18の並びまで確認。それより前の後足しは照合していない）／OpenAI（[RSS](https://openai.com/news/rss.xml)）は12/23の2件が最新／Gemini（[リリースノート](https://gemini.google/release-notes/)）は2026.12.15が最新
+
+---
+
 ## [2026-12-27] 調査結果（デイリー・日曜）
 
 #### 【デイリー】2026-12-27

@@ -1,6 +1,23 @@
 # SEOトレンド・キーワード調査
 
-最終更新: 2026-12-14
+最終更新: 2026-12-28
+
+---
+
+## [2026-12-28] 調査結果（フル版・月曜）
+
+**③の注目：December 2026 core update の期間が公式に確定（12/2開始〜12/18完了）。12/25に書いたSearch ConsoleのMCPは、Googleのジョン・ミューラー氏が「取り下げる」と発言。**
+
+- **【訂正・拾い漏れ】December 2026 core update＝12/2開始・12/18完了**（[incidents.json](https://status.search.google.com/incidents.json)）：verbatim `Released the December 2026 core update on December 2, 2026.`（この告知が載ったのは12/16）／`The rollout was complete as of December 18, 2026.` → 12/21の「開始日は未確認」を解消。12/7・12/11・12/14の「未開始」は、Googleが開始を後から告知したため結果として誤り
+- **【続報】Search ConsoleのMCPは使わない**（[Search Engine Roundtable](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html)）：ミューラー氏の発言 verbatim `Yes, it will be taken down.`／`It's just not a supported interface.` 続けて使うなら通常のAPIを、と案内している
+- **【拾い漏れ・12/9】Search Console APIで、生成AIのクリック・表示・CTRが取れるようになった**（[Search Central Blog 12/9](https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms)）：`scope`に`generativeAi`を指定する。verbatim `historical data going back to May 18, 2026`／`average position and query-level breakdowns aren't included`＝平均順位と検索語ごとの内訳は取れない。GSCの定点観測を自動にするなら、MCPではなくこちら（Google Cloudの設定は本人の作業）
+- **【拾い漏れ・12/21】Google Cloudが「AIの回答で元ページへ行く人が減った」という趣旨のブログ記事を出し、削除した**：公開は12/15（[9to5Google](https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/)）。Googleの説明 verbatim `it was framed too broadly and didn't reflect Google Search's guidance`（[TechCrunch 12/21](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)）。⚠️ 書いたのは検索ではなくCloudの部署・元記事は未読（報道で確認）＝「Googleが認めた」とは書かない
+- January 2027 core update：12/16の予告のまま・未開始（12/28朝の時点）
+- Search Central Blog：12/9より後の新しい記事なし／ドキュメント更新：12/11より後なし
+
+### 記事側への影響
+- GSCの数字は12/2〜12/18をコアアップデートの期間として読む（12/21に書いた「11/24〜12/18ごろ」は広すぎた。11/10〜11/24は別のNovember 2026 core update）
+- 1月にもう1回来る予告がある＝改稿の効果を測る期間が重なる可能性がある
 
 ---
 

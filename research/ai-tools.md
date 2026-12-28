@@ -4,6 +4,15 @@
 
 ---
 
+## [2026-12-29] 調査結果（デイリー・火曜）
+
+#### 【デイリー】2026-12-29
+
+- 12/24以降の新しい項目は差分なし。ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）は12/23の音の生成が最新（12/1〜12/23の見出し27件を記録と照合）／OpenAI（[ニュース一覧](https://openai.com/news/)・[RSS](https://openai.com/news/rss.xml)）は12/23の2件が最新／Gemini（[リリースノート](https://gemini.google/release-notes/)）は2026.12.15が最新（上から4件とも2026.12.15）
+- 記録漏れ1件（記録のみ・軸②に採らない）：ChatGPTリリースノート December 8「Real Estate Agent in ChatGPT」＝不動産の仲介の人向けのプラグイン（verbatim `Available on web and desktop for ChatGPT Free, Go, Plus, Pro, and ChatGPT Business Standard and Premium.`／`Some workflows require a separate app connection or depend on the tools available in your account.`）。地域の記載は項目内に無い＝日本で使えるかは未確認。12/9のデイリーはDec 8を「Email your dot」だけ記録していた（あとから足されたのか、拾い漏れかは分からない）。ブログ運用の使い方は変わらない
+
+---
+
 ## [2026-12-28] 調査結果（デイリー・月曜）
 
 #### 【デイリー】2026-12-28

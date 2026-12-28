@@ -5,6 +5,16 @@
 
 ---
 
+## [2026-12-29] 調査結果（デイリー・火曜）
+
+#### 【デイリー】2026-12-29
+
+- **差分なし**。Claude Code 2.1.358（npm 12/24 03:45 UTC・`latest`）が最新のまま（[CHANGELOG](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)の先頭も2.1.358＝verbatim `Windows: Improved auto mode to check an `rm` in Git Bash whose target isn't written out`）／[changelog](https://claude.com/changelog)は12/22（Projectsどうしのメッセージ）が最新（サポートのリリースノートのURLは、ここへ転送される）／[claude.com/blog](https://claude.com/blog)・[anthropic.com/news](https://www.anthropic.com/news)は12/21が最新（一覧の見出しだけ読んだ）
+- @ClaudeDevs：取得失敗（WebFetchがHTTP 402。Xの閲覧停止中〔仮ラベル〕のため実Chromeでは開いていない）＝未確認
+- ⚠️ 未確認の話題（記録のみ・ネタにしない）：Yahoo!リアルタイム検索のいいね順で、12/28に「AnthropicがClaude Desktopに暗号化した端末チェックを入れていて、認めた」という趣旨の投稿が英語・日本語で多数伸びていた（@Kalshi 3,806いいね・@studio_yebisu 5,250いいね など）。**公式の面（anthropic.com/news・claude.com/blog・changelog）には12/29朝の時点で該当の発表が見当たらない＝事実かどうか・対象の製品（Claude DesktopかClaude Codeか）・何を集めていたかは未確認**。公式の説明が出たら一次情報で確かめてから扱う
+
+---
+
 ## [2026-12-28] 調査結果（デイリー・月曜）
 
 #### 【デイリー】2026-12-28

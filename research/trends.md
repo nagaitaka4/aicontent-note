@@ -12,7 +12,11 @@
 - **差分なし**。Claude Code 2.1.358（npm 12/24 03:45 UTC・`latest`）が最新のまま（[CHANGELOG](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)の先頭も2.1.358）／[changelog](https://claude.com/changelog)は12/22（verbatim `You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.`）が最新／[claude.com/blog](https://claude.com/blog)は12/21が最新／[anthropic.com/news](https://www.anthropic.com/news)は一覧の最新が12/21（一覧の見出しだけ読んだ）
 - ⚠️ 未確認：anthropic.com/newsの一覧の上部に「December 29, 2026」「Announcements」の表示があったが、題が読み取れなかった（取得した文面に項目名が無い）＝12/29付の発表があるかどうかは未確認。明日の巡回で確かめる
 - @ClaudeDevs：未確認（Xの閲覧停止中〔仮ラベル〕）
-- 12/29に記録した「Claude Desktopの端末チェック」の話題：公式の面（changelogの12/18〜12/22・blogとnewsの一覧）に該当の記載は今朝も見当たらない＝引き続き未確認・ネタにしない
+- **12/29に「未確認」と記録した「Claude Desktopの端末チェック」＝公式の説明があった（changelog・blog・newsには無く、ヘルプセンターに出ていた）**：[Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)（verbatim `We've ended the test for everyone, are deleting the data we collected as part of it, and are removing the code from the app.`／`this code was broader than the test required, and could have allowed for access to data that we did not collect.`）
+  - 公式ページの説明（別エージェントが読んだ要旨）：デスクトップ版のClaudeアプリは最新版への更新をすすめている（安定版は20.3155.2）／iOS・Androidは今後の更新でコードを外す・今すぐの対応は不要／集めたデータの削除に利用者の手続きは不要／チャットや文書の中身は集めていない
+  - [ITmedia NEWS 12/29](https://www.itmedia.co.jp/news/article/2612/29/2000004472/)の記述（公式ページでは未確認）：試験は12/15〜12/27・デスクトップ版を使うFree・Pro・Max・Ultraのアカウントの10％未満・Team・Enterprise・API・ターミナルのClaude Codeは対象外
+  - ⚠️ 未確認：本人のMacのアプリが対象だったか／対象の割合・期間は公式ページの原文で未照合（要旨のみ）／CNET Japanは取得できず。**ネタにはしない**（ニュースの紹介になり、3問の問1・問2を満たさない）。本人への連絡事項として朝ブリーフの出力に1行書く
+  - 気づき：公式の発表がヘルプセンター（support.claude.com）だけに出ることがある＝巡回の面に無かった
 
 ---
 

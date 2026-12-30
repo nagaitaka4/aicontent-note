@@ -5,6 +5,17 @@
 
 ---
 
+## [2026-12-31] 調査結果（デイリー・木曜）
+
+#### 【デイリー】2026-12-31
+
+- **差分なし**。Claude Code 2.1.358（npm 12/24 03:45 UTC・`latest`）が最新のまま（[CHANGELOG](https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md)の先頭も2.1.358）／[changelog](https://claude.com/changelog)は12/22（verbatim `You can now let one project message your other projects, in beta on Pro, Max, and Ultra plans.`）が最新／[claude.com/blog](https://claude.com/blog)は12/21が最新／[anthropic.com/news](https://www.anthropic.com/news)は題のある項目の最新が12/21
+- ⚠️ 未確認のまま：anthropic.com/newsの上部の日付だけの表示は、今朝は「December 30, 2026」「Announcements」（12/30朝は「December 29, 2026」）。題もURLも付いておらず、[Announcementsの一覧](https://www.anthropic.com/news/announcements)にも12/29・12/30付の項目は無い＝日付が毎日進む表示で、発表ではない可能性が高い（断定はしない）
+- サポートのリリースノート（support.claude.com/en/articles/12138966）はclaude.com/changelogへ転送される＝同じ面
+- @ClaudeDevs：未確認（Xの閲覧停止中〔仮ラベル〕）
+
+---
+
 ## [2026-12-30] 調査結果（デイリー・水曜）
 
 #### 【デイリー】2026-12-30

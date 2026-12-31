@@ -1,6 +1,25 @@
 # SEOトレンド・キーワード調査
 
-最終更新: 2026-12-28
+最終更新: 2027-01-01
+
+---
+
+## [2027-01-01] 調査結果（フル版・金曜／元日）
+
+**③の注目：Googleの公式発表は年末で止まっている（January 2027 core updateは未開始）。新しい一次情報は、Googleのジョン・ミューラー氏が12/30に答えた「AIで大量に作ったページの消し方」だけ。**
+
+- **ランキングの履歴**（[incidents.json](https://status.search.google.com/incidents.json)）：12/28の記録から変化なし。January 2027 core updateは12/16の予告のまま・未開始（1/1朝の時点）
+- **Search Central Blog**：12/29に年末のあいさつ「[Thank you, 2026!](https://developers.google.com/search/blog/2026/12/thank-you-2026)」が1本。2026年の振り返りで、新しい機能・日程の発表は無い（来年について verbatim `We're already plotting more docs, events, community talks, and rubber chicken chaos for next year.`）
+- **Search Centralのドキュメント更新**（[Latest updates](https://developers.google.com/search/updates)）：最新は12/11のまま＝差分なし
+- **【新規・12/30】AIで作ったページを消すときは、noindexでも404でもよい**（ミューラー氏の[Blueskyの投稿](https://bsky.app/profile/johnmu.com/post/3n5ur7qwbat2l)・原文を確認）：verbatim `Returning noindex is great. Making them 404 is also great. Both result in the content dropping from the index.`／`some pages go months between recrawls`＝消えるまで数か月かかるページもある。検索結果から急いで隠すときはURLの削除ツールを使うが、インデックスからは消えないのでnoindexも要る、とも書いている。質を上げるための作業なら verbatim `I'd avoid trying to do the minimal amount of work. Make significant & very visible improvements.`
+  - 相談の中身（AIのひな形ページを10万以上公開していたサイト）は[Search Engine Roundtable 12/31](https://www.seroundtable.com/google-ai-content-removal-42875.html)の要約による
+- **【続報・12/30】Search ConsoleのMCP**：有志が作った非公式のMCPの紹介に、ミューラー氏が verbatim `There are a lot of inofficial MCP servers, I don't think that's what people are looking for`（[Bluesky](https://bsky.app/profile/johnmu.com/post/3n5urbij34t2l)）。公式のMCPを出す・出さないの発言は無い＝12/28の「使わない」のまま
+- **【未確認の観測】ChatGPTの検索結果に、GoogleのAI経由を示す目印が付いたURLが出ている**（[Search Engine Roundtable 12/31](https://www.seroundtable.com/chatgpt-google-ai-url-42877.html)）：Peec AIの担当者がXで報告したもので、英国のChatGPTの会話（情報源つき）の3.8%に`googsrc=ai-uk`付きのURLがあったという。⚠️ OpenAI・Googleのコメントは無く、原因も不明。1社の計測＝事実として使わない
+- 見られなかった面：Search Engine Landの「2026年のアップデートまとめ」（403）。日付は上のincidents.jsonで足りる
+
+### 記事側への影響
+- 質の低いページを消す・まとめる話を書くとき、「noindexと404はどちらでもよい・消えるまで数か月かかることがある」を公式の人の発言として書ける（発言はBluesky・公式ドキュメントではない点に注意）
+- GSCの数字：1月のコアアップデートがまだ始まっていない＝12/19以降は、今のところアップデートの期間に重なっていない
 
 ---
 

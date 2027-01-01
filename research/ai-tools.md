@@ -4,6 +4,15 @@
 
 ---
 
+## [2027-01-02] 調査結果（デイリー・土曜）
+
+#### 【デイリー】2027-01-02
+
+- 差分なし。ChatGPT（[リリースノート](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)）は12/23の音の生成が最新（先頭から12/23・12/22・12/18・12/17・12/15・12/14の順で昨日と同じ・あとから足された日付は見当たらない）／OpenAI（[RSS](https://openai.com/news/rss.xml)）は12/23の2件が最新／Gemini（[リリースノート](https://gemini.google/release-notes/)）は2026.12.15が最新
+- 既に記録済みの予定（差分ではない）：ChatGPTのリリースノートに、1/5にLegacyモデルを終了（verbatim `we’ll retire the Legacy model and remove the model selection setting`）、1/15にIntel搭載Macのデスクトップアプリのサポート終了（verbatim `Support for Intel-based Macs ends January 15, 2027`）の記載がある
+
+---
+
 ## [2027-01-01] 調査結果（デイリー・金曜・元日）
 
 #### 【デイリー】2027-01-01
